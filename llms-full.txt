@@ -89,12 +89,12 @@ A: Glowfly has no violence, no chat and no account. In-app purchases are protect
 - Title: Brickhaven: Cozy Brick Builder · Build a seaside town one brick at a time (iPhone & iPad)
 - Platform: iOS 18 or later
 
-Brickhaven is a cozy first-person building game for iPhone and iPad. Find the right brick, carry it, lay it, and rebuild Grandma Rose's seaside town one building at a time. Offline, no timers, no ads.
+Brickhaven is a cozy first-person building game for iPhone and iPad. Find the right brick, carry it, lay it, and rebuild Grandma Rose's seaside town one building at a time. Offline, no timers.
 
 Questions and answers:
 
 Q: Is Brickhaven free?
-A: The first two buildings, the Bakery and the Red Barn, are free. The Whole Town is a one-time purchase that opens every other building, the Architect's Table and Decorate. There is no subscription and there are no ads.
+A: The first two buildings, the Bakery and the Red Barn, are free. The Whole Town is a one-time purchase that opens every other building, the Architect's Table and Decorate. There is no subscription; the free buildings may show a short ad between sections, and the Whole Town removes all ads.
 
 Q: Does it need an internet connection?
 A: No. Brickhaven plays fully offline. Purchases, iCloud sync and Game Center use the internet when it is there.
@@ -115,7 +115,7 @@ Q: What does Deluxe add?
 A: Deluxe includes the Whole Town plus supporter extras: four special brick colors for the Architect's Table (gold, marble, midnight blue and moss), a dog or cat companion that follows you around, and Rose's Garden decorations such as a gazebo, greenhouse, fountain and rose arch. If you already own the Whole Town you can upgrade to Deluxe.
 
 Q: Does Brickhaven have ads?
-A: No. There are no ads of any kind, no energy bars and no timers that make you wait.
+A: Only in the free part: the two free buildings may show a short ad between sections, and the Brick Magnet can be extended with an optional rewarded video. The Whole Town (a one-time purchase) removes all ads. There are no energy bars and no timers that make you wait.
 
 Q: Does it work without internet?
 A: Yes. Brickhaven plays fully offline, so it works on a plane, on the subway or anywhere without signal. Purchases, iCloud sync and Game Center use the internet when it is there.
@@ -145,7 +145,7 @@ Q: Does Brickhaven collect personal data?
 A: No. There is no account and no tracking. The App Store version sends only anonymous play statistics and crash reports that are not linked to you. The privacy policy explains it in plain words.
 
 Q: Is it suitable for children?
-A: Yes. Brickhaven is rated 4+ and has no violence, chat or ads. Purchases go through the App Store, so Ask to Buy and Screen Time limits apply.
+A: Yes. Brickhaven is rated 4+ and has no violence or chat; the few ads in the free part are limited to ads suitable for everyone, and the Whole Town removes them. Purchases go through the App Store, so Ask to Buy and Screen Time limits apply.
 
 
 ## Birbdoku: Cute Parrot Puzzle
@@ -159,11 +159,10 @@ Birbdoku is a cozy bird puzzle game for iPhone and iPad with two cockatiels, Pik
 
 Features:
 - Two cockatiels: Pika and Chiko fill the board with a different face in every cell and cheer when you get it right.
-- Pure logic: Every puzzle has exactly one solution, found by logic alone. No guessing needed.
+- Pure logic, hints that teach: Every puzzle has exactly one solution, found by logic alone. Hints explain the next step instead of giving the answer.
 - A gentle path: From a 4×4 starter board up to 10×10, with hide-and-seek levels and Bird Duo (two birds per line) along the way.
-- Daily puzzle: A new 8×8 board every day, the same for everyone. You can also play today's board free in your browser.
+- Daily puzzle: A new board every day, the same for everyone. You can also play today's board free in your browser.
 - A streak garden: Pika and Chiko's millet grows each day you clear a level; the cockatiels walk, peck and nap in their garden.
-- Hints that teach: Hints explain the next logical step instead of just giving the answer. Binoculars find a bird.
 - Weekly season and friends: Race up to 49 other players in your weekly group, add friends with a player code and visit their gardens.
 
 Questions and answers:
@@ -200,6 +199,42 @@ A: Yes, on iPhone and iPad with iOS 17 or later.
 
 Q: Which languages?
 A: English, Turkish, German, French, Spanish, Italian, Portuguese (Brazil), Dutch, Russian, Japanese, Korean and Traditional Chinese.
+
+Q: How much do purchases cost?
+A: The price for your country is shown on the App Store page and on every button in the in-game shop. Prices differ by country, so this page does not list them.
+
+Q: When does Birbdoku show ads?
+A: The first levels have no ads. Later a small banner appears, and full-screen ads come only between levels, never in the middle of a board. Rewarded videos are always your choice: watch one to refill a helper or your lives.
+
+Q: How do I remove ads?
+A: Buy Remove ads (for one week or for good) or the Special Offer in the shop. Permanent items come back on a new device with Restore purchases.
+
+Q: Do I ever have to guess?
+A: No. Every board has exactly one solution that can be found by logic alone, including hide-and-seek levels where some colors are hidden.
+
+Q: What are the helpers?
+A: Hints explain the next logical step and name the technique. Binoculars show where one bird goes. Auto X puts the X marks around every bird for you. Revives let you carry on after losing your lives.
+
+Q: When does the daily puzzle come out?
+A: Every day at 07:00 UTC, the same board for everyone. The calendar lets you play earlier days of the month, and each month a picture puzzle fills in as you solve. Today's board can also be played in the browser on hyapps.app.
+
+Q: How does the streak garden work?
+A: Clear any level on a day and Pika and Chiko's millet grows a little. Gifts arrive on day 3, 5 and 7. A water bottle saves a missed day so the streak goes on.
+
+Q: Does it work without internet?
+A: Yes for the puzzles. The season ranking, friends and Game Center update when you are online.
+
+Q: Will my progress move to a new phone?
+A: Yes. With Save progress (iCloud) on, your progress follows your Apple Account to a new iPhone or iPad.
+
+Q: Is there a winter event?
+A: Yes. The Winter Garden runs from 15 December to 5 January: 20 snowy boards, a snowy look on the home screen and a snowman for the garden when you finish.
+
+Q: Is it suitable for children?
+A: Birbdoku is rated 4+ and has no chat. Ads are filtered by content rating, and purchases go through the App Store, so Ask to Buy and Screen Time limits apply. Player names in the season are filtered and can be reported.
+
+Q: How can I contact you?
+A: Write to hyapps@outlook.com. The developer reads and answers every message.
 
 
 ## Quick Wits

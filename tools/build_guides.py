@@ -2468,6 +2468,247 @@ BIRB_NEW = [
 ]
 EXTRA += BIRB_NEW
 
+# Birbdoku pages added 2026-11-28 for "best Queens app" and FAQ questions asked to AI assistants. The comparison names other
+# apps only by kind (no ratings, prices or claims we cannot check); LinkedIn Queens is described with well-known facts only.
+# Prices and ad frequency are never written (they change by country and over time).
+BIRB_MORE = [
+    dict(app="birbdoku", key="best", img="big", langs={
+        "en": dict(path="/birbdoku/best-queens-puzzle-apps-iphone/",
+                   title="Best Queens Puzzle Apps for iPhone: How to Choose (and 5 Ways to Play)",
+                   desc="Looking for a Queens puzzle app? Queens (also called Star Battle) is on LinkedIn, in puzzle collections, in "
+                        "many App Store apps and in the browser. Here is how they differ and a checklist for picking a good one: one "
+                        "solution per board, hints that explain, a daily puzzle, offline play and fair ads.",
+                   intro=["Queens became famous as LinkedIn's daily game, but the puzzle itself is older: puzzle fans know it as Star "
+                          "Battle. Put one queen (or star, or bird) in every row, every column and every colored region, and never let "
+                          "two touch, not even diagonally. Because the rules are simple, there are now dozens of apps. They are not all "
+                          "equal, and the differences only show after a few days of play."],
+                   items=["LinkedIn Queens", "Star Battle puzzle collections", "Queens apps on the App Store",
+                          "Birbdoku", "Queens in the browser"],
+                   sections=[
+                       ("What makes a good Queens app", {"list": [
+                           "Exactly one solution on every board, reachable by logic alone. Boards with several answers force a guess at the end.",
+                           "Hints that explain the next step (\"this row only fits in the green region\"), not just a cell that lights up.",
+                           "A range of sizes: small boards to learn, 9×9 and 10×10 when the basic tricks get easy.",
+                           "A daily puzzle, the same for everyone, if you like a short morning habit.",
+                           "Offline play, so it works on the subway or a plane.",
+                           "Fair ads: none in the middle of a board, and a way to remove them.",
+                           "Fast marking: tap for an X, drag to mark a whole row, a quick undo."]}),
+                       ("1. LinkedIn Queens: the original daily board", [
+                           "One new Queens puzzle a day inside the LinkedIn app and website, with a streak and a ranking among your "
+                           "connections. It needs a LinkedIn account, and when today's board is done there is nothing more to play until "
+                           "tomorrow. That is exactly why many players look for a second source of boards."]),
+                       ("2. Star Battle collections: the classic, for experts", [
+                           "Puzzle publishers have printed Star Battle for years, often with bigger grids and two stars per row, column and "
+                           "region. These collections are a great next step once one-star boards feel easy, but they rarely add hints that "
+                           "teach, and the look is usually plain."]),
+                       ("3. Queens apps on the App Store", [
+                           "Search the App Store for Queens or Star Battle and you will find many apps, some with themes like cats, dogs or "
+                           "jewels. Before you settle on one, play five or six boards and check the list above: does every board have one "
+                           "solution, do hints explain anything, and when do the ads appear? Reading recent reviews about ads helps too."]),
+                       ("4. Birbdoku: Queens with two cockatiels and hints that teach", [
+                           "Birbdoku is our game, so read this part with that in mind. It plays the Queens rules with birds instead of "
+                           "crowns on iPhone and iPad: one bird in every row, column and color, birds never touch. Tap once for an X, twice "
+                           "for a bird, drag to mark many cells.",
+                           "Every board has exactly one solution. The level path starts at 4×4 and grows to 10×10, with hide-and-seek "
+                           "levels (some colors hidden, still solvable without guessing) and Bird Duo, two birds per line, from level 50. "
+                           "Hints name the technique and explain the next step. There is a daily puzzle at 07:00 UTC with a monthly "
+                           "calendar, a streak garden where the two cockatiels walk and nap, and a weekly season in groups of 50.",
+                           "Puzzles play offline. It is free to play with ads: none on the first levels, never in the middle of a board, "
+                           "and a purchase removes them."]),
+                       ("5. Queens in the browser, no download", [
+                           "If you only want one more board today, you can play the same daily puzzle as in Birbdoku on this site, free and "
+                           "with no account. It works on a phone or a computer."]),
+                       ("Which one should you pick?", {"list": [
+                           "Want one board a day with your colleagues: LinkedIn Queens.",
+                           "Want hard, big grids with two stars per line: a Star Battle collection.",
+                           "Want a long level path, hints that teach and a cute theme: Birbdoku.",
+                           "Want a quick extra board without installing anything: the browser daily."]}),
+                   ],
+                   faq=[("What is the best app for Queens puzzles on iPhone?",
+                         "It depends on what you want. LinkedIn Queens gives one daily board inside LinkedIn. For more boards, choose an app whose puzzles each have exactly one solution, whose hints explain the logic and whose ads do not interrupt a board. Birbdoku is one such app, with a level path from 4×4 to 10×10, a daily puzzle and two cockatiels."),
+                        ("Is Queens the same as Star Battle?",
+                         "Yes. Queens uses the Star Battle rules with one piece per row, column and region. Classic Star Battle puzzles often use bigger grids with two stars per line, like Birbdoku's Bird Duo mode."),
+                        ("Can I play Queens without a LinkedIn account?",
+                         "Yes. Queens-style apps such as Birbdoku need no account, and the daily Queens puzzle on hyapps.app plays in the browser for free."),
+                        ("Is there a Queens app with hints?",
+                         "Birbdoku's hints name the technique and explain why the next cell must be an X or a bird, instead of only showing the answer."),
+                        ("Are there Queens apps that work offline?",
+                         "Yes. Birbdoku's puzzles play offline; only the weekly season ranking and Game Center need the internet.")]),
+        "tr": dict(path="/birbdoku/tr/en-iyi-queens-bulmaca-uygulamalari/",
+                   title="iPhone İçin En İyi Queens Bulmaca Uygulamaları: Nasıl Seçilir? (5 Oynama Yolu)",
+                   desc="Queens bulmaca uygulaması mı arıyorsun? Queens (Star Battle olarak da bilinir) LinkedIn'de, bulmaca "
+                        "derlemelerinde, App Store'daki birçok uygulamada ve tarayıcıda var. Farkları ve iyi bir uygulama seçmek için "
+                        "kontrol listesi: tahta başına tek çözüm, açıklayan ipuçları, günlük bulmaca, internetsiz oyun ve adil reklam.",
+                   intro=["Queens, LinkedIn'in günlük oyunu olarak ünlendi ama bulmacanın kendisi daha eski: bulmaca meraklıları onu Star "
+                          "Battle diye bilir. Her satıra, her sütuna ve her renkli bölgeye bir vezir (ya da yıldız, ya da kuş) koy; ikisi "
+                          "çaprazdan bile birbirine değmesin. Kurallar basit olduğu için artık onlarca uygulama var. Hepsi aynı değil ve "
+                          "farklar ancak birkaç gün oynayınca ortaya çıkıyor."],
+                   items=["LinkedIn Queens", "Star Battle bulmaca derlemeleri", "App Store'daki Queens uygulamaları",
+                          "Birbdoku", "Tarayıcıda Queens"],
+                   sections=[
+                       ("İyi bir Queens uygulamasında ne olmalı?", {"list": [
+                           "Her tahtada tam bir çözüm, yalnız mantıkla bulunabilen. Birden çok cevabı olan tahtalar sonda tahmin ettirir.",
+                           "Sonraki adımı açıklayan ipuçları (\"bu satır yalnız yeşil bölgeye sığar\"), yalnız yanan bir kare değil.",
+                           "Farklı boylar: öğrenmek için küçük tahtalar, temel taktikler kolaylaşınca 9×9 ve 10×10.",
+                           "Kısa bir sabah alışkanlığı seviyorsan herkese aynı günlük bulmaca.",
+                           "İnternetsiz oyun; metroda ya da uçakta da çalışsın.",
+                           "Adil reklam: tahtanın ortasında reklam yok ve kaldırmanın bir yolu var.",
+                           "Hızlı işaretleme: dokununca X, sürükleyince bütün satıra X, kolay geri alma."]}),
+                       ("1. LinkedIn Queens: asıl günlük tahta", [
+                           "LinkedIn uygulamasında ve sitesinde her gün yeni bir Queens bulmacası; seri ve bağlantıların arasında sıralama. "
+                           "LinkedIn hesabı ister ve bugünün tahtası bitince yarına kadar oynayacak başka tahta yoktur. Birçok oyuncunun "
+                           "ikinci bir tahta kaynağı araması da bu yüzden."]),
+                       ("2. Star Battle derlemeleri: klasik, uzmanlar için", [
+                           "Bulmaca yayıncıları Star Battle'ı yıllardır basıyor; çoğu zaman daha büyük tahtalar ve her satır, sütun ve "
+                           "bölgede iki yıldızla. Tek yıldızlı tahtalar kolay gelmeye başlayınca harika bir sonraki adım; ama öğreten "
+                           "ipuçları nadirdir ve görünüm genelde sadedir."]),
+                       ("3. App Store'daki Queens uygulamaları", [
+                           "App Store'da Queens ya da Star Battle diye arayınca birçok uygulama çıkar; bazılarında kedi, köpek ya da mücevher "
+                           "teması var. Birine karar vermeden beş altı tahta oyna ve yukarıdaki listeye bak: her tahtanın tek çözümü var mı, "
+                           "ipuçları bir şey açıklıyor mu, reklamlar ne zaman çıkıyor? Reklamlarla ilgili son yorumları okumak da işe yarar."]),
+                       ("4. Birbdoku: iki sultan papağanıyla, öğreten ipuçlarıyla Queens", [
+                           "Birbdoku bizim oyunumuz; bu bölümü bunu bilerek oku. iPhone ve iPad'de Queens kurallarını taç yerine kuşlarla "
+                           "oynatır: her satıra, sütuna ve renge bir kuş, kuşlar birbirine değmez. Bir dokunuş X, iki dokunuş kuş, "
+                           "sürükleyince birçok kareye X.",
+                           "Her tahtanın tam bir çözümü var. Seviye yolu 4×4'ten başlar, 10×10'a büyür; yolda saklambaç seviyeleri (bazı "
+                           "renkler gizli, yine de tahminsiz çözülür) ve 50. seviyeden itibaren hat başına iki kuşlu Kuş İkilisi var. "
+                           "İpuçları tekniğin adını söyler ve sonraki adımı açıklar. Her gün 07:00 UTC'de (TR 10:00) aylık takvimli günlük "
+                           "bulmaca, iki sultan papağanının gezip uyukladığı bir seri bahçesi ve 50 kişilik gruplarda haftalık sezon var.",
+                           "Bulmacalar internetsiz oynanır. Reklamlı ve ücretsiz oynanır: ilk bölümlerde reklam yok, tahtanın ortasında hiç "
+                           "çıkmaz ve bir satın alma reklamları kaldırır."]),
+                       ("5. Tarayıcıda Queens, indirmeden", [
+                           "Bugün yalnız bir tahta daha istiyorsan Birbdoku'daki günlük bulmacanın aynısını bu sitede ücretsiz ve hesapsız "
+                           "çözebilirsin. Telefonda da bilgisayarda da çalışır."]),
+                       ("Hangisini seçmeli?", {"list": [
+                           "İş arkadaşlarınla günde bir tahta istiyorsan: LinkedIn Queens.",
+                           "Hat başına iki yıldızlı büyük, zor tahtalar istiyorsan: bir Star Battle derlemesi.",
+                           "Uzun bir seviye yolu, öğreten ipuçları ve sevimli bir tema istiyorsan: Birbdoku.",
+                           "Hiçbir şey kurmadan bir tahta daha istiyorsan: tarayıcıdaki günlük bulmaca."]}),
+                   ],
+                   faq=[("iPhone'da en iyi Queens bulmaca uygulaması hangisi?",
+                         "Ne istediğine bağlı. LinkedIn Queens LinkedIn içinde günde bir tahta verir. Daha fazla tahta için her bulmacasının tek çözümü olan, ipuçları mantığı açıklayan ve reklamları tahtayı bölmeyen bir uygulama seç. Birbdoku böyle bir uygulama: 4×4'ten 10×10'a seviye yolu, günlük bulmaca ve iki sultan papağanı."),
+                        ("Queens ile Star Battle aynı şey mi?",
+                         "Evet. Queens, satır, sütun ve bölge başına bir taşla Star Battle kurallarını kullanır. Klasik Star Battle bulmacaları çoğu zaman hat başına iki yıldızlı büyük tahtalar kullanır; Birbdoku'nun Kuş İkilisi modu gibi."),
+                        ("LinkedIn hesabı olmadan Queens oynanır mı?",
+                         "Evet. Birbdoku gibi Queens tarzı uygulamalar hesap istemez; hyapps.app'teki günlük Queens bulmacası da tarayıcıda ücretsiz oynanır."),
+                        ("İpuçlu bir Queens uygulaması var mı?",
+                         "Birbdoku'nun ipuçları tekniğin adını söyler ve sonraki karenin neden X ya da kuş olması gerektiğini açıklar; yalnız cevabı göstermez."),
+                        ("İnternetsiz çalışan Queens uygulaması var mı?",
+                         "Evet. Birbdoku'nun bulmacaları internetsiz oynanır; yalnız haftalık sezon sıralaması ve Game Center internet ister.")]),
+    }),
+    dict(app="birbdoku", key="faq", img="play", langs={
+        "en": dict(path="/birbdoku/faq/",
+                   title="Birbdoku FAQ: Price, Ads, iPad, Offline, Daily Puzzle, Streaks and Languages",
+                   desc="Birbdoku is a cozy Queens-style logic puzzle for iPhone and iPad with two cockatiels. It is free to play with "
+                        "ads, every level can be played without paying, puzzles work offline and progress moves to a new device through "
+                        "your own iCloud. Short answers to the questions players ask most.",
+                   intro=["Short, plain answers to the questions people ask most about Birbdoku before and after they install it. If "
+                          "yours is not here, write to hyapps@outlook.com: a real person (the developer) answers."],
+                   sections=[
+                       ("Birbdoku at a glance", {"list": [
+                           "Genre: cozy logic puzzle with the Queens (Star Battle) rules; one bird in every row, column and color, birds never touch.",
+                           "Characters: two cockatiels, Pika (lutino, pink bow) and Chiko (grey).",
+                           "Devices: iPhone and iPad with iOS 17 or later. Rated 4+.",
+                           "Offline: puzzles yes; the season ranking, friends and Game Center use the internet.",
+                           "Modes: a level path from 4×4 to 10×10, hide-and-seek levels, Bird Duo (two birds per line, from level 50), a daily puzzle with a monthly calendar.",
+                           "Extras: a streak garden, a weekly season in groups of 50, friends with a player code, Game Center, iCloud saves.",
+                           "Languages: English, Turkish, German, French, Spanish, Italian, Portuguese (Brazil), Dutch, Russian, Japanese, Korean and Traditional Chinese.",
+                           "Made by: HY Apps, an independent one-person studio."]}),
+                   ],
+                   faq=[("Is Birbdoku free?",
+                         "Yes. It is free to download and every level, the daily puzzle and the streak garden can be played without paying. It shows ads, and optional in-app purchases remove them or add helpers."),
+                        ("How much do purchases cost?",
+                         "The price for your country is shown on the App Store page and on every button in the in-game shop. Prices differ by country, so this page does not list them."),
+                        ("When does Birbdoku show ads?",
+                         "The first levels have no ads. Later a small banner appears, and full-screen ads come only between levels, never in the middle of a board. Rewarded videos are always your choice: watch one to refill a helper or your lives."),
+                        ("How do I remove ads?",
+                         "Buy Remove ads (for one week or for good) or the Special Offer in the shop. Permanent items come back on a new device with Restore purchases."),
+                        ("How do I play?",
+                         "Tap a cell once for an X, twice for a bird. Every row, every column and every color needs exactly one bird, and birds may not touch, not even diagonally. Drag across the board to put an X on many cells."),
+                        ("Do I ever have to guess?",
+                         "No. Every board has exactly one solution that can be found by logic alone, including hide-and-seek levels where some colors are hidden."),
+                        ("What are the helpers?",
+                         "Hints explain the next logical step and name the technique. Binoculars show where one bird goes. Auto X puts the X marks around every bird for you. Revives let you carry on after losing your lives."),
+                        ("What happens when I place a wrong bird?",
+                         "You lose one of your three lives (feathers). When all three are gone, start the level again or use a revive to carry on."),
+                        ("When does the daily puzzle come out?",
+                         "Every day at 07:00 UTC, the same board for everyone. The calendar lets you play earlier days of the month, and each month a picture puzzle fills in as you solve. Today's board can also be played in the browser on hyapps.app."),
+                        ("How does the streak garden work?",
+                         "Clear any level on a day and Pika and Chiko's millet grows a little. Gifts arrive on day 3, 5 and 7. A water bottle saves a missed day so the streak goes on."),
+                        ("How does the weekly season work?",
+                         "From level 11, every level you clear adds the feathers you kept (up to 3). You race up to 49 other players in a group of 50, and a new season starts every Monday."),
+                        ("Does it work without internet?",
+                         "Yes for the puzzles. The season ranking, friends and Game Center update when you are online."),
+                        ("Does it work on iPad?",
+                         "Yes. Birbdoku runs on iPhone and iPad with iOS 17 or later, and purchases work on both with the same Apple Account."),
+                        ("Will my progress move to a new phone?",
+                         "Yes. With Save progress (iCloud) on, your progress follows your Apple Account to a new iPhone or iPad."),
+                        ("Is there a winter event?",
+                         "Yes. The Winter Garden runs from 15 December to 5 January: 20 snowy boards, a snowy look on the home screen and a snowman for the garden when you finish."),
+                        ("Is Birbdoku like LinkedIn Queens?",
+                         "It uses the same rules (also known as Star Battle) with birds instead of crowns, plus a level path, a daily puzzle and hints that explain the logic. It is not affiliated with LinkedIn."),
+                        ("Is it suitable for children?",
+                         "Birbdoku is rated 4+ and has no chat. Ads are filtered by content rating, and purchases go through the App Store, so Ask to Buy and Screen Time limits apply. Player names in the season are filtered and can be reported."),
+                        ("How can I contact you?",
+                         "Write to hyapps@outlook.com. The developer reads and answers every message.")]),
+        "tr": dict(path="/birbdoku/tr/sss/",
+                   title="Birbdoku SSS: Fiyat, Reklam, iPad, İnternetsiz Oyun, Günlük Bulmaca, Seri ve Diller",
+                   desc="Birbdoku, iki sultan papağanıyla iPhone ve iPad için rahat, Queens tarzı bir mantık bulmacası. Reklamlı ve "
+                        "ücretsiz oynanır, her bölüm ödeme yapmadan oynanır, bulmacalar internetsiz çalışır ve ilerleme kendi iCloud'un "
+                        "üzerinden yeni cihaza geçer. En çok sorulan sorulara kısa cevaplar.",
+                   intro=["Birbdoku'yu indirmeden önce ve sonra en çok sorulan sorulara kısa ve açık cevaplar. Sorunun cevabı burada "
+                          "yoksa hyapps@outlook.com adresine yaz: gerçek bir kişi (geliştirici) cevap verir."],
+                   sections=[
+                       ("Bir bakışta Birbdoku", {"list": [
+                           "Tür: Queens (Star Battle) kurallarıyla rahat bir mantık bulmacası; her satıra, sütuna ve renge bir kuş, kuşlar birbirine değmez.",
+                           "Karakterler: iki sultan papağanı, Pika (lutino, pembe fiyonk) ve Çiko (gri).",
+                           "Cihazlar: iOS 17 ve sonrası iPhone ve iPad. 4+ yaş.",
+                           "İnternet: bulmacalar için gerekmez; sezon sıralaması, arkadaşlar ve Game Center internet kullanır.",
+                           "Modlar: 4×4'ten 10×10'a seviye yolu, saklambaç seviyeleri, Kuş İkilisi (hat başına iki kuş, 50. seviyeden), aylık takvimli günlük bulmaca.",
+                           "Ek olarak: seri bahçesi, 50 kişilik gruplarda haftalık sezon, oyuncu koduyla arkadaşlar, Game Center, iCloud kaydı.",
+                           "Diller: Türkçe, İngilizce, Almanca, Fransızca, İspanyolca, İtalyanca, Portekizce (Brezilya), Felemenkçe, Rusça, Japonca, Korece ve Geleneksel Çince.",
+                           "Yapan: HY Apps, tek kişilik bağımsız bir stüdyo."]}),
+                   ],
+                   faq=[("Birbdoku ücretsiz mi?",
+                         "Evet. Ücretsiz indirilir; her bölüm, günlük bulmaca ve seri bahçesi ödeme yapmadan oynanır. Reklam gösterir; isteğe bağlı satın almalar reklamları kaldırır ya da yardımcı ekler."),
+                        ("Satın almalar ne kadar?",
+                         "Ülkene göre fiyat App Store sayfasında ve oyun içi mağazadaki her düğmede yazar. Fiyatlar ülkeye göre değiştiği için bu sayfada yazmıyoruz."),
+                        ("Birbdoku ne zaman reklam gösterir?",
+                         "İlk bölümlerde reklam yok. Sonra küçük bir banner çıkar; tam ekran reklamlar yalnız bölüm aralarında gelir, tahtanın ortasında hiç çıkmaz. Ödüllü videolar her zaman senin seçimin: bir yardımcıyı ya da canlarını doldurmak için izlersin."),
+                        ("Reklamları nasıl kaldırırım?",
+                         "Mağazadan Reklamları kaldır'ı (bir haftalık ya da kalıcı) veya Özel Teklif'i al. Kalıcı ürünler yeni cihazda Satın alımları geri yükle ile geri gelir."),
+                        ("Nasıl oynanır?",
+                         "Bir kareye bir kez dokununca X, iki kez dokununca kuş konur. Her satırda, her sütunda ve her renkte tam bir kuş olmalı; kuşlar çaprazdan bile birbirine değemez. Birçok kareye X koymak için parmağını sürükle."),
+                        ("Hiç tahmin etmem gerekir mi?",
+                         "Hayır. Her tahtanın yalnız mantıkla bulunabilen tam bir çözümü var; bazı renklerin gizli olduğu saklambaç seviyeleri de dahil."),
+                        ("Yardımcılar ne işe yarar?",
+                         "İpucu sonraki mantık adımını açıklar ve tekniğin adını söyler. Dürbün bir kuşun nereye gideceğini gösterir. Otomatik X her kuşun çevresine X'leri senin yerine koyar. Canlandırma canların bitince devam etmeni sağlar."),
+                        ("Yanlış kuş koyarsam ne olur?",
+                         "Üç canından (tüy) birini kaybedersin. Üçü de giderse bölüme baştan başla ya da canlandırmayla devam et."),
+                        ("Günlük bulmaca ne zaman gelir?",
+                         "Her gün 07:00 UTC'de (Türkiye saatiyle 10:00), herkese aynı tahta. Takvimden ayın önceki günlerini de oynayabilirsin; her ay çözdükçe tamamlanan bir resimli yapboz var. Bugünün tahtası hyapps.app'te tarayıcıda da çözülür."),
+                        ("Seri bahçesi nasıl işler?",
+                         "Bir gün herhangi bir bölümü geçince Pika ile Çiko'nun darısı biraz büyür. 3., 5. ve 7. günde hediye gelir. Suluk kaçırılan bir günü kurtarır, seri devam eder."),
+                        ("Haftalık sezon nasıl işler?",
+                         "11. seviyeden sonra geçtiğin her bölüm koruduğun tüyleri (en fazla 3) ekler. 50 kişilik bir grupta 49 oyuncuyla yarışırsın; her pazartesi yeni sezon başlar."),
+                        ("İnternetsiz çalışır mı?",
+                         "Bulmacalar için evet. Sezon sıralaması, arkadaşlar ve Game Center çevrimiçi olunca güncellenir."),
+                        ("iPad'de çalışır mı?",
+                         "Evet. Birbdoku iOS 17 ve sonrası iPhone ve iPad'de çalışır; satın almalar aynı Apple Hesabı ile ikisinde de geçerlidir."),
+                        ("İlerlemem yeni telefonuma geçer mi?",
+                         "Evet. İlerlemeyi kaydet (iCloud) açıksa ilerlemen Apple Hesabınla yeni iPhone ya da iPad'ine gelir."),
+                        ("Kış etkinliği var mı?",
+                         "Evet. Kış Bahçesi 15 Aralık – 5 Ocak arası açık: 20 karlı tahta, ana sayfada kış görünümü ve bitirince bahçe için bir kardan adam."),
+                        ("LinkedIn Queens gibi mi?",
+                         "Aynı kuralları (Star Battle olarak da bilinir) taç yerine kuşlarla kullanır; seviye yolu, günlük bulmaca ve mantığı açıklayan ipuçları ekler. LinkedIn ile bağlantısı yoktur."),
+                        ("Çocuklar için uygun mu?",
+                         "Birbdoku 4+ yaş derecelendirmeli ve sohbet içermez. Reklamlar içerik derecesine göre süzülür; satın almalar App Store üzerinden yapılır, Satın Alma İzni ve Ekran Süresi sınırları geçerlidir. Sezondaki oyuncu adları süzülür ve bildirilebilir."),
+                        ("Size nasıl ulaşırım?",
+                         "hyapps@outlook.com adresine yaz. Geliştirici her mesajı okur ve cevaplar.")]),
+    }),
+]
+EXTRA += BIRB_MORE
+
 EXTRA_RELATED = {  # existing guides of each app, shown under the new pages
     "brickhaven": {lang: [(BG[lang][k][1].split(":")[0], BG[lang][k][0]) for k in ("cozy", "tips", "buildings", "design")] for lang in ("en", "tr")},
     "glowfly": {lang: [(GG[lang][k][1].split(":")[0], GG[lang][k][0]) for k in ("idle", "offline", "tips")] for lang in ("en", "tr")},

@@ -66,7 +66,8 @@ T = {
         guides=[("How to play Queens: the rules", "/birbdoku/queens-puzzle-rules/"), ("Queens strategy: 6 techniques", "/birbdoku/queens-strategy/"),
                 ("A LinkedIn Queens alternative", "/birbdoku/linkedin-queens-alternative/"), ("A cockatiel game for iPhone", "/birbdoku/cockatiel-game/"),
                 ("Bird games for iPhone", "/birbdoku/bird-games-iphone/"), ("Games like sudoku", "/birbdoku/games-like-sudoku/"),
-                ("Daily puzzle games like Wordle", "/birbdoku/daily-puzzle-games-like-wordle/"), ("A daily brain teaser habit", "/birbdoku/daily-brain-teaser/")],
+                ("Daily puzzle games like Wordle", "/birbdoku/daily-puzzle-games-like-wordle/"), ("A daily brain teaser habit", "/birbdoku/daily-brain-teaser/"),
+                ("Best Queens puzzle apps for iPhone", "/birbdoku/best-queens-puzzle-apps-iphone/"), ("Birbdoku FAQ", "/birbdoku/faq/")],
         made="Made with care by an independent developer.", footer_privacy="Privacy policy",
     ),
     "tr": dict(
@@ -113,7 +114,8 @@ T = {
         guides=[("Queens nasıl oynanır: kurallar", "/birbdoku/tr/queens-nasil-oynanir/"), ("Queens taktikleri: 6 teknik", "/birbdoku/tr/queens-stratejileri/"),
                 ("LinkedIn Queens alternatifi", "/birbdoku/tr/linkedin-queens-alternatifi/"), ("Sultan papağanı oyunu", "/birbdoku/tr/sultan-papagani-oyunu/"),
                 ("Kuş oyunları", "/birbdoku/tr/kus-oyunlari/"), ("Sudoku benzeri oyunlar", "/birbdoku/tr/sudoku-benzeri-oyunlar/"),
-                ("Wordle gibi günlük bulmacalar", "/birbdoku/tr/wordle-gibi-gunluk-bulmaca-oyunlari/"), ("Zeka oyunu: günlük 5 dakika", "/birbdoku/tr/zeka-oyunu/")],
+                ("Wordle gibi günlük bulmacalar", "/birbdoku/tr/wordle-gibi-gunluk-bulmaca-oyunlari/"), ("Zeka oyunu: günlük 5 dakika", "/birbdoku/tr/zeka-oyunu/"),
+                ("En iyi Queens bulmaca uygulamaları", "/birbdoku/tr/en-iyi-queens-bulmaca-uygulamalari/"), ("Birbdoku SSS", "/birbdoku/tr/sss/")],
         made="Bağımsız bir geliştirici tarafından özenle yapıldı.", footer_privacy="Gizlilik politikası",
     ),
 }
@@ -143,6 +145,9 @@ def page(t):
         "keywords": ("cockatiel game, bird puzzle game, parrot game, logic puzzle, queens puzzle, star battle, daily puzzle, cozy game, brain teaser, cute animal puzzle"
                      if lang == "en" else "sultan papağanı oyunu, kuş oyunu, kuş bulmaca, papağan oyunu, mantık bulmacası, queens bulmaca, zeka oyunu, günlük bulmaca"),
         "isFamilyFriendly": True,
+        "softwareVersion": "1.2", "datePublished": "2026-11-24", "contentRating": "4+", "isAccessibleForFree": True,
+        "availableLanguage": ["en", "tr", "de", "fr", "es", "it", "pt-BR", "nl", "ru", "ja", "ko", "zh-Hant"],
+        "subjectOf": {"@type": "WebPage", "name": "Birbdoku FAQ", "url": "https://hyapps.app/birbdoku/faq/"},
         "featureList": [f"{f[1]}: {f[2]}" for f in t["features"]],
         "author": {"@type": "Organization", "name": "HY Apps", "url": "https://hyapps.app/"},
         "publisher": {"@type": "Organization", "name": "HY Apps", "url": "https://hyapps.app/", "email": "hyapps@outlook.com"},

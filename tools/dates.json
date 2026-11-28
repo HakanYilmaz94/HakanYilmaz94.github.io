@@ -1105,34 +1105,44 @@
 "published": "2026-11-21"
 },
 "/birbdoku/": {
-"hash": "8a7bddf691b8e787",
-"modified": "2026-11-25",
+"hash": "2c8f3f1e6966b532",
+"modified": "2026-11-28",
 "published": "2026-11-23"
 },
+"/birbdoku/best-queens-puzzle-apps-iphone/": {
+"hash": "495a5b98b042e377",
+"modified": "2026-11-28",
+"published": "2026-11-28"
+},
 "/birbdoku/bird-games-iphone/": {
-"hash": "b08f82e60e41c400",
-"modified": "2026-11-25",
+"hash": "039d1b8f36a23650",
+"modified": "2026-11-28",
 "published": "2026-11-25"
 },
 "/birbdoku/cockatiel-game/": {
-"hash": "26630549cf05ca45",
-"modified": "2026-11-25",
+"hash": "998c1aa97a1071ea",
+"modified": "2026-11-28",
 "published": "2026-11-25"
 },
 "/birbdoku/daily-brain-teaser/": {
-"hash": "05ff5d5c85fbce42",
-"modified": "2026-11-25",
+"hash": "0e38685343e06b45",
+"modified": "2026-11-28",
 "published": "2026-11-25"
 },
 "/birbdoku/daily-puzzle-games-like-wordle/": {
-"hash": "88f395fc08c026a1",
-"modified": "2026-11-25",
+"hash": "5263f238b7329e46",
+"modified": "2026-11-28",
 "published": "2026-11-25"
 },
 "/birbdoku/daily-queens-puzzle/": {
 "hash": "2d24f501b4142a57",
 "modified": "2026-11-25",
 "published": "2026-11-25"
+},
+"/birbdoku/faq/": {
+"hash": "6f0bb90b92c758a6",
+"modified": "2026-11-28",
+"published": "2026-11-28"
 },
 "/birbdoku/games-like-sudoku/": {
 "hash": "09a25924f664b377",
@@ -1160,9 +1170,14 @@
 "published": "2026-11-25"
 },
 "/birbdoku/tr/": {
-"hash": "7dc4eb47c8b7193c",
-"modified": "2026-11-25",
+"hash": "0fa38ae1cd7a3750",
+"modified": "2026-11-28",
 "published": "2026-11-23"
+},
+"/birbdoku/tr/en-iyi-queens-bulmaca-uygulamalari/": {
+"hash": "21af6c7e49240bc0",
+"modified": "2026-11-28",
+"published": "2026-11-28"
 },
 "/birbdoku/tr/gunluk-queens-bulmacasi/": {
 "hash": "155df9a9ac93e4f4",
@@ -1170,8 +1185,8 @@
 "published": "2026-11-25"
 },
 "/birbdoku/tr/kus-oyunlari/": {
-"hash": "4d97fbd3d7cde045",
-"modified": "2026-11-25",
+"hash": "e4e5a260fdd044a5",
+"modified": "2026-11-28",
 "published": "2026-11-25"
 },
 "/birbdoku/tr/linkedin-queens-alternatifi/": {
@@ -1189,24 +1204,29 @@
 "modified": "2026-11-25",
 "published": "2026-11-25"
 },
+"/birbdoku/tr/sss/": {
+"hash": "f976345323bc73e8",
+"modified": "2026-11-28",
+"published": "2026-11-28"
+},
 "/birbdoku/tr/sudoku-benzeri-oyunlar/": {
 "hash": "581550843e2d8612",
 "modified": "2026-11-25",
 "published": "2026-11-25"
 },
 "/birbdoku/tr/sultan-papagani-oyunu/": {
-"hash": "647fb97cc3a79f57",
-"modified": "2026-11-25",
+"hash": "c4d629c54dc749ed",
+"modified": "2026-11-28",
 "published": "2026-11-25"
 },
 "/birbdoku/tr/wordle-gibi-gunluk-bulmaca-oyunlari/": {
-"hash": "4a862a2ab3563387",
-"modified": "2026-11-25",
+"hash": "18cbb955670a6851",
+"modified": "2026-11-28",
 "published": "2026-11-25"
 },
 "/birbdoku/tr/zeka-oyunu/": {
-"hash": "ea611af096ab4329",
-"modified": "2026-11-25",
+"hash": "1304a2acdecfaa05",
+"modified": "2026-11-28",
 "published": "2026-11-25"
 },
 "/brickhaven/": {
