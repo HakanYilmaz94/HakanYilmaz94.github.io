@@ -53,7 +53,7 @@ T = {
                desc="Facts, icons, screenshots and contact for HY Apps, an independent studio making calm games and apps for iPhone and iPad.",
                about_h="About the studio",
                about="HY Apps is an independent studio: one developer who designs, codes and draws every app and game. Our games are calm, "
-                     "fair and private: no accounts, no tracking for advertising, everything explained in plain words. Pages and apps are "
+                     "fair and private: no accounts, no tracking for advertising without your permission, everything explained in plain words. Pages and apps are "
                      "in English and Turkish; newer games add German, French, Spanish, Italian, Portuguese, Russian, Japanese, Korean and Chinese.",
                facts=[("Studio", "HY Apps (independent, one developer)"), ("Since", "2026"), ("Platforms", "iPhone, iPad"),
                       ("Website", "hyapps.app"), ("Press and support", "hyapps@outlook.com")],
@@ -66,7 +66,7 @@ T = {
                desc="iPhone ve iPad için sakin oyunlar ve uygulamalar yapan bağımsız stüdyo HY Apps için bilgiler, simgeler, ekran görüntüleri ve iletişim.",
                about_h="Stüdyo hakkında",
                about="HY Apps bağımsız bir stüdyo: her uygulamayı ve oyunu tasarlayan, kodlayan ve çizen tek bir geliştirici. Oyunlarımız "
-                     "sakin, adil ve gizliliğe saygılı: hesap yok, reklam için takip yok, her şey sade bir dille anlatılır. Sayfalar ve "
+                     "sakin, adil ve gizliliğe saygılı: hesap yok, izninsiz reklam takibi yok, her şey sade bir dille anlatılır. Sayfalar ve "
                      "uygulamalar Türkçe ve İngilizce; yeni oyunlarda Almanca, Fransızca, İspanyolca, İtalyanca, Portekizce, Rusça, Japonca, Korece ve Çince de var.",
                facts=[("Stüdyo", "HY Apps (bağımsız, tek geliştirici)"), ("Kuruluş", "2026"), ("Platformlar", "iPhone, iPad"),
                       ("Web sitesi", "hyapps.app"), ("Basın ve destek", "hyapps@outlook.com")],

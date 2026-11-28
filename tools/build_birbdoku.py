@@ -246,14 +246,19 @@ def page(t):
 
 PRIVACY = {
     "en": dict(
-        h="Privacy Policy", date=f"{NAME} · Effective November 25, 2026 (version 1.1)",
+        h="Privacy Policy", date=f"{NAME} · Effective November 27, 2026 (version 1.2)",
         sections=[
-            (None, "Birbdoku is a logic puzzle game. It needs no account and does not track you. From version 1.1 it shows ads, "
-                   "offers optional in-app purchases and uses anonymous analytics. This page explains, in plain words, what the "
+            (None, "Birbdoku is a logic puzzle game. It needs no account. From version 1.1 it shows ads, "
+                   "offers optional in-app purchases and uses anonymous analytics. From version 1.2 it asks your permission before ads may track you. This page explains, in plain words, what the "
                    "game stores, what other players can see, what is shared with whom, and where."),
-            ("No account, no tracking", "You do not need an account to play. We never ask for your e-mail address, contacts or "
-             "precise location. The game does not ask for tracking permission and does not use the advertising identifier "
-             "(IDFA). Nothing collected is linked to your name or Apple Account."),
+            ("No account", "You do not need an account to play. We never ask for your e-mail address, contacts or "
+             "precise location. Nothing we collect is linked to your name or Apple Account."),
+            ("Tracking permission (App Tracking Transparency)", "From version 1.2, before ads start, the game shows Apple's "
+             "\"Allow to track\" prompt once. If you allow it, Google AdMob may use your device's advertising identifier (IDFA) "
+             "to show ads that are more relevant to you and to measure them. If you ask the app not to track, the IDFA is not "
+             "shared and you still see ads, just less personalized ones. The game works the same either way. You can change "
+             "your answer at any time in the iOS Settings app → Privacy & Security → Tracking. We never use the IDFA ourselves "
+             "and never combine it with other data."),
             ("Stored on your device and in your iCloud", "Your progress and settings are stored on your device. With \"Save progress "
              "(iCloud)\" on, the game also keeps them in your own iCloud (iCloud key-value storage) so a new device can carry on. "
              "We cannot see or read this data; it is handled by Apple under "
@@ -288,20 +293,25 @@ PRIVACY = {
             ("Children", "Birbdoku is not directed at children under 13 and has no chat. Ads are filtered by content rating so that "
              "mature or adult ads are not shown. Other players only see the profile details described above."),
             ("Your choices", "Turn off \"Save progress (iCloud)\", Game Center or the season ranking, change your ad consent in "
-             "Settings, and delete all your data by deleting the app (and its iCloud data in Settings → your name → iCloud). To "
+             "Settings and the tracking permission in iOS Settings → Privacy & Security → Tracking, and delete all your data by deleting the app (and its iCloud data in Settings → your name → iCloud). To "
              "have a season entry or your public profile removed, write to us."),
             ("Changes and contact", "If a future version changes any of this, this page will say so first, with a new date. "
              "Questions: " + MAIL + "."),
         ]),
     "tr": dict(
-        h="Gizlilik Politikası", date="Birbdoku: Kuş Bulmaca Oyunu · Yürürlük: 25 Kasım 2026 (1.1 sürümü)",
+        h="Gizlilik Politikası", date="Birbdoku: Kuş Bulmaca Oyunu · Yürürlük: 27 Kasım 2026 (1.2 sürümü)",
         sections=[
-            (None, "Birbdoku bir mantık bulmacası oyunudur. Hesap gerektirmez ve seni izlemez. 1.1 sürümünden itibaren reklam "
-                   "gösterir, isteğe bağlı uygulama içi satın alma sunar ve anonim analitik kullanır. Bu sayfa oyunun neyi nerede "
+            (None, "Birbdoku bir mantık bulmacası oyunudur. Hesap gerektirmez. 1.1 sürümünden itibaren reklam "
+                   "gösterir, isteğe bağlı uygulama içi satın alma sunar ve anonim analitik kullanır. 1.2 sürümünden itibaren reklamların seni izleyebilmesi için önce iznini ister. Bu sayfa oyunun neyi nerede "
                    "sakladığını, diğer oyuncuların ne gördüğünü ve neyin kiminle paylaşıldığını sade bir dille anlatır."),
-            ("Hesap yok, izleme yok", "Oynamak için hesap gerekmez. E-posta adresini, kişilerini ya da kesin konumunu hiçbir zaman "
-             "istemeyiz. Oyun izleme izni istemez ve reklam kimliğini (IDFA) kullanmaz. Toplanan hiçbir şey adına ya da Apple "
-             "Hesabına bağlanmaz."),
+            ("Hesap yok", "Oynamak için hesap gerekmez. E-posta adresini, kişilerini ya da kesin konumunu hiçbir zaman "
+             "istemeyiz. Topladığımız hiçbir şey adına ya da Apple Hesabına bağlanmaz."),
+            ("İzleme izni (App Tracking Transparency)", "1.2 sürümünden itibaren oyun, reklamlar başlamadan önce Apple'ın "
+             "\"İzlemeye izin ver\" penceresini bir kez gösterir. İzin verirsen Google AdMob, sana daha ilgili reklamlar göstermek "
+             "ve onları ölçmek için cihazının reklam kimliğini (IDFA) kullanabilir. Uygulamadan izlememesini istersen IDFA "
+             "paylaşılmaz; reklam yine görürsün, yalnız daha az kişiselleştirilmiş olur. Oyun iki durumda da aynı çalışır. "
+             "Cevabını istediğin zaman iOS Ayarlar → Gizlilik ve Güvenlik → İzleme'den değiştirebilirsin. IDFA'yı kendimiz "
+             "hiç kullanmayız ve başka verilerle birleştirmeyiz."),
             ("Cihazında ve iCloud'unda saklananlar", "İlerlemen ve ayarların cihazında saklanır. \"İlerlemeyi kaydet (iCloud)\" açıksa "
              "oyun bunları yeni bir cihazda devam edebilmen için kendi iCloud'unda (iCloud anahtar-değer deposu) da tutar. Bu "
              "verileri göremeyiz; Apple tarafından "
@@ -335,7 +345,7 @@ PRIVACY = {
             ("Çocuklar", "Birbdoku 13 yaş altı çocuklara yönelik değildir ve sohbet içermez. Reklamlar içerik derecesine göre süzülür; "
              "yetişkinlere yönelik reklamlar gösterilmez. Diğer oyuncular yalnız yukarıda anlatılan profil bilgilerini görür."),
             ("Seçimlerin", "\"İlerlemeyi kaydet (iCloud)\"u, Game Center'ı ya da sezon sıralamasını kapatabilir, reklam iznini "
-             "Ayarlar'dan değiştirebilir, uygulamayı (ve Ayarlar → adın → iCloud'daki verisini) silerek bütün verilerini "
+             "Ayarlar'dan, izleme iznini iOS Ayarlar → Gizlilik ve Güvenlik → İzleme'den değiştirebilir, uygulamayı (ve Ayarlar → adın → iCloud'daki verisini) silerek bütün verilerini "
              "silebilirsin. Bir sezon kaydının ya da herkese açık profilinin silinmesini istersen bize yaz."),
             ("Değişiklikler ve iletişim", "İleriki bir sürüm bunlardan birini değiştirirse bu sayfa önce bunu yeni tarihle yazar. "
              "Sorular için: " + MAIL + "."),
@@ -360,7 +370,7 @@ def privacy():
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Birbdoku Privacy Policy · Gizlilik Politikası</title>
-  <meta name="description" content="Birbdoku privacy policy: no account, no tracking; ads (AdMob), in-app purchases, anonymous analytics, iCloud progress, friends, Game Center and the weekly season ranking explained.">
+  <meta name="description" content="Birbdoku privacy policy: no account; ads (AdMob) with Apple's tracking permission, in-app purchases, anonymous analytics, iCloud progress, friends, Game Center and the weekly season ranking explained.">
   <link rel="canonical" href="https://hyapps.app/birbdoku/privacy.html">
   <link rel="icon" href="/birbdoku/img/icon.png">
   <link rel="stylesheet" href="/birbdoku/birbdoku.css">
