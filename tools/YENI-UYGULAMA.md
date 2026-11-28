@@ -1,0 +1,52 @@
+# hyapps.app: yeni uygulama (ya da büyük sürüm) kontrol listesi
+
+Arama motorları ve yapay zekâ asistanları (ChatGPT, Copilot, Claude, Perplexity) uygulamayı bulup önersin diye. Yeni bir
+uygulama siteye eklenince ya da gizliliği/fiyatı/özellikleri değiştiren bir sürüm çıkınca baştan sona geç. (2026-11-28)
+
+## Sayfalar
+- [ ] `tools/build_<app>.py` tanıtım sayfası (EN + TR): `VideoGame`/`MobileApplication` şeması (`softwareVersion`,
+      `datePublished`, `contentRating`, `availableLanguage`, `screenshot`), FAQPage, rehber bağlantıları. Onay gelince `LIVE = True`.
+- [ ] `<app>/privacy.html` (EN + TR): uygulamanın **şu anki** davranışıyla aynı olmalı. ATT, reklam, analitik, CloudKit
+      değişince politikayı ve yürürlük tarihini güncelle (Birbdoku 1.2'de ATT eklenmişti ama politika "izleme izni istemez" diyordu).
+- [ ] Stüdyo genelindeki iddialar (`index.html`, `tr/index.html`, `tools/build_press.py`, `llms.txt`): "takip yok", "reklamsız"
+      gibi cümleler yeni uygulamayla çelişmesin.
+- [ ] Rehberler `tools/build_guides.py` (`EXTRA` listesi kalıbı):
+  - **SSS sayfası** `/<app>/faq/` + `/<app>/tr/sss/` (bir bakış listesi + 15–18 soru: fiyat, reklam, iPad, internetsiz,
+    iCloud, diller, çocuklar, iletişim). Fiyat ve reklam sıklığı yazma (değişir).
+  - **Dürüst karşılaştırma** ("Best … for iPhone": nasıl seçilir listesi + 4–6 seçenek). Rakiplerin puanı/fiyatı yok,
+    yalnız doğrulanmış bilinen bilgiler; bizim uygulama "bizim oyunumuz" diye belirtilir. Rakip adı sitede serbest,
+    mağaza kelimelerinde yasak.
+  - "X alternatifi", "X gibi oyunlar", başlangıç rehberi, kurallar/strateji.
+- [ ] OG görselleri `swift tools/og.swift`.
+
+## Yapay zekâ dosyaları
+- [ ] `llms.txt` **elle yazılır**: "Games and apps" satırı (ne olduğu, özellikler, fiyat modeli, "Good fit for people who …",
+      FAQ adresi) + "Guides" altına yeni rehberler + "Privacy" satırı.
+- [ ] `tools/build_llms.py` `APPS` listesine ekle → `llms-full.txt` (tanıtım sayfasının şemasından okunur).
+- [ ] `robots.txt` zaten tüm yapay zekâ botlarına açık; dokunma.
+
+## Üret ve yayınla
+```
+python3 -I tools/build_<app>.py && python3 -I tools/build_guides.py && python3 -I tools/build_llms.py
+```
+- [ ] Meta açıklamalar ≤ 160 karakter (Bing hata sayar; 2026-11-28'de 52 rehber sayfası uzundu, ana sayfa düzeltildi).
+- [ ] Commit + push, 1–2 dk bekle, `python3 -I tools/indexnow.py <değişen adresler>`.
+
+## Bing Webmaster Tools (ChatGPT araması ve Copilot Bing dizinini kullanır)
+Hesap: Hakan'ın Microsoft hesabı, site Google Search Console'dan içe aktarıldı (2026-11-28). Tarayıcı: Hakan'ın Chrome'u
+(Claude in Chrome); uygulamadaki tarayıcıda Microsoft girişi yok.
+- [ ] **Sitemaps:** `https://hyapps.app/sitemap.xml` gönderildi (2026-11-28). Yeni sitemap gerekmez, kendiliğinden okunur.
+- [ ] **URL Submission** (`bing.com/webmasters/submiturl?siteUrl=https://hyapps.app/`): yeni tanıtım sayfası + SSS +
+      önemli rehberler (günde 100 adres kotası).
+- [ ] **URL Inspection:** tanıtım sayfası "Indexed successfully" olana dek haftada bir bak; değilse Request indexing.
+- [ ] **IndexNow** ekranı Bing'e doğrudan gelen gönderimleri gösterir; `indexnow.py` api.indexnow.org'a gönderir (Bing'e de
+      ulaşır, ekranda geç/az görünebilir).
+
+### Durum 2026-11-28
+Bing dizininde yalnız ana sayfa vardı; `/birbdoku/` (25 Kas'tan beri) ve `/brickhaven/` (1 Kas'tan beri) "Discovered but
+not crawled". Sitemap gönderildi, 16 adres URL Submission ile, 311 adres doğrudan Bing IndexNow ile gönderildi. Birkaç gün
+sonra URL Inspection'da tekrar bak. Yeni alan adında taramayı en çok dış bağlantılar (backlink) hızlandırır.
+
+## Site dışı (Hakan)
+- [ ] AlternativeTo, Product Hunt, ilgili Reddit toplulukları (önce yorumlarla karma biriktir; haftalık self-promotion
+      başlıkları), basın kitiyle küçük bloglar.
