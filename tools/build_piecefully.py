@@ -11,7 +11,7 @@ LIVE = False
 
 PRIVACY = {
     "en": dict(h="Privacy Policy", date=f"{NAME} · Effective November 29, 2026", sections=[
-        (None, "Piecefully is a jigsaw puzzle game with pictures and a picture story. It needs no account. It shows ads, may "
+        (None, "Piecefully is a jigsaw puzzle game with realistic pictures. It needs no account. It shows ads, may "
                "offer optional in-app purchases, sends anonymous usage statistics, and asks your permission before ads may "
                "track you. This page explains in plain words what the game stores, what is shared with whom, and why."),
         ("No account", "You do not need an account to play. We never ask for your name, e-mail address, contacts or precise "
@@ -58,7 +58,7 @@ PRIVACY = {
          "Questions: " + MAIL + "."),
     ]),
     "tr": dict(h="Gizlilik Politikası", date=f"{NAME} · Yürürlük: 29 Kasım 2026", sections=[
-        (None, "Piecefully, resimli ve resimlerle anlatılan bir hikâyesi olan bir yapboz oyunudur. Hesap gerektirmez. Reklam "
+        (None, "Piecefully, gerçekçi resimlerden oluşan bir yapboz oyunudur. Hesap gerektirmez. Reklam "
                "gösterir, isteğe bağlı uygulama içi satın alma sunabilir, anonim kullanım istatistikleri gönderir ve reklamların "
                "seni izleyebilmesi için önce iznini ister. Bu sayfa oyunun neyi sakladığını, neyin kiminle ve neden "
                "paylaşıldığını sade bir dille anlatır."),
@@ -146,7 +146,7 @@ def support():
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{NAME} · Support</title>
-  <meta name="description" content="Piecefully: a cozy shattered-glass jigsaw puzzle game with colorful pictures and a picture story. Support and contact.">
+  <meta name="description" content="Piecefully: a calm shattered-glass jigsaw puzzle game with 200 realistic photos of world wonders and beautiful places. Support and contact.">
   <link rel="canonical" href="https://hyapps.app/piecefully/">
   <link rel="icon" href="/piecefully/img/icon.png">
   <link rel="stylesheet" href="/piecefully/piecefully.css">
@@ -158,14 +158,14 @@ def support():
   <section lang="en">
     <p><img src="img/icon.png" alt="Piecefully icon" width="96" height="96" style="border-radius:22px"></p>
     <h1>{NAME}</h1>
-    <p>Put shattered pictures back together, piece by piece: colorful scenes, a picture story to uncover, and a cozy craft-album look.{"" if LIVE else " Coming soon to the App Store."}</p>
+    <p>Put shattered pictures back together, piece by piece: 200 realistic photos of world wonders, landmarks and nature, and a cozy craft-album look.{"" if LIVE else " Coming soon to the App Store."}</p>
     <h2 id="support">Support</h2>
     <p>Questions, bugs or ideas: {MAIL}. Please include your device model and iOS version.</p>
     <p><a href="privacy.html">Privacy Policy</a></p>
   </section>
   <section lang="tr" id="tr">
     <h1>Piecefully: Yapboz</h1>
-    <p>Kırık resimleri parça parça birleştir: renkli sahneler, açtıkça ilerleyen resimli bir hikâye ve el işi albüm havası.{"" if LIVE else " Yakında App Store'da."}</p>
+    <p>Kırık resimleri parça parça birleştir: dünya harikaları, ünlü yapılar ve doğadan 200 gerçekçi fotoğraf ve el işi albüm havası.{"" if LIVE else " Yakında App Store'da."}</p>
     <h2>Destek</h2>
     <p>Soru, hata ya da fikir için: {MAIL}. Lütfen cihaz modelini ve iOS sürümünü de yaz.</p>
     <p><a href="privacy.html#tr">Gizlilik Politikası</a></p>
