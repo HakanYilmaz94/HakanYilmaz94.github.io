@@ -34,6 +34,9 @@ PRIVACY = {
          "Settings → Ad privacy choices. See <a href=\"https://policies.google.com/technologies/partner-sites\">how Google "
          "uses information from apps that use its services</a> and <a href=\"https://policies.google.com/privacy\">Google's "
          "privacy policy</a>. Buying \"Remove ads\" stops the banner and between-level ads; rewarded ads stay optional."),
+        ("iCloud backup", "Your game progress (finished levels, coins, boosters and statistics) is saved in your own iCloud "
+         "account through Apple's iCloud key-value storage, so it comes back on a new device. We cannot see this data; you "
+         "can remove it by turning off iCloud for Piecefully in iOS Settings."),
         ("In-app purchases", "Any purchases are handled entirely by Apple through the App Store. We never see your payment "
          "details; the game only learns which item was bought so it can deliver it. \"Restore purchases\" brings back "
          "permanent items."),
@@ -82,6 +85,9 @@ PRIVACY = {
          "<a href=\"https://policies.google.com/technologies/partner-sites?hl=tr\">Google, hizmetlerini kullanan uygulamalardaki "
          "bilgileri nasıl kullanır</a> ve <a href=\"https://policies.google.com/privacy?hl=tr\">Google gizlilik politikası</a>. "
          "\"Reklamları kaldır\" alınınca banner ve seviye arası reklamlar durur; ödüllü reklamlar isteğe bağlı kalır."),
+        ("iCloud yedeği", "Oyun ilerlemen (biten seviyeler, puanlar, güçlendiriciler ve istatistikler) Apple'ın iCloud anahtar-değer "
+         "depolaması ile kendi iCloud hesabına kaydedilir; böylece yeni cihazda geri gelir. Bu veriyi biz göremeyiz; iOS "
+         "Ayarlar'da Piecefully için iCloud'u kapatarak kaldırabilirsin."),
         ("Uygulama içi satın almalar", "Satın almaları tamamen Apple, App Store üzerinden yürütür. Ödeme bilgilerini hiçbir zaman "
          "görmeyiz; oyun yalnız hangi ürünün alındığını öğrenir ve onu verir. \"Satın alımları geri yükle\" kalıcı ürünleri geri getirir."),
         ("Anonim kullanım istatistikleri (Firebase)", "App Store'dan kurulan kopyalar Google Analytics for Firebase'e anonim "
