@@ -539,13 +539,13 @@ BIRB_FACTS = {
            "Hints that name the technique and explain the next step; binoculars find one bird; Auto X marks the obvious cells.",
            "Two cockatiels, Pika and Chiko, with a different face in every cell, and a streak garden that grows each day you play.",
            "A weekly season in groups of 50 players, friends with player codes, Game Center leaderboards and achievements.",
-           "iPhone and iPad, 12 languages, puzzles work offline. Free to play with ads; optional purchases remove them or add helpers."],
+           "iPhone and iPad, 23 languages, puzzles work offline. Free to play with ads; optional purchases remove them or add helpers."],
     "tr": ["Her gün 07:00 UTC'de (TR 10:00) herkese aynı yeni günlük bulmaca (20. seviyeden sonra).",
            "4×4 başlangıç tahtasından 10×10'a uzun bir seviye yolu; saklambaç seviyeleri ve 50. seviyeden sonra Kuş İkilisi (hat başına iki kuş).",
            "Tekniğin adını söyleyip sonraki adımı anlatan ipuçları; bir kuşu bulan dürbün; belli kareleri işaretleyen Otomatik X.",
            "Her karede farklı yüzüyle iki sultan papağanı Pika ve Çiko, oynadığın her gün büyüyen bir seri bahçesi.",
            "50 kişilik gruplarda haftalık sezon, oyuncu koduyla arkadaşlar, Game Center sıralamaları ve başarımlar.",
-           "iPhone ve iPad, 12 dil, bulmacalar internetsiz. Reklamlı ve ücretsiz; isteğe bağlı satın almalar reklamı kaldırır ya da yardımcı ekler."],
+           "iPhone ve iPad, 23 dil, bulmacalar internetsiz. Reklamlı ve ücretsiz; isteğe bağlı satın almalar reklamı kaldırır ya da yardımcı ekler."],
 }
 
 
@@ -2633,7 +2633,7 @@ BIRB_MORE = [
                            "Offline: puzzles yes; the season ranking, friends and Game Center use the internet.",
                            "Modes: a level path from 4×4 to 10×10, hide-and-seek levels, Bird Duo (two birds per line, from level 50), a daily puzzle with a monthly calendar.",
                            "Extras: a streak garden, a weekly season in groups of 50, friends with a player code, Game Center, iCloud saves.",
-                           "Languages: English, Turkish, German, French, Spanish, Italian, Portuguese (Brazil), Dutch, Russian, Japanese, Korean and Traditional Chinese.",
+                           "Languages: 23, English, Turkish, German, French, Spanish, Italian, Portuguese (Brazil), Dutch, Swedish, Danish, Norwegian, Finnish, Polish, Russian, Japanese, Korean, Chinese (Simplified and Traditional), Indonesian, Thai, Vietnamese, Arabic and Hebrew.",
                            "Made by: HY Apps, an independent one-person studio."]}),
                    ],
                    faq=[("Is Birbdoku free?",
@@ -2687,7 +2687,7 @@ BIRB_MORE = [
                            "İnternet: bulmacalar için gerekmez; sezon sıralaması, arkadaşlar ve Game Center internet kullanır.",
                            "Modlar: 4×4'ten 10×10'a seviye yolu, saklambaç seviyeleri, Kuş İkilisi (hat başına iki kuş, 50. seviyeden), aylık takvimli günlük bulmaca.",
                            "Ek olarak: seri bahçesi, 50 kişilik gruplarda haftalık sezon, oyuncu koduyla arkadaşlar, Game Center, iCloud kaydı.",
-                           "Diller: Türkçe, İngilizce, Almanca, Fransızca, İspanyolca, İtalyanca, Portekizce (Brezilya), Felemenkçe, Rusça, Japonca, Korece ve Geleneksel Çince.",
+                           "Diller: 23 dil, Türkçe, İngilizce, Almanca, Fransızca, İspanyolca, İtalyanca, Portekizce (Brezilya), Felemenkçe, İsveççe, Danca, Norveççe, Fince, Lehçe, Rusça, Japonca, Korece, Çince (Basitleştirilmiş ve Geleneksel), Endonezce, Tayca, Vietnamca, Arapça ve İbranice.",
                            "Yapan: HY Apps, tek kişilik bağımsız bir stüdyo."]}),
                    ],
                    faq=[("Birbdoku ücretsiz mi?",

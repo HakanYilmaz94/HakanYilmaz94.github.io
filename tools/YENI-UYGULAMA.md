@@ -57,7 +57,7 @@ sayfası, kısa dua/hadis/ayet alt sayfaları, gizlilik/destek, Crownly yönlend
 
 ### Birbdoku 2026-11-30
 Sayfa 1.2.1'e göre (12 dil). Gizlilik: Game Center takma adının profil adına bir kez kopyalanması (1.2.1) eklendi.
-**1.3 onaylanınca** (23 dil, incelemede): `build_birbdoku.py` `softwareVersion` 1.3 + `availableLanguage` 23 dil, SSS'deki
+**Yapıldı 2026-11-30 (1.3 onayından önce, Hakan):** `build_birbdoku.py` `softwareVersion` 1.3 + `availableLanguage` 23 dil, SSS'deki
 dil cevabı (EN+TR, `build_guides.py` BIRB faq), `llms.txt` "12 languages" → 23; build_birbdoku + build_guides + build_llms, push, indexnow.
 Meta açıklamalar artık bütün builder'larda `meta_desc()` ile 160'a kısalır (tam metin görünür girişte ve şemada kalır).
 

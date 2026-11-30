@@ -281,7 +281,7 @@ Q: Does it work on iPad?
 A: Yes, on iPhone and iPad with iOS 17 or later.
 
 Q: Which languages?
-A: English, Turkish, German, French, Spanish, Italian, Portuguese (Brazil), Dutch, Russian, Japanese, Korean and Traditional Chinese.
+A: 23: English, Turkish, German, French, Spanish, Italian, Portuguese (Brazil), Dutch, Swedish, Danish, Norwegian, Finnish, Polish, Russian, Japanese, Korean, Chinese (Simplified and Traditional), Indonesian, Thai, Vietnamese, Arabic and Hebrew.
 
 Q: How much do purchases cost?
 A: The price for your country is shown on the App Store page and on every button in the in-game shop. Prices differ by country, so this page does not list them.
