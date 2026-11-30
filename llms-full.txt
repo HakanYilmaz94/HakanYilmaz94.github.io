@@ -1,7 +1,90 @@
 # HY Apps: full app descriptions
 
-> HY Apps is an independent studio (one developer) making calm apps and games for iPhone and iPad: any ads are rare and
-> wait for a break, no tracking, no accounts. Contact: hyapps@outlook.com. Short index: https://hyapps.app/llms.txt
+> HY Apps is an independent studio (one developer) making calm apps and games for iPhone and iPad: full-screen ads are rare
+> and wait for a break, no tracking without permission, no accounts. Contact: hyapps@outlook.com. Short index: https://hyapps.app/llms.txt
+
+## Jigsaw Puzzle Art: Piecefully
+
+- Page: https://hyapps.app/piecefully/
+- Privacy policy: https://hyapps.app/piecefully/privacy.html
+- Title: Piecefully: Shattered Glass Jigsaw Puzzle Game for iPhone and iPad
+- Platform: iOS 17 or later
+
+Piecefully: a calm jigsaw puzzle game for iPhone and iPad. 200 realistic pictures of world wonders and nature break like glass into unique pieces.
+
+Features:
+- Pieces that break like glass: No square tabs and blanks: every picture shatters into natural, uneven shards. Each level always breaks the same way, so a puzzle feels hand-cut.
+- 200 realistic pictures: World wonders, famous landmarks, cozy streets, coral reefs, mountains and the northern lights, in 8 chapters of 25.
+- A mosaic for every chapter: Each finished puzzle lights up one shard of a big chapter picture on the home screen.
+- Gentle start, more depth later: From 4 pieces to 48. New twists arrive slowly: hidden outlines, turned, frozen, locked, black-and-white and mystery pieces.
+- Helpful boosters: Hint places a piece, Freeze Time stops the clock, Preview shows the whole picture for a moment.
+- Replay without a timer: Every finished picture waits in the gallery. Solve it again with no clock, at 16, 30 or 48 pieces.
+
+Questions and answers:
+
+Q: Is Piecefully free?
+A: Yes, it is free to play. Ads support it: a small banner and an occasional full-screen ad between levels (never in the middle of a puzzle), plus optional video ads you can choose to watch for a reward. Optional purchases remove ads or add coins for boosters. Every level can be finished without paying.
+
+Q: Does it work offline?
+A: Yes. All 200 pictures are inside the app, so the puzzles play without internet. Ads and Game Center need a connection.
+
+Q: How is it different from a classic jigsaw?
+A: Instead of square pieces with tabs, every picture breaks like glass into uneven shards. You drag them from a tray below the board; a gentle magnet snaps a piece in when it is close.
+
+Q: Does it work on iPad?
+A: Yes. Piecefully runs on iPhone and iPad (iOS 17 or later), with sharp pictures on the big screen.
+
+Q: Will my progress move to a new device?
+A: Yes. Finished levels, coins and boosters are backed up to your own iCloud and come back when you sign in with the same Apple Account.
+
+Q: Which languages does it speak?
+A: 23, including English, Turkish, German, French, Spanish, Japanese, Korean and Chinese. It follows your iPhone language; you can change it in iOS Settings → Piecefully → Language.
+
+Q: Is it suitable for children?
+A: The pictures are places, animals and nature, with no violence and no chat. Ads are limited to content suitable for everyone, and purchases follow Apple's Ask to Buy and Screen Time limits.
+
+Q: What ads does it show?
+A: A small banner below the board, an occasional full-screen ad between levels (never in the middle of a puzzle and not in the first levels) and optional rewarded videos that you choose to watch for extra time, a booster, lives or coins.
+
+Q: How do I remove ads?
+A: Buy Remove Ads (or the Starter Pack, which includes it) in the shop. It stops the banner and the between-level ads; rewarded videos stay available if you want their rewards. Restore Purchases brings it back on a new device.
+
+Q: Does it work without internet?
+A: Yes. All 200 pictures ship inside the app, so you can solve puzzles on a plane or underground. Ads, purchases and Game Center need a connection.
+
+Q: How many puzzles are there?
+A: 200 levels in 8 chapters: Colorful Beginnings, Summer Holiday, Cities and Tales, Winter Tale, Wonders of the World, European Tour, Asia and Africa, and Americas and Oceania.
+
+Q: How many pieces does a puzzle have?
+A: The first puzzles have 4, 8, 12, 16 and 20 pieces, then the count grows slowly to 36 and later to 48. In the gallery you can replay any finished picture at 16, 30 or 48 pieces.
+
+Q: Why do the pieces look like broken glass?
+A: Each picture is cut into irregular, convex shards with slightly rough edges, like a pane of glass. A level always breaks the same way, so you can replay it, but no two levels share a shape.
+
+Q: Is there a timer?
+A: Yes, each level has a relaxed time limit that grows with the number of pieces and twists. Freeze Time stops the clock for 30 seconds. If time runs out you can continue with the full time again for coins or a rewarded video. Gallery replays have no timer.
+
+Q: How do lives work?
+A: You have 5 lives. A life is set aside when you make your first move; winning gives it back, and losing or quitting a started level costs it. One life refills every 20 minutes, and you can also buy 5 with coins.
+
+Q: What do the boosters do?
+A: Hint places one piece for you, Freeze Time stops the clock, and Preview shows the whole picture for a moment. You get some at the start and can buy more with coins earned by finishing levels.
+
+Q: What are the twists?
+A: As you progress, levels add hidden outlines (no lines on the board), turned pieces, frozen pieces that thaw when a neighbour is placed, locked pieces, black-and-white pieces and mystery pieces that show only their shape. Every tenth level is a harder one.
+
+Q: Will my progress move to a new phone?
+A: Yes. Finished levels, coins, boosters and statistics are backed up to your own iCloud and come back when you sign in with the same Apple Account.
+
+Q: Which languages does it support?
+A: 23: English, Turkish, German, French, Spanish, Italian, Portuguese (Brazil), Dutch, Swedish, Danish, Norwegian, Finnish, Polish, Russian, Japanese, Korean, Chinese (Simplified and Traditional), Indonesian, Thai, Vietnamese, Arabic and Hebrew. Change it in iOS Settings → Piecefully → Language.
+
+Q: Does it track me?
+A: After your first finished puzzle the game shows Apple's tracking prompt once. If you say no, ads are simply less personalized and the game works the same. Anonymous statistics help improve the levels; they are not linked to you. The privacy policy explains everything.
+
+Q: How do I contact you?
+A: Write to hyapps@outlook.com. The developer reads and answers every message.
+
 
 ## Pyramid Craft: Brick Builder
 

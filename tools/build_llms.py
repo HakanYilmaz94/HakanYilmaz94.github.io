@@ -9,7 +9,8 @@ import os
 import re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-APPS = [("Pyramid Craft: Brick Builder", "pyramidcraft/index.html", "https://hyapps.app/pyramidcraft/", "https://hyapps.app/pyramidcraft/privacy.html"),
+APPS = [("Jigsaw Puzzle Art: Piecefully", "piecefully/index.html", "https://hyapps.app/piecefully/", "https://hyapps.app/piecefully/privacy.html"),
+        ("Pyramid Craft: Brick Builder", "pyramidcraft/index.html", "https://hyapps.app/pyramidcraft/", "https://hyapps.app/pyramidcraft/privacy.html"),
         ("Glowfly", "glowfly/index.html", "https://hyapps.app/glowfly/", "https://hyapps.app/glowfly/privacy.html"),
         ("Brickhaven", "brickhaven/index.html", "https://hyapps.app/brickhaven/", "https://hyapps.app/brickhaven/privacy.html"),
         ("Birbdoku: Cute Parrot Puzzle", "birbdoku/index.html", "https://hyapps.app/birbdoku/", "https://hyapps.app/birbdoku/privacy.html"),
@@ -31,8 +32,8 @@ def meta(text, name):
 
 
 out = ["# HY Apps: full app descriptions", "",
-       "> HY Apps is an independent studio (one developer) making calm apps and games for iPhone and iPad: any ads are rare and",
-       "> wait for a break, no tracking, no accounts. Contact: hyapps@outlook.com. Short index: https://hyapps.app/llms.txt", ""]
+       "> HY Apps is an independent studio (one developer) making calm apps and games for iPhone and iPad: full-screen ads are rare",
+       "> and wait for a break, no tracking without permission, no accounts. Contact: hyapps@outlook.com. Short index: https://hyapps.app/llms.txt", ""]
 for name, rel, url, privacy in APPS:
     path = os.path.join(ROOT, rel)
     if not os.path.exists(path):

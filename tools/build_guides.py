@@ -10,6 +10,7 @@ Usage: python3 -I tools/build_guides.py   (run from the site repo root)
 - Quick Wits: one-phone party games, a reaction time test (with a live test on the page) and group games for game night.
 - Brickhaven: a cozy offline building game page and a beginner's guide.
 - Glowfly: a relaxing idle merge game page and a beginner's guide (EN + TR).
+- Piecefully: FAQ, shattered-glass jigsaw page, best jigsaw apps comparison and a beginner's guide (EN + TR), in EXTRA (PF_NEW).
 Apps whose builder still has LIVE = False get a "coming soon" badge instead of the store button and no Smart App Banner.
 - sitemap.xml for the whole site.
 Shared look: /assets/app.css (+ /besmele/besmele.css). Analytics snippet and share tags on every page.
@@ -65,6 +66,12 @@ APPS = {
                          cta_h={"en": "Raise the pyramids of Egypt, brick by brick", "tr": "Mısır piramitlerini tuğla tuğla yükselt"},
                          cta_p={"en": "Pyramid Craft: an offline pyramid building game for iPhone. Dig Nile mud, dry bricks in the sun and raise three monuments.",
                                 "tr": "Pyramid Craft: iPhone için internetsiz bir piramit inşa oyunu. Nil'den çamur çıkar, tuğlaları güneşte kurut, üç anıt yükselt."}),
+    "piecefully": dict(id="6840491994", css=["/piecefully/guide.css"], theme="#e4f6ee", icon="/piecefully/img/icon.png",
+                       name={"en": "Piecefully", "tr": "Piecefully"}, home={"en": "/piecefully/", "tr": "/piecefully/tr/"},
+                       og={"en": "/assets/og/piecefully-en.jpg", "tr": "/assets/og/piecefully-tr.jpg"},
+                       cta_h={"en": "Piece the world's wonders back together", "tr": "Dünya harikalarını parça parça birleştir"},
+                       cta_p={"en": "Piecefully: a relaxing jigsaw puzzle game for iPhone and iPad. 200 realistic pictures break like glass; 8 chapters, plays offline.",
+                              "tr": "Piecefully: iPhone ve iPad için rahatlatıcı bir yapboz oyunu. 200 gerçekçi resim cam gibi kırılır; 8 bölüm, internetsiz oynanır."}),
     "glowfly": dict(id="6830895618", css=["/glowfly/guide.css"], theme="#0b1023", icon="/glowfly/img/icon.png",
                     name={"en": "Glowfly", "tr": "Glowfly"}, home={"en": "/glowfly/", "tr": "/glowfly/tr/"},
                     og={"en": "/assets/og/glowfly-en.jpg", "tr": "/assets/og/glowfly-tr.jpg"},
@@ -103,7 +110,8 @@ PRIVACY = {"birbdoku": {"en": "/birbdoku/privacy.html", "tr": "/birbdoku/privacy
            "quickwits": {"en": "/quickwits/privacy.html", "tr": "/quickwits/privacy.html#tr"},
            "brickhaven": {"en": "/brickhaven/privacy.html", "tr": "/brickhaven/privacy.html#tr"},
            "glowfly": {"en": "/glowfly/privacy.html", "tr": "/glowfly/privacy.html#tr"},
-           "pyramidcraft": {"en": "/pyramidcraft/privacy.html", "tr": "/pyramidcraft/privacy.html#tr"}}
+           "pyramidcraft": {"en": "/pyramidcraft/privacy.html", "tr": "/pyramidcraft/privacy.html#tr"},
+           "piecefully": {"en": "/piecefully/privacy.html", "tr": "/piecefully/privacy.html#tr"}}
 PRIVACY_LABEL = {"en": "Privacy policy", "tr": "Gizlilik politikası"}
 
 
@@ -2709,10 +2717,327 @@ BIRB_MORE = [
 ]
 EXTRA += BIRB_MORE
 
+# ---------------------------------------------------------------- Piecefully guides (2026-11-30, sent to review)
+PF_NEW = [
+    dict(app="piecefully", key="faq", img="wonder", langs={
+        "en": dict(path="/piecefully/faq/",
+                   title="Piecefully FAQ: Price, Ads, Offline, iPad, Lives, Timer and Languages",
+                   desc="Plain answers about Piecefully, a relaxing jigsaw puzzle game for iPhone and iPad with glass-like pieces: price, ads, offline play, lives and more.",
+                   intro=["Piecefully is a calm jigsaw puzzle game for iPhone and iPad. Every picture breaks like glass into uneven "
+                          "pieces, and you put it back together on a craft-album page. Here are short answers to the questions people "
+                          "ask most. If yours is missing, write to hyapps@outlook.com: the developer answers every message."],
+                   sections=[
+                       ("Piecefully at a glance", {"list": [
+                           "Genre: relaxing jigsaw puzzle game with shattered-glass pieces instead of square tabs.",
+                           "Content: 200 realistic pictures of world wonders, landmarks, cozy streets and nature, in 8 chapters of 25.",
+                           "Difficulty: 4 pieces at the start, up to 48 later, with new twists introduced one at a time.",
+                           "Devices: iPhone and iPad, iOS 17 or later, played in portrait.",
+                           "Offline: yes, the pictures are inside the app. Ads and Game Center need a connection.",
+                           "Price model: free to play with ads; optional purchases remove ads or add coins.",
+                           "Languages: 23, following your iPhone language.",
+                           "Extras: boosters, daily gift, combos, gallery replays without a timer, Game Center leaderboards, iCloud backup."]}),
+                   ],
+                   faq=[("Is Piecefully free?",
+                         "Yes. You can download it and play every level without paying. The game is supported by ads, and optional in-app purchases remove ads or add coins for boosters."),
+                        ("What ads does it show?",
+                         "A small banner below the board, an occasional full-screen ad between levels (never in the middle of a puzzle and not in the first levels) and optional rewarded videos that you choose to watch for extra time, a booster, lives or coins."),
+                        ("How do I remove ads?",
+                         "Buy Remove Ads (or the Starter Pack, which includes it) in the shop. It stops the banner and the between-level ads; rewarded videos stay available if you want their rewards. Restore Purchases brings it back on a new device."),
+                        ("Does it work without internet?",
+                         "Yes. All 200 pictures ship inside the app, so you can solve puzzles on a plane or underground. Ads, purchases and Game Center need a connection."),
+                        ("How many puzzles are there?",
+                         "200 levels in 8 chapters: Colorful Beginnings, Summer Holiday, Cities and Tales, Winter Tale, Wonders of the World, European Tour, Asia and Africa, and Americas and Oceania."),
+                        ("How many pieces does a puzzle have?",
+                         "The first puzzles have 4, 8, 12, 16 and 20 pieces, then the count grows slowly to 36 and later to 48. In the gallery you can replay any finished picture at 16, 30 or 48 pieces."),
+                        ("Why do the pieces look like broken glass?",
+                         "Each picture is cut into irregular, convex shards with slightly rough edges, like a pane of glass. A level always breaks the same way, so you can replay it, but no two levels share a shape."),
+                        ("Is there a timer?",
+                         "Yes, each level has a relaxed time limit that grows with the number of pieces and twists. Freeze Time stops the clock for 30 seconds. If time runs out you can continue with the full time again for coins or a rewarded video. Gallery replays have no timer."),
+                        ("How do lives work?",
+                         "You have 5 lives. A life is set aside when you make your first move; winning gives it back, and losing or quitting a started level costs it. One life refills every 20 minutes, and you can also buy 5 with coins."),
+                        ("What do the boosters do?",
+                         "Hint places one piece for you, Freeze Time stops the clock, and Preview shows the whole picture for a moment. You get some at the start and can buy more with coins earned by finishing levels."),
+                        ("What are the twists?",
+                         "As you progress, levels add hidden outlines (no lines on the board), turned pieces, frozen pieces that thaw when a neighbour is placed, locked pieces, black-and-white pieces and mystery pieces that show only their shape. Every tenth level is a harder one."),
+                        ("Does it work on iPad?",
+                         "Yes. Piecefully runs on iPhone and iPad with iOS 17 or later. The pictures are 1536 × 2048, so they stay sharp on the larger screen."),
+                        ("Will my progress move to a new phone?",
+                         "Yes. Finished levels, coins, boosters and statistics are backed up to your own iCloud and come back when you sign in with the same Apple Account."),
+                        ("Which languages does it support?",
+                         "23: English, Turkish, German, French, Spanish, Italian, Portuguese (Brazil), Dutch, Swedish, Danish, Norwegian, Finnish, Polish, Russian, Japanese, Korean, Chinese (Simplified and Traditional), Indonesian, Thai, Vietnamese, Arabic and Hebrew. Change it in iOS Settings → Piecefully → Language."),
+                        ("Does it track me?",
+                         "After your first finished puzzle the game shows Apple's tracking prompt once. If you say no, ads are simply less personalized and the game works the same. Anonymous statistics help improve the levels; they are not linked to you. The privacy policy explains everything."),
+                        ("Is it suitable for children?",
+                         "The pictures show places, animals and nature, with no violence and no chat. Ads are limited to content suitable for everyone, and purchases follow Ask to Buy and Screen Time. The game is not directed at children under 13."),
+                        ("How do I contact you?",
+                         "Write to hyapps@outlook.com. The developer reads and answers every message.")]),
+        "tr": dict(path="/piecefully/tr/sss/",
+                   title="Piecefully SSS: Fiyat, Reklam, İnternetsiz, iPad, Can, Süre ve Diller",
+                   desc="Piecefully hakkında sade cevaplar: iPhone ve iPad için cam gibi kırılan parçalı rahatlatıcı yapboz. Fiyat, reklam, internetsiz oyun, canlar ve fazlası.",
+                   intro=["Piecefully, iPhone ve iPad için sakin bir yapboz oyunu. Her resim cam gibi düzensiz parçalara kırılır, sen de "
+                          "onu el işi bir albüm sayfasında yeniden birleştirirsin. En çok sorulan soruların kısa cevapları burada. "
+                          "Seninki yoksa hyapps@outlook.com adresine yaz: geliştirici her mesaja cevap verir."],
+                   sections=[
+                       ("Bir bakışta Piecefully", {"list": [
+                           "Tür: kare girintili parçalar yerine kırık cam parçalı, rahatlatıcı yapboz.",
+                           "İçerik: dünya harikaları, ünlü yapılar, şirin sokaklar ve doğadan 200 gerçekçi resim; 25'erli 8 bölüm.",
+                           "Zorluk: başta 4 parça, sonra 48'e kadar; yenilikler teker teker gelir.",
+                           "Cihazlar: iPhone ve iPad, iOS 17 ve sonrası, dikey oynanır.",
+                           "İnternetsiz: evet, resimler uygulamanın içinde. Reklamlar ve Game Center bağlantı ister.",
+                           "Ücret modeli: reklamlı ücretsiz; isteğe bağlı satın almalar reklamı kaldırır ya da puan ekler.",
+                           "Diller: 23, iPhone dilini izler.",
+                           "Ekstralar: güçlendiriciler, günlük hediye, seriler, galeride süresiz tekrar, Game Center sıralamaları, iCloud yedeği."]}),
+                   ],
+                   faq=[("Piecefully ücretsiz mi?",
+                         "Evet. İndirip her seviyeyi ödeme yapmadan oynayabilirsin. Oyun reklamlarla desteklenir; isteğe bağlı satın almalar reklamları kaldırır ya da güçlendiriciler için puan ekler."),
+                        ("Hangi reklamlar çıkıyor?",
+                         "Tahtanın altında küçük bir banner, seviyeler arasında ara sıra tam ekran reklam (asla yapbozun ortasında ve ilk seviyelerde değil) ve ek süre, güçlendirici, can ya da puan için izlemeyi seçtiğin ödüllü videolar."),
+                        ("Reklamları nasıl kaldırırım?",
+                         "Mağazadan Reklamları Kaldır'ı (ya da onu içeren Başlangıç Paketi'ni) al. Banner ve seviye arası reklamlar durur; ödüllü videolar ödül istersen yine kullanılabilir. Satın Alımları Geri Yükle yeni cihazda geri getirir."),
+                        ("İnternetsiz oynanır mı?",
+                         "Evet. 200 resmin hepsi uygulamayla gelir; uçakta ya da metroda yapboz çözebilirsin. Reklamlar, satın almalar ve Game Center bağlantı ister."),
+                        ("Kaç yapboz var?",
+                         "8 bölümde 200 seviye: Renkli Başlangıç, Yaz Tatili, Şehirler ve Masallar, Kış Masalı, Dünya Harikaları, Avrupa Turu, Asya ve Afrika, Amerika ve Okyanusya."),
+                        ("Bir yapbozda kaç parça var?",
+                         "İlk yapbozlar 4, 8, 12, 16 ve 20 parça; sonra sayı yavaşça 36'ya, daha sonra 48'e çıkar. Galeride biten her resmi 16, 30 ya da 48 parçayla yeniden çözebilirsin."),
+                        ("Parçalar neden kırık cam gibi?",
+                         "Her resim, cam bir levha gibi hafif pürüzlü kenarlı, düzensiz dışbükey parçalara kesilir. Bir seviye hep aynı şekilde kırılır, böylece tekrar oynayabilirsin; ama iki seviye aynı şekli paylaşmaz."),
+                        ("Süre var mı?",
+                         "Evet, her seviyenin parça sayısı ve zorluklarla büyüyen rahat bir süresi var. Süre Dondur saati 30 saniye durdurur. Süre biterse puanla ya da ödüllü videoyla tam süreyi yeniden alıp devam edebilirsin. Galerideki tekrarlarda süre yok."),
+                        ("Canlar nasıl çalışır?",
+                         "5 canın var. İlk hamleni yaptığında bir can ayrılır; kazanırsan geri gelir, kaybeder ya da başlamış seviyeden çıkarsan gider. Her 20 dakikada bir can dolar; puanla 5 can da alabilirsin."),
+                        ("Güçlendiriciler ne işe yarar?",
+                         "İpucu senin yerine bir parçayı yerleştirir, Süre Dondur saati durdurur, Önizleme bütün resmi bir an gösterir. Başta biraz verilir; seviye bitirerek kazandığın puanla daha fazlasını alırsın."),
+                        ("Zorluklar neler?",
+                         "İlerledikçe seviyelere gizli çizgiler (tahtada çizgi yok), dönmüş parçalar, komşusu gelince çözülen buzlu parçalar, kilitli parçalar, siyah-beyaz parçalar ve yalnız şekli görünen gizemli parçalar eklenir. Her onuncu seviye daha zordur."),
+                        ("iPad'de çalışır mı?",
+                         "Evet. Piecefully iOS 17 ve sonrası iPhone ve iPad'de çalışır. Resimler 1536 × 2048, büyük ekranda da net kalır."),
+                        ("İlerlemem yeni telefona geçer mi?",
+                         "Evet. Biten seviyeler, puanlar, güçlendiriciler ve istatistikler kendi iCloud'una yedeklenir; aynı Apple Hesabı ile giriş yapınca geri gelir."),
+                        ("Hangi dilleri destekliyor?",
+                         "23 dil: Türkçe, İngilizce, Almanca, Fransızca, İspanyolca, İtalyanca, Portekizce (Brezilya), Felemenkçe, İsveççe, Danca, Norveççe, Fince, Lehçe, Rusça, Japonca, Korece, Çince (Basitleştirilmiş ve Geleneksel), Endonezce, Tayca, Vietnamca, Arapça ve İbranice. iOS Ayarlar → Piecefully → Dil'den değiştirebilirsin."),
+                        ("Beni izliyor mu?",
+                         "İlk yapbozunu bitirince oyun Apple'ın izleme penceresini bir kez gösterir. Hayır dersen reklamlar yalnız daha az kişiselleşir, oyun aynı çalışır. Anonim istatistikler seviyeleri iyileştirmeye yarar; sana bağlanmaz. Gizlilik politikası her şeyi anlatır."),
+                        ("Çocuklar için uygun mu?",
+                         "Resimler yerleri, hayvanları ve doğayı gösterir; şiddet ve sohbet yok. Reklamlar herkese uygun içerikle sınırlıdır, satın almalar Satın Alma İzni ve Ekran Süresi'ne tabidir. Oyun 13 yaş altı çocuklara yönelik değildir."),
+                        ("Size nasıl ulaşırım?",
+                         "hyapps@outlook.com adresine yaz. Geliştirici her mesajı okur ve cevaplar.")]),
+    }),
+    dict(app="piecefully", key="glass", img="shards", langs={
+        "en": dict(path="/piecefully/shattered-glass-jigsaw-puzzle/",
+                   title="A Jigsaw Puzzle with Shattered-Glass Pieces: How Piecefully Plays",
+                   desc="Piecefully breaks every picture like glass into uneven pieces. How a shattered-glass jigsaw plays, why it feels calm, and what changes as you go.",
+                   intro=["A shattered-glass jigsaw replaces the classic square piece with tabs by irregular shards, like a picture "
+                          "printed on glass and dropped. Piecefully is built around that idea: you drag shards from a tray onto a "
+                          "craft-album page until the photo is whole again. It is calm, short per level and plays offline on iPhone and iPad."],
+                   sections=[
+                       ("How it plays", [
+                           "Each level shows an empty frame and a tray of pieces below it. Drag a piece onto the board; when it is close "
+                           "to its spot, a gentle magnet snaps it in with a soft click. Two correct neighbours placed side by side join "
+                           "into a group, so you can build islands of the picture and move them together.",
+                           "Because the shards are irregular, you read them differently from a classic jigsaw: you match colour, light "
+                           "and the angle of an edge rather than looking for a tab that fits a blank."]),
+                       ("Why it feels relaxing", [
+                           "Levels are short, from 4 pieces at the start to 48 later, so one puzzle fits a coffee break. Soft music-box "
+                           "music, quiet sounds and a finishing glow reward you without noise. Every finished picture waits in a gallery, "
+                           "where you can solve it again without a timer."]),
+                       ("What changes as you go", {"list": [
+                           "Hidden outlines: the dashed lines on the board disappear and you place by the picture alone.",
+                           "Turned pieces: some shards arrive rotated; tap to turn them.",
+                           "Frozen pieces: blurred in place until a neighbour arrives, then they thaw.",
+                           "Locked pieces: open after enough other pieces are placed.",
+                           "Black-and-white pieces: no colour until they are home.",
+                           "Mystery pieces: only the outline shows."]}),
+                       ("The pictures", [
+                           "200 realistic pictures in 8 chapters, from gardens, pets and summer beaches to snowy cabins, the Taj Mahal, "
+                           "Machu Picchu, Santorini, the savanna and the northern lights. Each finished level lights up one shard of a big "
+                           "chapter picture on the home screen, so the chapter itself becomes a glass mosaic."]),
+                   ],
+                   faq=[("Is a shattered-glass jigsaw harder than a classic one?",
+                         "Not really. There are no edge pieces to sort first, but the shapes are bigger and fewer. Most players find it quicker to start and just as satisfying to finish."),
+                        ("Can I play Piecefully offline?",
+                         "Yes. The pictures are inside the app. Ads and Game Center need a connection.")]),
+        "tr": dict(path="/piecefully/tr/kirik-cam-yapboz-oyunu/",
+                   title="Cam Gibi Kırılan Parçalarla Yapboz: Piecefully Nasıl Oynanır?",
+                   desc="Piecefully her resmi cam gibi düzensiz parçalara kırar. Kırık cam yapboz nasıl oynanır, neden rahatlatır, ilerledikçe ne değişir?",
+                   intro=["Kırık cam yapboz, klasik girintili kare parçanın yerine düzensiz kırıklar koyar; sanki cama basılmış bir resim "
+                          "yere düşmüş gibi. Piecefully bu fikir üstüne kurulu: parçaları tepsiden alıp el işi bir albüm sayfasına "
+                          "sürüklersin, ta ki fotoğraf yeniden bütün olana dek. Sakin, seviye başına kısa, iPhone ve iPad'de internetsiz oynanır."],
+                   sections=[
+                       ("Nasıl oynanır?", [
+                           "Her seviyede boş bir çerçeve ve altında bir parça tepsisi var. Bir parçayı tahtaya sürükle; yerine yaklaşınca "
+                           "hafif bir mıknatıs onu yumuşak bir tıkla oturtur. Yan yana doğru konmuş iki komşu parça birleşip grup olur; "
+                           "resmin adacıklarını kurup birlikte taşıyabilirsin.",
+                           "Parçalar düzensiz olduğu için onları klasik yapbozdan farklı okursun: girintiye uyan çıkıntı aramak yerine renk, "
+                           "ışık ve kenarın açısını eşleştirirsin."]),
+                       ("Neden rahatlatıcı?", [
+                           "Seviyeler kısa: başta 4, sonra 48 parçaya kadar; bir yapboz bir kahve molasına sığar. Yumuşak müzik kutusu "
+                           "melodisi, sessiz efektler ve bitişteki parıltı gürültüsüz ödüllendirir. Biten her resim galeride bekler; "
+                           "orada süresiz yeniden çözebilirsin."]),
+                       ("İlerledikçe ne değişir?", {"list": [
+                           "Gizli çizgiler: tahtadaki kesik çizgiler kalkar, yalnız resme bakarak yerleştirirsin.",
+                           "Dönmüş parçalar: bazıları yan gelir; düzeltmek için dokun.",
+                           "Buzlu parçalar: komşusu gelene kadar yerinde bulanık durur, sonra çözülür.",
+                           "Kilitli parçalar: yeterince parça yerleşince açılır.",
+                           "Siyah-beyaz parçalar: yerine oturana kadar renksiz.",
+                           "Gizemli parçalar: yalnız şekli görünür."]}),
+                       ("Resimler", [
+                           "8 bölümde 200 gerçekçi resim: bahçeler, evcil hayvanlar ve yaz plajlarından karlı kulübelere, Tac Mahal'e, "
+                           "Machu Picchu'ya, Santorini'ye, savana ve kuzey ışıklarına. Biten her seviye ana ekrandaki büyük bölüm resminin "
+                           "bir parçasını aydınlatır; bölümün kendisi cam bir mozaiğe dönüşür."]),
+                   ],
+                   faq=[("Kırık cam yapboz klasik yapbozdan zor mu?",
+                         "Pek değil. Önce ayıklanacak kenar parçaları yok, parçalar daha büyük ve daha az. Çoğu oyuncu başlamayı daha hızlı, bitirmeyi de aynı keyifli bulur."),
+                        ("Piecefully internetsiz oynanır mı?",
+                         "Evet. Resimler uygulamanın içinde. Reklamlar ve Game Center bağlantı ister.")]),
+    }),
+    dict(app="piecefully", key="best", img="photos", langs={
+        "en": dict(path="/piecefully/best-jigsaw-puzzle-apps-iphone/",
+                   title="Best Jigsaw Puzzle Apps for iPhone and iPad: How to Choose",
+                   desc="How to pick a jigsaw puzzle app for iPhone: piece shapes, picture library, offline play, ads and price. Four well-known options compared honestly.",
+                   intro=["Jigsaw apps look alike in screenshots but feel different once you play: some recreate cardboard pieces "
+                          "with tabs and huge piece counts, others are short, guided levels. Here is what to check, then four well-known "
+                          "options. One of them, Piecefully, is our own game; the others are described only with widely known facts."],
+                   items=["Piecefully", "Magic Jigsaw Puzzles", "Jigsaw Puzzles by Easybrain", "Jigsawscapes"],
+                   sections=[
+                       ("What to check first", {"list": [
+                           "Piece style: classic tabbed pieces, or something different such as shattered-glass shards.",
+                           "Structure: a free library where you choose any picture and piece count, or a level path with chapters.",
+                           "Session length: big puzzles of hundreds of pieces, or short levels for a coffee break.",
+                           "Offline: are the pictures inside the app, or downloaded when you open them?",
+                           "Ads and price: how often ads appear, whether they can be removed once, and whether there is a subscription.",
+                           "iPad: a larger board matters for big puzzles."]}),
+                       ("1. Piecefully (our game): shattered-glass levels", [
+                           "200 realistic pictures in 8 chapters break like glass into 4 to 48 uneven pieces. A level path adds twists "
+                           "slowly (hidden outlines, turned, frozen, locked, black-and-white and mystery pieces), and finished pictures "
+                           "can be replayed without a timer. Plays offline on iPhone and iPad; free with ads, optional purchase removes them. "
+                           "Best if you want short, calm levels and something that does not look like cardboard."]),
+                       ("2. Magic Jigsaw Puzzles: a huge classic library", [
+                           "One of the longest-running jigsaw apps, with a very large catalogue of pictures and packs, classic tabbed "
+                           "pieces and adjustable piece counts up to very large puzzles. Free with purchases and an optional membership. "
+                           "Best if you want the classic cardboard experience with endless choice."]),
+                       ("3. Jigsaw Puzzles by Easybrain: simple and classic", [
+                           "A clean classic jigsaw app from the makers of popular sudoku and nonogram games: pick a picture and a piece "
+                           "count, drag pieces from a tray, daily pictures. Free with ads and optional purchases. Best if you want a "
+                           "straightforward classic jigsaw."]),
+                       ("4. Jigsawscapes: HD pictures and collections", [
+                           "A classic jigsaw app focused on high-resolution photos and art in themed collections, with selectable "
+                           "difficulty. Free with ads and optional purchases. Best if picture quality and variety matter most."]),
+                       ("How to choose", {"list": [
+                           "Want short levels, a story-like path and glass-like pieces: Piecefully.",
+                           "Want the biggest classic library and very large puzzles: Magic Jigsaw Puzzles.",
+                           "Want a simple classic jigsaw with daily pictures: Jigsaw Puzzles by Easybrain.",
+                           "Want curated HD collections: Jigsawscapes."]}),
+                   ],
+                   faq=[("Which jigsaw puzzle apps work offline?",
+                         "Piecefully keeps all its pictures in the app, so it plays fully offline. Library apps usually download pictures when you open them, so check whether a puzzle you have already started stays available offline."),
+                        ("Is there a jigsaw puzzle app without square pieces?",
+                         "Yes. Piecefully breaks pictures into irregular shattered-glass shards instead of classic tabbed pieces.")]),
+        "tr": dict(path="/piecefully/tr/en-iyi-yapboz-oyunlari/",
+                   title="iPhone ve iPad İçin En İyi Yapboz Oyunları: Nasıl Seçilir?",
+                   desc="Yapboz uygulaması seçerken nelere bakılır: parça şekli, resim kütüphanesi, internetsiz oyun, reklam ve fiyat. Bilinen dört seçenek, dürüstçe.",
+                   intro=["Yapboz uygulamaları ekran görüntüsünde birbirine benzer ama oynayınca farklıdır: kimi girintili karton parçaları "
+                          "ve yüzlerce parçayı taklit eder, kimi kısa, yönlendirilmiş seviyelerden oluşur. Önce neye bakılacağı, sonra "
+                          "bilinen dört seçenek. Biri, Piecefully, bizim oyunumuz; diğerleri yalnız herkesçe bilinen bilgilerle anlatıldı."],
+                   items=["Piecefully", "Magic Jigsaw Puzzles", "Jigsaw Puzzles (Easybrain)", "Jigsawscapes"],
+                   sections=[
+                       ("Önce neye bakmalı?", {"list": [
+                           "Parça tarzı: klasik girintili parçalar mı, yoksa kırık cam gibi farklı bir şey mi?",
+                           "Yapı: istediğin resmi ve parça sayısını seçtiğin bir kütüphane mi, bölümlü bir seviye yolu mu?",
+                           "Oturum süresi: yüzlerce parçalık büyük yapbozlar mı, kahve molalık kısa seviyeler mi?",
+                           "İnternetsiz: resimler uygulamanın içinde mi, açınca mı indiriliyor?",
+                           "Reklam ve fiyat: reklam ne sıklıkta, tek seferde kaldırılabiliyor mu, abonelik var mı?",
+                           "iPad: büyük yapbozlarda geniş tahta önemlidir."]}),
+                       ("1. Piecefully (bizim oyunumuz): kırık cam seviyeler", [
+                           "8 bölümde 200 gerçekçi resim, cam gibi 4 ile 48 arası düzensiz parçaya kırılır. Seviye yolu yenilikleri "
+                           "yavaş ekler (gizli çizgi, dönmüş, buzlu, kilitli, siyah-beyaz ve gizemli parçalar); biten resimler süresiz "
+                           "tekrar çözülebilir. iPhone ve iPad'de internetsiz; reklamlı ücretsiz, isteğe bağlı satın alma reklamı kaldırır. "
+                           "Kısa, sakin seviyeler ve kartona benzemeyen bir şey istiyorsan en uygunu."]),
+                       ("2. Magic Jigsaw Puzzles: dev klasik kütüphane", [
+                           "En eski yapboz uygulamalarından biri: çok geniş resim ve paket kataloğu, klasik girintili parçalar ve çok "
+                           "büyük yapbozlara kadar ayarlanabilir parça sayısı. Satın almalı ve isteğe bağlı üyelikli ücretsiz. Sonsuz "
+                           "seçenekle klasik karton deneyimi istiyorsan iyi."]),
+                       ("3. Jigsaw Puzzles (Easybrain): sade ve klasik", [
+                           "Popüler sudoku ve nonogram oyunlarının yapımcısından temiz bir klasik yapboz: resmi ve parça sayısını seç, "
+                           "tepsiden sürükle, günlük resimler. Reklamlı ve isteğe bağlı satın almalı ücretsiz. Dümdüz bir klasik yapboz "
+                           "istiyorsan iyi."]),
+                       ("4. Jigsawscapes: HD resimler ve koleksiyonlar", [
+                           "Temalı koleksiyonlarda yüksek çözünürlüklü fotoğraf ve sanat eserlerine odaklanan klasik bir yapboz; zorluk "
+                           "seçilebilir. Reklamlı ve isteğe bağlı satın almalı ücretsiz. Resim kalitesi ve çeşitlilik en önemlisiyse iyi."]),
+                       ("Hangisini seçmeli?", {"list": [
+                           "Kısa seviyeler, hikâye gibi bir yol ve cam gibi parçalar istiyorsan: Piecefully.",
+                           "En büyük klasik kütüphane ve çok büyük yapbozlar istiyorsan: Magic Jigsaw Puzzles.",
+                           "Günlük resimli sade bir klasik yapboz istiyorsan: Jigsaw Puzzles (Easybrain).",
+                           "Seçilmiş HD koleksiyonlar istiyorsan: Jigsawscapes."]}),
+                   ],
+                   faq=[("Hangi yapboz uygulamaları internetsiz çalışır?",
+                         "Piecefully bütün resimlerini uygulamada tutar, tamamen internetsiz oynanır. Kütüphane uygulamaları resimleri genelde açınca indirir; başladığın yapbozun internetsiz kalıp kalmadığına bak."),
+                        ("Kare parçası olmayan yapboz uygulaması var mı?",
+                         "Evet. Piecefully resimleri klasik girintili parçalar yerine düzensiz kırık cam parçalarına ayırır.")]),
+    }),
+    dict(app="piecefully", key="tips", img="tricky", langs={
+        "en": dict(path="/piecefully/beginners-guide/",
+                   title="Piecefully Beginner's Guide: 10 Tips for Calmer, Faster Puzzles",
+                   desc="Ten tips for Piecefully: where to start, how to read glass-like pieces, when to use boosters, and how to handle frozen, locked and mystery pieces.",
+                   intro=["Start with pieces that carry strong landmarks (a tower, the horizon, a bright window), build small groups, "
+                          "and keep boosters for the harder levels and new twists. These ten tips cover the first chapters and the "
+                          "tricks that come later."],
+                   sections=[
+                       ("Ten tips", {"list": [
+                           "Start with the most distinctive pieces: a sky with a sun, a tower top, a bright reflection. They have only one possible home.",
+                           "Read light, not only colour. Shadows and the direction of light tell you which side of the picture a shard belongs to.",
+                           "Use edge angles. Glass shards have straight-ish edges; a sharp corner usually fits a sharp gap.",
+                           "Build groups. Two correct neighbours placed side by side join, and you can move them together.",
+                           "Scroll the tray. Only some pieces show at once; swipe it to see the rest before guessing.",
+                           "Keep Preview for hidden-outline levels, when the board has no lines to guide you.",
+                           "Place the neighbours of a frozen piece first: it thaws and snaps in as soon as one arrives.",
+                           "Locked pieces show a number. Place that many other pieces and the lock opens; do not wait for it.",
+                           "Mystery pieces show only their shape. Fill the board around them; the last gaps make their spot obvious.",
+                           "If time runs out, Freeze Time or continuing gives you the full time again. In the gallery you can replay any picture with no timer."]}),
+                       ("Coins and lives", [
+                           "Finishing a level earns coins; hard levels (every tenth) earn more, and finishing a chapter gives a bonus. "
+                           "Spend coins on boosters or 5 lives. A life is only lost when you lose or quit a level you started, and one "
+                           "refills every 20 minutes. The daily gift adds a little every day."]),
+                   ],
+                   faq=[("Which booster is the most useful?",
+                         "Hint is the safest choice when you are stuck on one piece; Preview is best on levels with hidden outlines; Freeze Time helps on large levels with many twists."),
+                        ("Can I replay a level without the timer?",
+                         "Yes. Every finished picture is in the gallery, where you can solve it again with no timer at 16, 30 or 48 pieces.")]),
+        "tr": dict(path="/piecefully/tr/baslangic-rehberi/",
+                   title="Piecefully Başlangıç Rehberi: Daha Sakin ve Hızlı Yapboz İçin 10 İpucu",
+                   desc="Piecefully için on ipucu: nereden başlamalı, cam gibi parçalar nasıl okunur, güçlendiriciler ne zaman kullanılır, buzlu, kilitli ve gizemli parçalar.",
+                   intro=["Belirgin işaret taşıyan parçalarla (bir kule, ufuk çizgisi, parlak bir pencere) başla, küçük gruplar kur ve "
+                          "güçlendiricileri zor seviyelere ve yeni zorluklara sakla. Bu on ipucu ilk bölümleri ve sonradan gelen hileleri kapsar."],
+                   sections=[
+                       ("On ipucu", {"list": [
+                           "En belirgin parçalarla başla: güneşli bir gökyüzü, bir kule tepesi, parlak bir yansıma. Bunların tek bir yeri var.",
+                           "Yalnız renge değil ışığa bak. Gölgeler ve ışığın yönü parçanın resmin hangi tarafına ait olduğunu söyler.",
+                           "Kenar açılarını kullan. Cam parçaların kenarları düze yakındır; sivri bir köşe genelde sivri bir boşluğa oturur.",
+                           "Grup kur. Yan yana doğru konan iki komşu birleşir, birlikte taşıyabilirsin.",
+                           "Tepsiyi kaydır. Aynı anda yalnız bazı parçalar görünür; tahmin etmeden önce kaydırıp gerisine bak.",
+                           "Önizleme'yi gizli çizgili seviyelere sakla; tahtada yol gösteren çizgi olmaz.",
+                           "Buzlu parçanın komşularını önce koy: biri gelince çözülüp yerine oturur.",
+                           "Kilitli parçalarda bir sayı yazar. O kadar başka parça yerleştir, kilit açılır; onu bekleme.",
+                           "Gizemli parçaların yalnız şekli görünür. Çevresini doldur; son boşluklar yerini belli eder.",
+                           "Süre biterse Süre Dondur ya da devam etmek tam süreyi yeniden verir. Galeride her resmi süresiz tekrar oynayabilirsin."]}),
+                       ("Puanlar ve canlar", [
+                           "Seviye bitirmek puan kazandırır; zor seviyeler (her onuncu) daha fazla, bölüm bitirmek bonus verir. Puanı "
+                           "güçlendiricilere ya da 5 cana harca. Can yalnız başladığın seviyeyi kaybeder ya da bırakırsan gider; her 20 "
+                           "dakikada bir dolar. Günlük hediye her gün biraz ekler."]),
+                   ],
+                   faq=[("En işe yarayan güçlendirici hangisi?",
+                         "Tek bir parçada takıldıysan İpucu en garantisi; gizli çizgili seviyelerde Önizleme; çok zorluklu büyük seviyelerde Süre Dondur."),
+                        ("Bir seviyeyi süresiz tekrar oynayabilir miyim?",
+                         "Evet. Biten her resim galeride; orada süresiz, 16, 30 ya da 48 parçayla yeniden çözebilirsin.")]),
+    }),
+]
+EXTRA += PF_NEW
+
 EXTRA_RELATED = {  # existing guides of each app, shown under the new pages
     "brickhaven": {lang: [(BG[lang][k][1].split(":")[0], BG[lang][k][0]) for k in ("cozy", "tips", "buildings", "design")] for lang in ("en", "tr")},
     "glowfly": {lang: [(GG[lang][k][1].split(":")[0], GG[lang][k][0]) for k in ("idle", "offline", "tips")] for lang in ("en", "tr")},
     "birbdoku": {lang: [(BIRB_PLAY[lang][1].split(":")[0], BIRB_PLAY[lang][0])] + [(BDG[lang][k][1].split(":")[0], BDG[lang][k][0]) for k in ("rules", "strategy", "alt")] for lang in ("en", "tr")},
+    "piecefully": {"en": [("Piecefully home", "/piecefully/")], "tr": [("Piecefully ana sayfa", "/piecefully/tr/")]},
     "besmele": {"en": [("How prayer times are calculated", "/besmele/en/how-prayer-times-are-calculated/"),
                        ("How to find the Qibla direction", "/besmele/en/how-to-find-qibla/")],
                 "tr": [("Namaz vakitleri nasıl hesaplanır?", "/besmele/namaz-vakitleri-nasil-hesaplanir/"),
@@ -2720,7 +3045,8 @@ EXTRA_RELATED = {  # existing guides of each app, shown under the new pages
 }
 EXTRA_IMG = {"brickhaven": lambda lang, name: (f"/brickhaven/img/{lang}-{name}.jpg", 720, 480),
              "glowfly": lambda lang, name: (f"/glowfly/img/{name}.jpg", 600, 900),
-             "birbdoku": lambda lang, name: (f"/birbdoku/img/shots/{lang}-{name}.jpg", 540, 1173)}
+             "birbdoku": lambda lang, name: (f"/birbdoku/img/shots/{lang}-{name}.jpg", 540, 1173),
+             "piecefully": lambda lang, name: (f"/piecefully/img/{lang}-{name}.jpg", 600, 1303)}
 EXTRA_HOME = {"brickhaven": BG, "glowfly": GG, "birbdoku": BDG}
 EXTRA_MORE = {"en": "More guides", "tr": "Diğer rehberler"}
 EXTRA_Q = {"en": "Questions", "tr": "Sorular"}
@@ -2947,6 +3273,8 @@ STATIC = [("/", {"en": "/", "tr": "/tr/"}), ("/tr/", {"en": "/", "tr": "/tr/"}),
           ("/glowfly/privacy.html", {}),
           ("/pyramidcraft/", {"en": "/pyramidcraft/", "tr": "/pyramidcraft/tr/"}), ("/pyramidcraft/tr/", {"en": "/pyramidcraft/", "tr": "/pyramidcraft/tr/"}),
           ("/pyramidcraft/privacy.html", {}),
+          ("/piecefully/", {"en": "/piecefully/", "tr": "/piecefully/tr/"}), ("/piecefully/tr/", {"en": "/piecefully/", "tr": "/piecefully/tr/"}),
+          ("/piecefully/privacy.html", {}),
           ("/birbdoku/", {"en": "/birbdoku/", "tr": "/birbdoku/tr/"}), ("/birbdoku/tr/", {"en": "/birbdoku/", "tr": "/birbdoku/tr/"}),
           ("/birbdoku/privacy.html", {}),
           ("/press/", {"en": "/press/", "tr": "/tr/press/"}), ("/tr/press/", {"en": "/press/", "tr": "/tr/press/"}),

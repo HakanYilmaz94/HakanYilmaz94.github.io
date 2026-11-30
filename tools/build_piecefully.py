@@ -1,6 +1,13 @@
 #!/usr/bin/env python3
-"""Piecefully pages on hyapps.app: support page + privacy policy (EN + TR). Run: python3 -I tools/build_piecefully.py"""
-import html, os
+"""Piecefully pages on hyapps.app: landing pages (EN + TR, also the App Store support page) + privacy policy.
+
+Run: python3 -I tools/build_piecefully.py   (then build_guides.py and build_llms.py)
+Until the app is on the App Store, LIVE is False: a "coming soon" badge instead of the store button, no Smart App Banner.
+When Apple approves it: LIVE = True, rerun this, build_guides.py, build_llms.py, update llms.txt + the studio home pages.
+Pictures: piecefully/img/<lang>-<shot>.jpg (App Store screenshots, 600 px) and chapter1-8.jpg (the chapter pictures).
+Do not state ad frequency or prices here (they change); the privacy policy describes the ads.
+"""
+import html, json, os
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ANALYTICS = ("<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' "
@@ -8,6 +15,7 @@ ANALYTICS = ("<!-- Cloudflare Web Analytics --><script type='module' src='https:
 NAME = "Jigsaw Puzzle Art: Piecefully"
 MAIL = '<a href="mailto:hyapps@outlook.com?subject=Piecefully">hyapps@outlook.com</a>'
 LIVE = False
+APP_ID = "6840491994"
 
 PRIVACY = {
     "en": dict(h="Privacy Policy", date=f"{NAME} · Effective November 29, 2026", sections=[
@@ -129,7 +137,7 @@ def privacy():
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Piecefully Privacy Policy · Gizlilik Politikası</title>
-  <meta name="description" content="Piecefully privacy policy: no account; ads by Google AdMob with Google's consent form and Apple's tracking permission, anonymous Firebase statistics, Game Center and local reminders explained.">
+  <meta name="description" content="Piecefully privacy policy: no account; Google AdMob ads with consent and Apple's tracking prompt, anonymous Firebase statistics, iCloud backup, Game Center.">
   <link rel="canonical" href="https://hyapps.app/piecefully/privacy.html">
   <link rel="icon" href="/piecefully/img/icon.png">
   <link rel="stylesheet" href="/piecefully/piecefully.css">
@@ -145,38 +153,274 @@ def privacy():
 '''
 
 
-def support():
+LANGS = ["en", "tr", "de", "fr", "es", "it", "pt-BR", "nl", "sv", "da", "nb", "fi", "pl", "ru", "ja", "ko", "zh-Hans",
+         "zh-Hant", "id", "th", "vi", "ar", "he"]
+CHAPTER_IMG = [f"chapter{i}" for i in range(1, 9)]
+
+T = {
+    "en": dict(
+        lang="en", path="/piecefully/", img="img/", other_href="tr/", other_label="Türkçe", privacy_href="privacy.html",
+        store=f"https://apps.apple.com/app/apple-store/id{APP_ID}?pt=129592179&ct=web&mt=8",
+        title="Piecefully: Shattered Glass Jigsaw Puzzle Game for iPhone and iPad",
+        desc="Piecefully: a calm jigsaw puzzle game for iPhone and iPad. 200 realistic pictures of world wonders and nature "
+             "break like glass into unique pieces.",
+        eyebrow="A relaxing jigsaw puzzle game for iPhone and iPad",
+        h1="Every picture breaks like glass. <em>Piece it back together.</em>",
+        lead="Pick a shard from the tray, drop it into place and watch a picture of the Taj Mahal, a misty fjord or a sleepy "
+             "harbour come back to life. 200 realistic pictures, one calm piece at a time.",
+        soon="Coming soon to the App Store", cta="Download on the App Store",
+        note="iPhone and iPad · 200 puzzles · 23 languages",
+        nav_chapters="Chapters", nav_support="Support",
+        hero=[("wonder", "A world wonder almost finished"), ("shards", "Glass-like pieces, each one unique"), ("photos", "The chapter mosaic")],
+        shots_kicker="In the game", shots_h="An album page, a cutting mat and a picture in pieces.",
+        shots=[("wonder", "Puzzle the world's wonders"), ("shards", "Every piece is one of a kind"), ("photos", "200 realistic pictures"),
+               ("tricky", "Easy to start, tricky later"), ("finish", "Relax and unwind"), ("gallery", "Build your collection")],
+        features=[
+            ("🪟", "Pieces that break like glass", "No square tabs and blanks: every picture shatters into natural, uneven shards. "
+             "Each level always breaks the same way, so a puzzle feels hand-cut."),
+            ("🗺️", "200 realistic pictures", "World wonders, famous landmarks, cozy streets, coral reefs, mountains and the "
+             "northern lights, in 8 chapters of 25."),
+            ("🧩", "A mosaic for every chapter", "Each finished puzzle lights up one shard of a big chapter picture on the home screen."),
+            ("🌱", "Gentle start, more depth later", "From 4 pieces to 48. New twists arrive slowly: hidden outlines, turned, "
+             "frozen, locked, black-and-white and mystery pieces."),
+            ("💡", "Helpful boosters", "Hint places a piece, Freeze Time stops the clock, Preview shows the whole picture for a moment."),
+            ("🖼️", "Replay without a timer", "Every finished picture waits in the gallery. Solve it again with no clock, at 16, 30 or 48 pieces."),
+        ],
+        ch_kicker="8 chapters", ch_h="From spring gardens to the northern lights.",
+        chapters=[("Colorful Beginnings", "gardens, pets, markets"), ("Summer Holiday", "beaches, reefs, islands"),
+                  ("Cities and Tales", "old towns and castles"), ("Winter Tale", "snow, cabins, lights"),
+                  ("Wonders of the World", "Taj Mahal, Machu Picchu…"), ("European Tour", "from Santorini to the Alps"),
+                  ("Asia and Africa", "temples, deserts, savanna"), ("Americas and Oceania", "canyons, glaciers, reefs")],
+        tw_kicker="Twists", tw_h="Easy to start, tricky later.",
+        twists=[("Hidden outlines", "No dashed lines on the board: place pieces by the picture alone."),
+                ("Turned pieces", "Some shards arrive rotated; tap to turn them upright."),
+                ("Frozen pieces", "Blurred in place until a neighbour is placed, then they thaw and snap in."),
+                ("Locked pieces", "Open after a number of other pieces are placed."),
+                ("Black-and-white", "No colour until they are in place. Match light and shape."),
+                ("Mystery pieces", "Only the shape shows. Place it by its outline and the picture appears.")],
+        guides_h="Guides",
+        guides=[("/piecefully/faq/", "Piecefully FAQ"),
+                ("/piecefully/shattered-glass-jigsaw-puzzle/", "A jigsaw puzzle with glass-like pieces"),
+                ("/piecefully/best-jigsaw-puzzle-apps-iphone/", "Best jigsaw puzzle apps for iPhone"),
+                ("/piecefully/beginners-guide/", "Beginner's guide: 10 tips")],
+        support_h="Support",
+        contact="A bug, an idea or a question? Write to us at {mail}. Please include your device model and iOS version. We read every message.",
+        faq=[
+            ("Is Piecefully free?", "Yes, it is free to play. Ads support it: a small banner and an occasional full-screen ad between "
+             "levels (never in the middle of a puzzle), plus optional video ads you can choose to watch for a reward. Optional "
+             "purchases remove ads or add coins for boosters. Every level can be finished without paying."),
+            ("Does it work offline?", "Yes. All 200 pictures are inside the app, so the puzzles play without internet. Ads and Game "
+             "Center need a connection."),
+            ("How is it different from a classic jigsaw?", "Instead of square pieces with tabs, every picture breaks like glass into "
+             "uneven shards. You drag them from a tray below the board; a gentle magnet snaps a piece in when it is close."),
+            ("Does it work on iPad?", "Yes. Piecefully runs on iPhone and iPad (iOS 17 or later), with sharp pictures on the big screen."),
+            ("Will my progress move to a new device?", "Yes. Finished levels, coins and boosters are backed up to your own iCloud "
+             "and come back when you sign in with the same Apple Account."),
+            ("Which languages does it speak?", "23, including English, Turkish, German, French, Spanish, Japanese, Korean and "
+             "Chinese. It follows your iPhone language; you can change it in iOS Settings → Piecefully → Language."),
+            ("Is it suitable for children?", "The pictures are places, animals and nature, with no violence and no chat. Ads are "
+             "limited to content suitable for everyone, and purchases follow Apple's Ask to Buy and Screen Time limits."),
+        ],
+        made="Made with care by an independent developer.", footer_privacy="Privacy policy",
+    ),
+    "tr": dict(
+        lang="tr", path="/piecefully/tr/", img="../img/", other_href="../", other_label="English", privacy_href="../privacy.html#tr",
+        store=f"https://apps.apple.com/tr/app/apple-store/id{APP_ID}?pt=129592179&ct=web&mt=8",
+        title="Piecefully: Kırık Cam Parçalı Yapboz Oyunu (iPhone ve iPad)",
+        desc="Piecefully: iPhone ve iPad için sakin bir yapboz oyunu. Dünya harikaları ve doğadan 200 gerçekçi resim cam gibi "
+             "kırılıp eşsiz parçalara ayrılır.",
+        eyebrow="iPhone ve iPad için rahatlatıcı bir yapboz oyunu",
+        h1="Her resim cam gibi kırılır. <em>Parça parça birleştir.</em>",
+        lead="Tepsiden bir parça al, yerine bırak ve Tac Mahal'in, sisli bir fiyordun ya da sakin bir limanın yeniden "
+             "canlanışını izle. 200 gerçekçi resim, her seferinde bir sakin parça.",
+        soon="Yakında App Store'da", cta="App Store'dan indir",
+        note="iPhone ve iPad · 200 yapboz · 23 dil",
+        nav_chapters="Bölümler", nav_support="Destek",
+        hero=[("wonder", "Bitmek üzere bir dünya harikası"), ("shards", "Cam gibi, her biri eşsiz parçalar"), ("photos", "Bölüm mozaiği")],
+        shots_kicker="Oyundan", shots_h="Bir albüm sayfası, bir kesim matı ve parçalanmış bir resim.",
+        shots=[("wonder", "Dünya harikalarını birleştir"), ("shards", "Her parça eşsiz"), ("photos", "200 gerçekçi resim"),
+               ("tricky", "Kolay başlar, sonra zorlaşır"), ("finish", "Rahatla ve dinlen"), ("gallery", "Koleksiyonunu oluştur")],
+        features=[
+            ("🪟", "Cam gibi kırılan parçalar", "Kare girintili parçalar yok: her resim doğal, düzensiz kırıklara ayrılır. Bir "
+             "seviye hep aynı şekilde kırılır; yapboz elde kesilmiş gibi hissettirir."),
+            ("🗺️", "200 gerçekçi resim", "Dünya harikaları, ünlü yapılar, şirin sokaklar, mercan resifleri, dağlar ve kuzey "
+             "ışıkları; 25'erli 8 bölümde."),
+            ("🧩", "Her bölüme bir mozaik", "Biten her yapboz, ana ekrandaki büyük bölüm resminin bir cam parçasını aydınlatır."),
+            ("🌱", "Yumuşak başlangıç, sonra derinlik", "4 parçadan 48'e. Yenilikler yavaş gelir: gizli çizgiler, dönmüş, buzlu, "
+             "kilitli, siyah-beyaz ve gizemli parçalar."),
+            ("💡", "Yardımcı güçlendiriciler", "İpucu bir parçayı yerleştirir, Süre Dondur saati durdurur, Önizleme bütün resmi bir an gösterir."),
+            ("🖼️", "Süresiz tekrar", "Biten her resim galeride bekler. Saatsiz, 16, 30 ya da 48 parçayla yeniden çöz."),
+        ],
+        ch_kicker="8 bölüm", ch_h="Bahar bahçelerinden kuzey ışıklarına.",
+        chapters=[("Renkli Başlangıç", "bahçeler, hayvanlar, pazarlar"), ("Yaz Tatili", "plajlar, resifler, adalar"),
+                  ("Şehirler ve Masallar", "eski kentler ve şatolar"), ("Kış Masalı", "kar, kulübeler, ışıklar"),
+                  ("Dünya Harikaları", "Tac Mahal, Machu Picchu…"), ("Avrupa Turu", "Santorini'den Alpler'e"),
+                  ("Asya ve Afrika", "tapınaklar, çöller, savan"), ("Amerika ve Okyanusya", "kanyonlar, buzullar, resifler")],
+        tw_kicker="Zorluklar", tw_h="Kolay başlar, sonra zorlaşır.",
+        twists=[("Gizli çizgiler", "Tahtada kesik çizgi yok: parçaları yalnız resme bakarak yerleştir."),
+                ("Dönmüş parçalar", "Bazı parçalar yan gelir; düzeltmek için dokun."),
+                ("Buzlu parçalar", "Komşusu yerleşene kadar yerinde bulanık durur, sonra çözülüp oturur."),
+                ("Kilitli parçalar", "Belirli sayıda parça yerleşince açılır."),
+                ("Siyah-beyaz", "Yerine oturana kadar renksiz. Işığa ve şekle bak."),
+                ("Gizemli parçalar", "Yalnız şekli görünür. Şekline göre yerleştir, resim ortaya çıksın.")],
+        guides_h="Rehberler",
+        guides=[("/piecefully/tr/sss/", "Piecefully SSS"),
+                ("/piecefully/tr/kirik-cam-yapboz-oyunu/", "Cam gibi kırılan parçalarla yapboz"),
+                ("/piecefully/tr/en-iyi-yapboz-oyunlari/", "iPhone için en iyi yapboz oyunları"),
+                ("/piecefully/tr/baslangic-rehberi/", "Başlangıç rehberi: 10 ipucu")],
+        support_h="Destek",
+        contact="Bir hata, bir fikir ya da bir soru mu var? {mail} adresine yaz. Lütfen cihaz modelini ve iOS sürümünü de ekle. Her mesajı okuyoruz.",
+        faq=[
+            ("Piecefully ücretsiz mi?", "Evet, ücretsiz oynanır. Reklamlarla desteklenir: küçük bir banner ve seviyeler arasında ara "
+             "sıra tam ekran reklam (asla yapbozun ortasında değil), bir de ödül için izlemeyi seçebileceğin isteğe bağlı videolar. "
+             "İsteğe bağlı satın almalar reklamları kaldırır ya da güçlendiriciler için puan ekler. Her seviye ödeme yapmadan bitirilebilir."),
+            ("İnternetsiz oynanır mı?", "Evet. 200 resmin hepsi uygulamanın içinde; yapbozlar internetsiz oynanır. Reklamlar ve Game "
+             "Center bağlantı ister."),
+            ("Klasik yapbozdan farkı ne?", "Girintili kare parçalar yerine her resim cam gibi düzensiz kırıklara ayrılır. Parçaları "
+             "tahtanın altındaki tepsiden sürüklersin; yaklaşınca hafif bir mıknatıs onu yerine oturtur."),
+            ("iPad'de çalışır mı?", "Evet. Piecefully iPhone ve iPad'de çalışır (iOS 17 ve sonrası); büyük ekranda da resimler nettir."),
+            ("İlerlemem yeni cihaza geçer mi?", "Evet. Biten seviyeler, puanlar ve güçlendiriciler kendi iCloud'una yedeklenir; aynı "
+             "Apple Hesabı ile giriş yapınca geri gelir."),
+            ("Hangi dilleri destekliyor?", "Türkçe, İngilizce, Almanca, Fransızca, İspanyolca, Japonca, Korece ve Çince dahil 23 dil. "
+             "iPhone dilini izler; iOS Ayarlar → Piecefully → Dil'den değiştirebilirsin."),
+            ("Çocuklar için uygun mu?", "Resimler yerler, hayvanlar ve doğa; şiddet ve sohbet yok. Reklamlar herkese uygun içerikle "
+             "sınırlıdır; satın almalar Apple'ın Satın Alma İzni ve Ekran Süresi sınırlarına tabidir."),
+        ],
+        made="Bağımsız bir geliştirici tarafından özenle yapıldı.", footer_privacy="Gizlilik politikası",
+    ),
+}
+
+
+def store_button(t):
+    if LIVE:
+        return f'<a class="store" href="{html.escape(t["store"])}">{html.escape(t["cta"])}</a>'
+    return f'<span class="store off">{html.escape(t["soon"])}</span>'
+
+
+def page(t):
+    i, lang, e = t["img"], t["lang"], html.escape
+    mail = '<a href="mailto:hyapps@outlook.com?subject=Piecefully">hyapps@outlook.com</a>'
+    feats = "".join(f'<div class="feat"><span class="em" aria-hidden="true">{em}</span><h3>{e(h)}</h3><p>{e(p)}</p></div>'
+                    for em, h, p in t["features"])
+    hero = "".join(f'<img src="{i}{lang}-{k}.jpg" alt="{e(c)}" width="600" height="1303">' for k, c in t["hero"])
+    shots = "".join(f'<figure><img src="{i}{lang}-{k}.jpg" alt="{e(c)}" width="600" height="1303" loading="lazy">'
+                    f'<figcaption>{e(c)}</figcaption></figure>' for k, c in t["shots"])
+    cards = "".join(f'<figure><img src="{i}{img}.jpg" alt="{e(n)}" width="420" height="560" loading="lazy">'
+                    f'<figcaption><b>{e(n)}</b>{e(s)}</figcaption></figure>' for img, (n, s) in zip(CHAPTER_IMG, t["chapters"]))
+    twists = "".join(f"<div><b>{e(n)}</b><span>{e(d)}</span></div>" for n, d in t["twists"])
+    guides = "".join(f'<a href="{h}">{e(n)} →</a>' for h, n in t["guides"])
+    faq = "".join(f"<details><summary>{e(q)}</summary><p>{e(a)}</p></details>" for q, a in t["faq"])
+    canonical = f"https://hyapps.app{t['path']}"
+    app_ld = {
+        "@context": "https://schema.org", "@type": ["VideoGame", "MobileApplication"], "name": NAME,
+        "alternateName": ["Piecefully", "Yapboz Puzzle: Piecefully"], "operatingSystem": "iOS 17 or later",
+        "applicationCategory": "GameApplication", "applicationSubCategory": "Jigsaw puzzle", "genre": ["Puzzle", "Jigsaw", "Casual"],
+        "description": t["desc"], "url": canonical, "inLanguage": lang, "availableLanguage": LANGS, "softwareVersion": "1.0",
+        "image": "https://hyapps.app/piecefully/img/icon.png",
+        "screenshot": [f"https://hyapps.app/piecefully/img/{lang}-{k}.jpg" for k, _ in t["shots"]],
+        "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
+        "gamePlatform": ["iPhone", "iPad"], "playMode": "SinglePlayer", "numberOfPlayers": {"@type": "QuantitativeValue", "value": 1},
+        "keywords": ("jigsaw puzzle, relaxing puzzle game, picture puzzle, shattered glass puzzle, world wonders, landscapes, offline puzzle, puzzles for adults"
+                     if lang == "en" else "yapboz, puzzle, resimli yapboz, rahatlatıcı oyun, kırık cam yapboz, dünya harikaları, manzara, internetsiz oyun"),
+        "isFamilyFriendly": True,
+        "featureList": [f"{f[1]}: {f[2]}" for f in t["features"]],
+        "author": {"@type": "Organization", "name": "HY Apps", "url": "https://hyapps.app/"},
+        "publisher": {"@type": "Organization", "name": "HY Apps", "url": "https://hyapps.app/", "email": "hyapps@outlook.com"},
+    }
+    if LIVE:
+        app_ld["installUrl"] = t["store"]
+        app_ld["sameAs"] = [f"https://apps.apple.com/app/id{APP_ID}"]
+    faq_ld = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+        {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in t["faq"]]}
+    itunes = f'\n  <meta name="apple-itunes-app" content="app-id={APP_ID}">' if LIVE else ""
+    en_on = ' class="on" aria-current="page"' if lang == "en" else ""
+    tr_on = ' class="on" aria-current="page"' if lang == "tr" else ""
+    en_href, tr_href = ("./", "tr/") if lang == "en" else ("../", "./")
     return f'''<!doctype html>
-<html lang="en">
+<html lang="{lang}">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{NAME} · Support</title>
-  <meta name="description" content="Piecefully: a calm shattered-glass jigsaw puzzle game with 200 realistic photos of world wonders and beautiful places. Support and contact.">
-  <link rel="canonical" href="https://hyapps.app/piecefully/">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>{e(t["title"])}</title>
+  <meta name="description" content="{e(t["desc"])}">
+  <meta name="theme-color" content="#e4f6ee">
+  <link rel="canonical" href="{canonical}">
+  <link rel="alternate" hreflang="en" href="https://hyapps.app/piecefully/">
+  <link rel="alternate" hreflang="tr" href="https://hyapps.app/piecefully/tr/">
+  <link rel="alternate" hreflang="x-default" href="https://hyapps.app/piecefully/">{itunes}
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="HY Apps">
+  <meta property="og:title" content="{e(t["title"])}">
+  <meta property="og:description" content="{e(t["desc"])}">
+  <meta property="og:image" content="https://hyapps.app/assets/og/piecefully-{lang}.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:url" content="{canonical}">
+  <meta property="og:locale" content="{"en_US" if lang == "en" else "tr_TR"}">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="alternate" type="application/rss+xml" title="HY Apps" href="{"/tr/feed.xml" if lang == "tr" else "/feed.xml"}">
   <link rel="icon" href="/piecefully/img/icon.png">
+  <link rel="apple-touch-icon" href="/piecefully/img/icon.png">
   <link rel="stylesheet" href="/piecefully/piecefully.css">
+  <script type="application/ld+json">{json.dumps(app_ld, ensure_ascii=False)}</script>
+  <script type="application/ld+json">{json.dumps(faq_ld, ensure_ascii=False)}</script>
   {ANALYTICS}
 </head>
-<body class="policy">
+<body>
+<header class="bar">
+  <a class="brand" href="./"><img src="{i}icon.png" alt="" width="28" height="28">Piecefully</a>
+  <nav><a href="#chapters">{t["nav_chapters"]}</a><a href="#support">{t["nav_support"]}</a>
+    <span class="lang"><a href="{en_href}" hreflang="en" lang="en"{en_on}>EN</a><a href="{tr_href}" hreflang="tr" lang="tr"{tr_on}>TR</a></span></nav>
+</header>
+
+<section class="hero">
+  <img class="icon" src="{i}icon.png" alt="Piecefully app icon" width="112" height="112">
+  <p class="eyebrow">{e(t["eyebrow"])}</p>
+  <h1>{t["h1"]}</h1>
+  <p class="lead">{e(t["lead"])}</p>
+  {store_button(t)}
+  <p class="note">{e(t["note"])}</p>
+  <div class="hero-shots">{hero}</div>
+</section>
+
 <main>
-  <nav class="crumbs"><a href="/">HY Apps</a> · <a href="privacy.html">Privacy</a> · <a href="#tr">Türkçe</a></nav>
-  <section lang="en">
-    <p><img src="img/icon.png" alt="Piecefully icon" width="96" height="96" style="border-radius:22px"></p>
-    <h1>{NAME}</h1>
-    <p>Put shattered pictures back together, piece by piece: 200 realistic photos of world wonders, landmarks and nature, and a cozy craft-album look.{"" if LIVE else " Coming soon to the App Store."}</p>
-    <h2 id="support">Support</h2>
-    <p>Questions, bugs or ideas: {MAIL}. Please include your device model and iOS version.</p>
-    <p><a href="privacy.html">Privacy Policy</a></p>
+  <section class="features">{feats}</section>
+
+  <section class="chapters" id="chapters">
+    <p class="kicker">{e(t["ch_kicker"])}</p>
+    <h2>{e(t["ch_h"])}</h2>
+    <div class="cards">{cards}</div>
   </section>
-  <section lang="tr" id="tr">
-    <h1>Piecefully: Yapboz</h1>
-    <p>Kırık resimleri parça parça birleştir: dünya harikaları, ünlü yapılar ve doğadan 200 gerçekçi fotoğraf ve el işi albüm havası.{"" if LIVE else " Yakında App Store'da."}</p>
-    <h2>Destek</h2>
-    <p>Soru, hata ya da fikir için: {MAIL}. Lütfen cihaz modelini ve iOS sürümünü de yaz.</p>
-    <p><a href="privacy.html#tr">Gizlilik Politikası</a></p>
+
+  <section>
+    <p class="kicker">{e(t["tw_kicker"])}</p>
+    <h2>{e(t["tw_h"])}</h2>
+    <div class="twists">{twists}</div>
+  </section>
+
+  <section class="shots-sec">
+    <p class="kicker">{e(t["shots_kicker"])}</p>
+    <h2>{e(t["shots_h"])}</h2>
+    <div class="shots">{shots}</div>
+  </section>
+
+  <section class="guides-sec">
+    <h2>{e(t["guides_h"])}</h2>
+    <div class="guides-links">{guides}</div>
+  </section>
+
+  <section class="support" id="support">
+    <h2>{e(t["support_h"])}</h2>
+    <p class="card">{t["contact"].format(mail=mail)}</p>
+    {faq}
   </section>
 </main>
+
+<footer class="foot">
+  <a href="{"/" if lang == "en" else "/tr/"}">HY Apps</a><a href="{t["privacy_href"]}">{t["footer_privacy"]}</a>
+  <a href="{t["other_href"]}">{t["other_label"]}</a><a href="mailto:hyapps@outlook.com">hyapps@outlook.com</a>
+  <p>{e(t["made"])} © 2026 HY Apps</p>
+</footer>
 </body>
 </html>
 '''
@@ -191,4 +435,5 @@ def write(rel, text):
 
 
 write("piecefully/privacy.html", privacy())
-write("piecefully/index.html", support())
+write("piecefully/index.html", page(T["en"]))
+write("piecefully/tr/index.html", page(T["tr"]))

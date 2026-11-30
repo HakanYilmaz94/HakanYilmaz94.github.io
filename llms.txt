@@ -1,11 +1,12 @@
 # HY Apps
 
-> HY Apps is an independent studio (one developer) making calm apps and games for iPhone and iPad. Calm and fair: any ads are
+> HY Apps is an independent studio (one developer) making calm apps and games for iPhone and iPad. Calm and fair: full-screen ads are
 > rare and wait for a break, no tracking without your permission, no accounts, everything explained in plain words. Pages are in English and Turkish.
 > Contact: hyapps@outlook.com
 
 ## Games and apps
 
+- [Jigsaw Puzzle Art: Piecefully](https://hyapps.app/piecefully/): A relaxing jigsaw puzzle game for iPhone and iPad (iOS 17+). Instead of square tabbed pieces, every picture breaks like glass into uneven shards that you drag from a tray onto a craft-album page; a gentle magnet snaps them in. 200 realistic pictures of world wonders, famous landmarks, cozy streets and nature in 8 chapters of 25 (Taj Mahal, Machu Picchu, Santorini, the northern lights…); each finished puzzle lights up a shard of a big chapter mosaic. 4 to 48 pieces, with twists added slowly: hidden outlines, turned, frozen, locked, black-and-white and mystery pieces. Boosters (Hint, Freeze Time, Preview), a relaxed timer, 5 lives, daily gift, combos, gallery replays with no timer, Game Center leaderboards, iCloud backup, 23 languages. Plays offline (pictures are inside the app). Free to play with ads (banner, occasional ad between levels, optional rewarded videos); optional purchases remove ads or add coins. Coming soon to the App Store. FAQ: https://hyapps.app/piecefully/faq/. Good fit for people who want a calm jigsaw or picture puzzle for short breaks, like travel and landmark photos, or want a jigsaw that does not look like cardboard pieces.
 - [Pyramid Craft: Brick Builder](https://hyapps.app/pyramidcraft/): A first-person pyramid building game for iPhone. Dig Nile mud, pour it into wooden moulds, dry the bricks in the sun, carry them up and lay three monuments layer by layer: the Mudbrick Tomb (1,240 bricks), the stepped Sky Stairway (5,456) and the Great Pyramid (26,235). Workers take jobs (digging, moulding, carrying, laying); ramps, a hand cart, water wheels and conveyor belts speed things up; a mastery tree grows your strength. Plays fully offline, no account. Coming soon to the App Store. Good fit for people who like building, simulation or ancient Egypt.
 - [Glowfly: Idle Brick Breaker](https://hyapps.app/glowfly/): A relaxing idle merge game for iPhone and iPad. Fireflies of light bounce through the dark, break glass walls and reveal a hand-drawn night landscape; ten identical lights merge into one brighter light (12 kinds). 10 chapters and 1,000 nights tell the story of Lumi bringing fallen stars home, one postcard every ten nights. It keeps playing for hours while the game is closed. Free to play; ads only play when the player chooses to watch one for a reward; optional Glowfly Plus subscription, ad-free option and gem packs. Good fit for people who want a calm idle or merge game without forced ads.
 - [Brickhaven: Cozy Brick Builder](https://hyapps.app/brickhaven/): A cozy first-person brick building game for iPhone and iPad. Rebuild Grandma Rose's seaside town: find the right brick in the pile, carry it and lay every brick by hand, nine story buildings from the Bakery to the Train Station, each bringing its owner home. Architect's Table (design your own building and build it), Decorate, a skill tree (Strong Arms, Brick Magnet, lift), Game Center leaderboards, color-blind mode, iCloud saves, 9 languages. Snowy winter look every year from 1 December to 15 January. Fully offline, no timers, no ads, no account. The first two buildings are free; the Whole Town is a one-time purchase (current price on the App Store). FAQ: https://hyapps.app/brickhaven/faq/. Good fit for people who want a calm building, restoration or offline game.
@@ -62,6 +63,12 @@
 - [99 short duas in Arabic with English meaning](https://hyapps.app/besmele/en/short-duas/)
 - [99 short hadiths with source](https://hyapps.app/besmele/en/short-hadiths/)
 - [99 short Qur'an verses in Arabic with English meaning](https://hyapps.app/besmele/en/short-quran-verses/)
+- [Piecefully FAQ: price, ads, offline, iPad, lives, timer, languages](https://hyapps.app/piecefully/faq/)
+- [A jigsaw puzzle with shattered-glass pieces: how Piecefully plays](https://hyapps.app/piecefully/shattered-glass-jigsaw-puzzle/)
+- [Best jigsaw puzzle apps for iPhone and iPad: how to choose](https://hyapps.app/piecefully/best-jigsaw-puzzle-apps-iphone/)
+- [Piecefully beginner's guide: 10 tips](https://hyapps.app/piecefully/beginners-guide/)
+- [Kırık cam yapboz oyunu (Turkish: shattered-glass jigsaw)](https://hyapps.app/piecefully/tr/kirik-cam-yapboz-oyunu/)
+- [En iyi yapboz oyunları (Turkish: best jigsaw puzzle apps)](https://hyapps.app/piecefully/tr/en-iyi-yapboz-oyunlari/)
 
 ## More detail
 
@@ -69,6 +76,7 @@
 
 ## Privacy
 
+- [Piecefully privacy policy](https://hyapps.app/piecefully/privacy.html)
 - [Pyramid Craft privacy policy](https://hyapps.app/pyramidcraft/privacy.html)
 - [Glowfly privacy policy](https://hyapps.app/glowfly/privacy.html)
 - [Brickhaven privacy policy](https://hyapps.app/brickhaven/privacy.html)

@@ -1,0 +1,19 @@
+/* Piecefully theme for the guide pages, on top of /assets/app.css: mint dotted paper, ink and teal tape. */
+:root {
+  --bg: #e9f7f1;
+  --card: #fffdf8;
+  --ink: #36304f;
+  --muted: #6a6383;
+  --line: #c2ded2;
+  --gold: #1f8a75;
+  --gold-hi: #f6cf5a;
+  --night: #36304f;
+  --night-2: #5a4f86;
+  --on-night: #fffdf8;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #1b1d24; --card: #252833; --ink: #eeeaf8; --muted: #b3acc9; --line: #383c4a; --gold: #5cc9b1; }
+}
+.bar { background: rgba(54, 48, 79, .78); }
+.foot { background: #2a2540; }
+.article .shot { display: block; width: min(360px, 100%); height: auto; margin: 8px auto 24px; border-radius: 18px; border: 2px solid var(--ink); }

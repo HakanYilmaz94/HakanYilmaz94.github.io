@@ -26,6 +26,10 @@ def live(app):
 
 # (builder, App Store id, name, page en, page tr, icon, screenshots folder, facts en, facts tr)
 APPS = [
+    ("piecefully", "6840491994", "Jigsaw Puzzle Art: Piecefully", "/piecefully/", "/piecefully/tr/", "/piecefully/img/icon.png",
+     ["/piecefully/img/en-shards.jpg", "/piecefully/img/en-photos.jpg"],
+     "Relaxing jigsaw puzzle game for iPhone and iPad: 200 realistic pictures of world wonders, landmarks and nature break like glass into 4 to 48 uneven pieces. 8 chapters, gentle twists, gallery replays, plays offline. Free with ads.",
+     "iPhone ve iPad için rahatlatıcı yapboz oyunu: dünya harikaları, ünlü yapılar ve doğadan 200 gerçekçi resim cam gibi 4 ile 48 arası düzensiz parçaya kırılır. 8 bölüm, yumuşak zorluklar, galeride tekrar, internetsiz oynanır. Reklamlı ücretsiz."),
     ("pyramidcraft", "6836529298", "Pyramid Craft: Brick Builder", "/pyramidcraft/", "/pyramidcraft/tr/", "/pyramidcraft/img/icon.png",
      ["/pyramidcraft/img/en-anit.jpg", "/pyramidcraft/img/en-otomasyon.jpg"],
      "First-person pyramid building game for iPhone. Dig Nile mud, mould and dry bricks, lay three monuments (1,240 · 5,456 · 26,235 bricks), hire workers, build ramps, water wheels and conveyor belts. Plays offline.",
