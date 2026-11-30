@@ -47,6 +47,12 @@ Bing dizininde yalnız ana sayfa vardı; `/birbdoku/` (25 Kas'tan beri) ve `/bri
 not crawled". Sitemap gönderildi, 16 adres URL Submission ile, 311 adres doğrudan Bing IndexNow ile gönderildi. Birkaç gün
 sonra URL Inspection'da tekrar bak. Yeni alan adında taramayı en çok dış bağlantılar (backlink) hızlandırır.
 
+### Piecefully 2026-11-30
+İncelemeye gönderildi; site "yakında" ile eklendi (tanıtım EN/TR, SSS, kırık cam rehberi, en iyi yapboz uygulamaları,
+başlangıç rehberi, llms.txt, basın, ana sayfa). 13 adres URL Submission, 18 adres IndexNow. Onay gelince:
+`build_piecefully.py` `LIVE = True` → build_piecefully + build_press + build_guides + build_llms; llms.txt ve ana sayfalardaki
+(`index.html`, `tr/index.html`) "Coming soon/Yakında" elle kaldırılır; push + indexnow.
+
 ## Site dışı (Hakan)
 - [ ] AlternativeTo, Product Hunt, ilgili Reddit toplulukları (önce yorumlarla karma biriktir; haftalık self-promotion
       başlıkları), basın kitiyle küçük bloglar.
