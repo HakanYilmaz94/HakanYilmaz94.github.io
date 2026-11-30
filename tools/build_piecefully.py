@@ -14,7 +14,7 @@ ANALYTICS = ("<!-- Cloudflare Web Analytics --><script type='module' src='https:
              "data-cf-beacon='{\"token\": \"89e9ceae59114244a972f60af4a20851\"}'></script><!-- End Cloudflare Web Analytics -->")
 NAME = "Jigsaw Puzzle Art: Piecefully"
 MAIL = '<a href="mailto:hyapps@outlook.com?subject=Piecefully">hyapps@outlook.com</a>'
-LIVE = False
+LIVE = True
 APP_ID = "6840491994"
 
 PRIVACY = {
