@@ -55,6 +55,13 @@ sayfası, kısa dua/hadis/ayet alt sayfaları, gizlilik/destek, Crownly yönlend
 `build_piecefully.py` `LIVE = True` → build_piecefully + build_press + build_guides + build_llms; llms.txt ve ana sayfalardaki
 (`index.html`, `tr/index.html`) "Coming soon/Yakında" elle kaldırılır; push + indexnow.
 
+### Birbdoku 2026-11-30
+Sayfa 1.2.1'e göre (12 dil). Gizlilik: Game Center takma adının profil adına bir kez kopyalanması (1.2.1) eklendi.
+**1.3 onaylanınca** (23 dil, incelemede): `build_birbdoku.py` `softwareVersion` 1.3 + `availableLanguage` 23 dil, SSS'deki
+dil cevabı (EN+TR, `build_guides.py` BIRB faq), `llms.txt` "12 languages" → 23; build_birbdoku + build_guides + build_llms, push, indexnow.
+Meta açıklamalar artık `meta_desc()` ile 160'a kısalır (build_guides `page()` ve build_birbdoku); diğer tanıtım builder'larında
+(brickhaven, glowfly, pyramidcraft, quickwits, besmele) hâlâ uzun.
+
 ## Site dışı (Hakan)
 - [ ] AlternativeTo, Product Hunt, ilgili Reddit toplulukları (önce yorumlarla karma biriktir; haftalık self-promotion
       başlıkları), basın kitiyle küçük bloglar.

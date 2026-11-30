@@ -226,6 +226,19 @@ INTRO_OVERRIDE = {
 }
 
 
+def meta_desc(text, limit=160):
+    """Meta description for search engines (Bing flags > 160 chars): whole sentences that fit, else cut at a word.
+    The full text stays in the visible intro, og:description and the Article schema."""
+    if len(text) <= limit:
+        return text
+    out = ""
+    for sent in text.replace("! ", "!|").replace(". ", ".|").replace("? ", "?|").split("|"):
+        if len(out) + len(sent) + (1 if out else 0) > limit:
+            break
+        out = f"{out} {sent}".strip()
+    return out if len(out) >= 90 else text[:limit - 1].rsplit(" ", 1)[0].rstrip(",;:") + "…"
+
+
 def page(app, lang, path, alts, title, desc, body, crumbs, schema=None, head=""):
     """Renders one guide page. alts = {lang: path} for hreflang; crumbs = [(label, href)]; head = extra <head> markup."""
     a = APPS[app]
@@ -260,7 +273,7 @@ def page(app, lang, path, alts, title, desc, body, crumbs, schema=None, head="")
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>{ESC(title)}</title>
-  <meta name="description" content="{ESC(desc)}">
+  <meta name="description" content="{ESC(meta_desc(desc))}">
   <meta name="theme-color" content="{a["theme"]}">
   <link rel="canonical" href="{SITE}{path}">{hreflang}{itunes}
   <meta property="og:type" content="article">

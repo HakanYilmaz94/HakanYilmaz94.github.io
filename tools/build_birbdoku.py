@@ -20,6 +20,19 @@ ANALYTICS = ("<!-- Cloudflare Web Analytics --><script type='module' src='https:
 NAME = "Birbdoku: Cute Parrot Puzzle"
 MAIL = '<a href="mailto:hyapps@outlook.com?subject=Birbdoku">hyapps@outlook.com</a>'
 
+
+def meta_desc(text, limit=160):
+    """Meta description for search engines (Bing flags > 160 chars): whole sentences that fit, else cut at a word."""
+    if len(text) <= limit:
+        return text
+    out = ""
+    for sent in text.replace("! ", "!|").replace(". ", ".|").split("|"):
+        if len(out) + len(sent) + (1 if out else 0) > limit:
+            break
+        out = f"{out} {sent}".strip()
+    return out if len(out) >= 90 else text[:limit - 1].rsplit(" ", 1)[0].rstrip(",;:") + "…"
+
+
 T = {
     "en": dict(
         lang="en", path="/birbdoku/", img="img/", other_href="tr/", other_label="Türkçe", privacy_href="privacy.html",
@@ -145,7 +158,7 @@ def page(t):
         "keywords": ("cockatiel game, bird puzzle game, parrot game, logic puzzle, queens puzzle, star battle, daily puzzle, cozy game, brain teaser, cute animal puzzle"
                      if lang == "en" else "sultan papağanı oyunu, kuş oyunu, kuş bulmaca, papağan oyunu, mantık bulmacası, queens bulmaca, zeka oyunu, günlük bulmaca"),
         "isFamilyFriendly": True,
-        "softwareVersion": "1.2", "datePublished": "2026-11-24", "contentRating": "4+", "isAccessibleForFree": True,
+        "softwareVersion": "1.2.1", "datePublished": "2026-11-24", "contentRating": "4+", "isAccessibleForFree": True,
         "availableLanguage": ["en", "tr", "de", "fr", "es", "it", "pt-BR", "nl", "ru", "ja", "ko", "zh-Hant"],
         "subjectOf": {"@type": "WebPage", "name": "Birbdoku FAQ", "url": "https://hyapps.app/birbdoku/faq/"},
         "featureList": [f"{f[1]}: {f[2]}" for f in t["features"]],
@@ -168,7 +181,7 @@ def page(t):
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>{html.escape(t["title"])}</title>
-  <meta name="description" content="{html.escape(t["desc"])}">
+  <meta name="description" content="{html.escape(meta_desc(t["desc"]))}">
   <meta name="theme-color" content="#9fd8f5">
   <link rel="canonical" href="{canonical}">
   <link rel="alternate" hreflang="en" href="https://hyapps.app/birbdoku/">
@@ -246,7 +259,7 @@ def page(t):
 
 PRIVACY = {
     "en": dict(
-        h="Privacy Policy", date=f"{NAME} · Effective November 27, 2026 (version 1.2)",
+        h="Privacy Policy", date=f"{NAME} · Effective November 30, 2026 (version 1.2.1)",
         sections=[
             (None, "Birbdoku is a logic puzzle game. It needs no account. From version 1.1 it shows ads, "
                    "offers optional in-app purchases and uses anonymous analytics. From version 1.2 it asks your permission before ads may track you. This page explains, in plain words, what the "
@@ -277,8 +290,8 @@ PRIVACY = {
              "random app-instance identifier. We use them only to improve the game. They are not linked to you, not used for "
              "advertising and not sold."),
             ("Weekly season ranking", "From level 11 the game puts you in a weekly group of up to 50 players. For this it stores a "
-             "season entry in Apple's CloudKit public database: the name you chose in your profile (or \"Player\" with a few "
-             "random letters), your avatar and frame, your level, this week's feathers and levels cleared, and a random player "
+             "season entry in Apple's CloudKit public database: the name in your profile (the one you typed; if you never typed one and are signed in to Game Center, your "
+             "Game Center nickname is copied there once; otherwise \"Player\" with a few random letters), your avatar and frame, your level, this week's feathers and levels cleared, and a random player "
              "code that is not linked to your name or Apple Account. Players in your group can see your name, avatar, frame and "
              "feathers. Names are filtered for offensive words; you can report a name or block a player by touching and holding "
              "their row. Reported names are reviewed by us. Old entries are not shown after their week. To have your entries "
@@ -299,7 +312,7 @@ PRIVACY = {
              "Questions: " + MAIL + "."),
         ]),
     "tr": dict(
-        h="Gizlilik Politikası", date="Birbdoku: Kuş Bulmaca Oyunu · Yürürlük: 27 Kasım 2026 (1.2 sürümü)",
+        h="Gizlilik Politikası", date="Birbdoku: Kuş Bulmaca Oyunu · Yürürlük: 30 Kasım 2026 (1.2.1 sürümü)",
         sections=[
             (None, "Birbdoku bir mantık bulmacası oyunudur. Hesap gerektirmez. 1.1 sürümünden itibaren reklam "
                    "gösterir, isteğe bağlı uygulama içi satın alma sunar ve anonim analitik kullanır. 1.2 sürümünden itibaren reklamların seni izleyebilmesi için önce iznini ister. Bu sayfa oyunun neyi nerede "
@@ -329,8 +342,8 @@ PRIVACY = {
              "gönderir (ör. bölüm başladı ya da bitti, ayar değişti, ürün alındı) ve rastgele bir uygulama örneği kimliği taşır. "
              "Bunları yalnız oyunu geliştirmek için kullanırız. Sana bağlanmaz, reklam için kullanılmaz ve satılmaz."),
             ("Haftalık sezon sıralaması", "11. seviyeden sonra oyun seni en fazla 50 kişilik haftalık bir gruba koyar. Bunun için "
-             "Apple'ın CloudKit herkese açık veritabanında bir sezon kaydı tutar: profilde seçtiğin ad (ya da \"Player\" ve birkaç "
-             "rastgele harf), avatarın ve çerçeven, seviyen, bu haftaki tüylerin ve geçtiğin bölüm sayısı, adınla ya da Apple "
+             "Apple'ın CloudKit herkese açık veritabanında bir sezon kaydı tutar: profildeki ad (yazdığın ad; hiç yazmadıysan ve Game Center'a giriş yaptıysan "
+             "Game Center takma adın bir kez oraya kopyalanır; yoksa \"Player\" ve birkaç rastgele harf), avatarın ve çerçeven, seviyen, bu haftaki tüylerin ve geçtiğin bölüm sayısı, adınla ya da Apple "
              "Hesabınla bağlantısı olmayan rastgele bir oyuncu kodu. Grubundaki oyuncular adını, avatarını, çerçeveni ve tüylerini "
              "görür. İsimler kötü kelimelere karşı süzülür; bir satıra basılı tutarak ismi bildirebilir ya da oyuncuyu "
              "engelleyebilirsin. Bildirilen isimleri biz inceleriz. Eski kayıtlar haftası bitince gösterilmez. Kayıtlarının "
@@ -370,7 +383,7 @@ def privacy():
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Birbdoku Privacy Policy · Gizlilik Politikası</title>
-  <meta name="description" content="Birbdoku privacy policy: no account; ads (AdMob) with Apple's tracking permission, in-app purchases, anonymous analytics, iCloud progress, friends, Game Center and the weekly season ranking explained.">
+  <meta name="description" content="Birbdoku privacy policy: no account; AdMob ads with Apple's tracking prompt, purchases, anonymous analytics, iCloud, friends, Game Center and the weekly season.">
   <link rel="canonical" href="https://hyapps.app/birbdoku/privacy.html">
   <link rel="icon" href="/birbdoku/img/icon.png">
   <link rel="stylesheet" href="/birbdoku/birbdoku.css">

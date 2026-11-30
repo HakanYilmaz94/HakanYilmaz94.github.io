@@ -1105,8 +1105,8 @@
 "published": "2026-11-21"
 },
 "/birbdoku/": {
-"hash": "2c8f3f1e6966b532",
-"modified": "2026-11-28",
+"hash": "d006938c4e79467f",
+"modified": "2026-11-30",
 "published": "2026-11-23"
 },
 "/birbdoku/best-queens-puzzle-apps-iphone/": {
@@ -1155,8 +1155,8 @@
 "published": "2026-11-25"
 },
 "/birbdoku/privacy.html": {
-"hash": "2ffb37474b63e8f9",
-"modified": "2026-11-28",
+"hash": "2ef4224eb75a3303",
+"modified": "2026-11-30",
 "published": "2026-11-23"
 },
 "/birbdoku/queens-puzzle-rules/": {
@@ -1170,8 +1170,8 @@
 "published": "2026-11-25"
 },
 "/birbdoku/tr/": {
-"hash": "0fa38ae1cd7a3750",
-"modified": "2026-11-28",
+"hash": "797c6c7bd1b81233",
+"modified": "2026-11-30",
 "published": "2026-11-23"
 },
 "/birbdoku/tr/en-iyi-queens-bulmaca-uygulamalari/": {
@@ -1373,131 +1373,6 @@
 "hash": "6e33f34064b66ac1",
 "modified": "2026-11-25",
 "published": "2026-11-10"
-},
-"/crownly/": {
-"hash": "49caab45aedca610",
-"modified": "2026-11-21",
-"published": "2026-10-20"
-},
-"/crownly/daily-puzzle-games-like-wordle/": {
-"hash": "8cf3016ba4fc277d",
-"modified": "2026-11-21",
-"published": "2026-11-21"
-},
-"/crownly/daily-queens-puzzle/": {
-"hash": "e43d6fb89b5a4408",
-"modified": "2026-11-13",
-"published": "2026-11-13"
-},
-"/crownly/games-like-sudoku/": {
-"hash": "eee4bb8654f3a1b7",
-"modified": "2026-11-11",
-"published": "2026-11-10"
-},
-"/crownly/how-to-play-shikaku/": {
-"hash": "5e123430308f376e",
-"modified": "2026-11-21",
-"published": "2026-11-21"
-},
-"/crownly/linkedin-games-alternatives/": {
-"hash": "f8674dda4ae318f7",
-"modified": "2026-11-21",
-"published": "2026-11-21"
-},
-"/crownly/linkedin-patches-alternative/": {
-"hash": "983be9f765eb264d",
-"modified": "2026-11-21",
-"published": "2026-11-21"
-},
-"/crownly/linkedin-queens-alternative/": {
-"hash": "31185cd53249f12a",
-"modified": "2026-11-13",
-"published": "2026-10-20"
-},
-"/crownly/linkedin-zip-alternative/": {
-"hash": "08f686967ff747c2",
-"modified": "2026-11-21",
-"published": "2026-11-21"
-},
-"/crownly/one-line-path-puzzle-rules/": {
-"hash": "cbeea6b18cbf8ab8",
-"modified": "2026-11-21",
-"published": "2026-11-21"
-},
-"/crownly/privacy.html": {
-"hash": "866cf109c1211bc7",
-"modified": "2026-11-11",
-"published": "2026-10-20"
-},
-"/crownly/queens-puzzle-rules/": {
-"hash": "7462ff1ddb81f69a",
-"modified": "2026-11-13",
-"published": "2026-10-20"
-},
-"/crownly/queens-strategy/": {
-"hash": "32a0965732186fc8",
-"modified": "2026-11-13",
-"published": "2026-10-20"
-},
-"/crownly/tr/": {
-"hash": "70bf847def12c6a2",
-"modified": "2026-11-21",
-"published": "2026-10-20"
-},
-"/crownly/tr/gunluk-queens-bulmacasi/": {
-"hash": "ab42bc8acaa7598d",
-"modified": "2026-11-13",
-"published": "2026-11-13"
-},
-"/crownly/tr/linkedin-oyunlari-alternatifleri/": {
-"hash": "0fadd947fe14a254",
-"modified": "2026-11-21",
-"published": "2026-11-21"
-},
-"/crownly/tr/linkedin-patches-alternatifi/": {
-"hash": "818062854ca7a05e",
-"modified": "2026-11-21",
-"published": "2026-11-21"
-},
-"/crownly/tr/linkedin-queens-alternatifi/": {
-"hash": "4d791cf27cb131c2",
-"modified": "2026-11-13",
-"published": "2026-10-20"
-},
-"/crownly/tr/linkedin-zip-alternatifi/": {
-"hash": "c397fec27d091047",
-"modified": "2026-11-21",
-"published": "2026-11-21"
-},
-"/crownly/tr/queens-nasil-oynanir/": {
-"hash": "7a81d6d1beede8de",
-"modified": "2026-11-13",
-"published": "2026-10-20"
-},
-"/crownly/tr/queens-stratejileri/": {
-"hash": "0edd7ffe418511d0",
-"modified": "2026-11-13",
-"published": "2026-10-20"
-},
-"/crownly/tr/shikaku-nasil-oynanir/": {
-"hash": "453ee9a6b1a2c4e0",
-"modified": "2026-11-21",
-"published": "2026-11-21"
-},
-"/crownly/tr/sudoku-benzeri-oyunlar/": {
-"hash": "233308cb671d4789",
-"modified": "2026-11-11",
-"published": "2026-11-10"
-},
-"/crownly/tr/tek-cizgi-yol-bulmacasi-kurallari/": {
-"hash": "bfe01616872702a6",
-"modified": "2026-11-21",
-"published": "2026-11-21"
-},
-"/crownly/tr/wordle-gibi-gunluk-bulmaca-oyunlari/": {
-"hash": "7c4a53efc9e2ed4f",
-"modified": "2026-11-21",
-"published": "2026-11-21"
 },
 "/glowfly/": {
 "hash": "e16433930fbc11be",
