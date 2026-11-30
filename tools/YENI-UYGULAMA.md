@@ -49,7 +49,9 @@ sonra URL Inspection'da tekrar bak. Yeni alan adında taramayı en çok dış ba
 
 ### Piecefully 2026-11-30
 İncelemeye gönderildi; site "yakında" ile eklendi (tanıtım EN/TR, SSS, kırık cam rehberi, en iyi yapboz uygulamaları,
-başlangıç rehberi, llms.txt, basın, ana sayfa). 13 adres URL Submission, 18 adres IndexNow. Onay gelince:
+başlangıç rehberi, llms.txt, basın, ana sayfa). 13 adres URL Submission, 18 adres IndexNow. Aynı gün kalan kotayla 87 adres daha (tüm uygulama ana sayfaları ve
+rehberler, EN+TR) gönderildi: URL Submission'da toplam 115 adres. Gönderilmeyen ~210 adres düşük öncelikli (Besmele 99×2 isim
+sayfası, kısa dua/hadis/ayet alt sayfaları, gizlilik/destek, Crownly yönlendirmeleri); IndexNow ile zaten bildirildiler. Onay gelince:
 `build_piecefully.py` `LIVE = True` → build_piecefully + build_press + build_guides + build_llms; llms.txt ve ana sayfalardaki
 (`index.html`, `tr/index.html`) "Coming soon/Yakında" elle kaldırılır; push + indexnow.
 
