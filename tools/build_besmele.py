@@ -13,6 +13,18 @@ import os
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 APP_ID = "6821501310"
 
+
+def meta_desc(text, limit=160):
+    """Meta description for search engines (Bing flags > 160 chars): whole sentences that fit, else cut at a word."""
+    if len(text) <= limit:
+        return text
+    out = ""
+    for sent in text.replace("! ", "!|").replace(". ", ".|").replace("? ", "?|").split("|"):
+        if len(out) + len(sent) + (1 if out else 0) > limit:
+            break
+        out = f"{out} {sent}".strip()
+    return out if len(out) >= 90 else text[:limit - 1].rsplit(" ", 1)[0].rstrip(",;:") + "…"
+
 T = {
     "tr": dict(
         lang="tr", name="Besmele", path="/besmele/", img="img/", store=f"https://apps.apple.com/tr/app/apple-store/id{APP_ID}?pt=129592179&ct=web&mt=8",
@@ -196,7 +208,7 @@ def page(t):
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>{html.escape(t["title"])}</title>
-  <meta name="description" content="{html.escape(t["desc"])}">
+  <meta name="description" content="{html.escape(meta_desc(t["desc"]))}">
   <meta name="theme-color" content="#0f3324">
   <link rel="canonical" href="{canonical}">
   <link rel="alternate" hreflang="tr" href="https://hyapps.app/besmele/">

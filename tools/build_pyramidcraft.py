@@ -20,6 +20,18 @@ ANALYTICS = ("<!-- Cloudflare Web Analytics --><script type='module' src='https:
              "data-cf-beacon='{\"token\": \"89e9ceae59114244a972f60af4a20851\"}'></script><!-- End Cloudflare Web Analytics -->")
 NAME = "Pyramid Craft: Brick Builder"
 
+
+def meta_desc(text, limit=160):
+    """Meta description for search engines (Bing flags > 160 chars): whole sentences that fit, else cut at a word."""
+    if len(text) <= limit:
+        return text
+    out = ""
+    for sent in text.replace("! ", "!|").replace(". ", ".|").replace("? ", "?|").split("|"):
+        if len(out) + len(sent) + (1 if out else 0) > limit:
+            break
+        out = f"{out} {sent}".strip()
+    return out if len(out) >= 90 else text[:limit - 1].rsplit(" ", 1)[0].rstrip(",;:") + "…"
+
 T = {
     "en": dict(
         lang="en", path="/pyramidcraft/", img="img/", other_href="tr/", other_label="Türkçe", privacy_href="privacy.html",
@@ -163,7 +175,7 @@ def page(t):
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>{html.escape(t["title"])}</title>
-  <meta name="description" content="{html.escape(t["desc"])}">
+  <meta name="description" content="{html.escape(meta_desc(t["desc"]))}">
   <meta name="theme-color" content="#f6dfb4">
   <link rel="canonical" href="{canonical}">
   <link rel="alternate" hreflang="en" href="https://hyapps.app/pyramidcraft/">
