@@ -213,7 +213,7 @@ Q: I bought it before. How do I get it back?
 A: Open the purchase screen or Settings and tap Restore Purchases. Purchases are also shared with your Family Sharing group.
 
 Q: Which languages does Brickhaven support?
-A: English, Turkish, German, French, Spanish, Italian, Portuguese (Brazil), Japanese and Korean. The game follows your device language; you can change it per app in the iOS Settings app.
+A: 23 languages: English, Turkish, German, French, Spanish, Italian, Portuguese (Brazil), Japanese, Korean, Chinese (Simplified and Traditional), Russian, Swedish, Danish, Norwegian, Finnish, Dutch, Polish, Indonesian, Thai, Vietnamese, Arabic and Hebrew. The game follows your device language; you can change it per app in the iOS Settings app.
 
 Q: What is the winter season?
 A: From 1 December to 15 January the town turns snowy by itself: snow on the grass, roofs and roads, light strings and wreaths on finished buildings, a decorated tree on the square once the Clock Tower is rebuilt, and winter decorations in Decorate. You can switch it off in Settings → Game → Winter look.
