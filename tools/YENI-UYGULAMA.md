@@ -55,6 +55,11 @@ sayfası, kısa dua/hadis/ayet alt sayfaları, gizlilik/destek, Crownly yönlend
 `build_piecefully.py` `LIVE = True` → build_piecefully + build_press + build_guides + build_llms; llms.txt ve ana sayfalardaki
 (`index.html`, `tr/index.html`) "Coming soon/Yakında" elle kaldırılır; push + indexnow.
 
+### URL Submission 2026-12-01
+100 adres daha: `/birbdoku/tr/sss/`, Pyramid Craft TR rehberleri (3), Esmaül Hüsna 1–48 TR (`/besmele/esma/`) + EN
+(`/besmele/en/names/`). Toplam ~212 gönderildi. **Kalan (sonraki kotada):** Esmaül Hüsna 49–99 TR + EN (102 adres);
+gizlilik/destek sayfaları (10) düşük öncelikli, gerekmez. Geçmiş liste Bing'de "Submitted Urls list"te.
+
 ### Birbdoku 2026-11-30
 Sayfa 1.2.1'e göre (12 dil). Gizlilik: Game Center takma adının profil adına bir kez kopyalanması (1.2.1) eklendi.
 **Yapıldı 2026-11-30 (1.3 onayından önce, Hakan):** `build_birbdoku.py` `softwareVersion` 1.3 + `availableLanguage` 23 dil, SSS'deki
