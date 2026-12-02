@@ -57,8 +57,9 @@ sayfası, kısa dua/hadis/ayet alt sayfaları, gizlilik/destek, Crownly yönlend
 
 ### URL Submission 2026-12-01
 100 adres daha: `/birbdoku/tr/sss/`, Pyramid Craft TR rehberleri (3), Esmaül Hüsna 1–48 TR (`/besmele/esma/`) + EN
-(`/besmele/en/names/`). Toplam ~212 gönderildi. **Kalan (sonraki kotada):** Esmaül Hüsna 49–99 TR + EN (102 adres);
-gizlilik/destek sayfaları (10) düşük öncelikli, gerekmez. Geçmiş liste Bing'de "Submitted Urls list"te.
+(`/besmele/en/names/`). Toplam ~212 gönderildi.
+**2026-12-03:** 100 adres daha: Esmaül Hüsna 49–99 TR + 49–97 EN; Bing'de toplam 312. **Kalan:** `/besmele/en/names/98-ar-rashid/`,
+`/besmele/en/names/99-as-sabur/` (sonraki kotada) + gizlilik/destek sayfaları (10, düşük öncelikli, gerekmez). Geçmiş liste Bing'de "Submitted Urls list"te.
 
 ### Birbdoku 2026-11-30
 Sayfa 1.2.1'e göre (12 dil). Gizlilik: Game Center takma adının profil adına bir kez kopyalanması (1.2.1) eklendi.
