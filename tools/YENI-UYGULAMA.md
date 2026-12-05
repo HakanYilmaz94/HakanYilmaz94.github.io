@@ -58,8 +58,7 @@ sayfası, kısa dua/hadis/ayet alt sayfaları, gizlilik/destek, Crownly yönlend
 ### URL Submission 2026-12-01
 100 adres daha: `/birbdoku/tr/sss/`, Pyramid Craft TR rehberleri (3), Esmaül Hüsna 1–48 TR (`/besmele/esma/`) + EN
 (`/besmele/en/names/`). Toplam ~212 gönderildi.
-**2026-12-03:** 100 adres daha: Esmaül Hüsna 49–99 TR + 49–97 EN; Bing'de toplam 312. **Kalan:** `/besmele/en/names/98-ar-rashid/`,
-`/besmele/en/names/99-as-sabur/` (sonraki kotada) + gizlilik/destek sayfaları (10, düşük öncelikli, gerekmez). Geçmiş liste Bing'de "Submitted Urls list"te.
+**2026-12-03:** 100 adres daha: Esmaül Hüsna 49–99 TR + 49–97 EN; Bing'de toplam 312. **Kalan:** ~~98–99~~ (2026-12-05'te gönderildi) + gizlilik/destek sayfaları (10, düşük öncelikli, gerekmez). Geçmiş liste Bing'de "Submitted Urls list"te.
 
 ### Birbdoku 2026-11-30
 Sayfa 1.2.1'e göre (12 dil). Gizlilik: Game Center takma adının profil adına bir kez kopyalanması (1.2.1) eklendi.
@@ -72,7 +71,8 @@ Meta açıklamalar artık bütün builder'larda `meta_desc()` ile 160'a kısalı
 9+, EN/TR, installUrl/sameAs); davet sayfası `/quickwits/join/` mağaza düğmesi; yeni rehberler (QW_NEW): SSS `/quickwits/faq/` +
 `/quickwits/tr/sss/`, karşılaştırma `/quickwits/best-party-games-iphone/` + `/quickwits/tr/en-iyi-parti-oyunlari/`; llms.txt satırı
 genişletildi; ana sayfalarda "Coming soon/Yakında" yerine "No ads/Reklamsız"; basın sayfası mağaza bağlantısı. IndexNow gönderildi.
-**Bing URL Submission henüz yapılmadı** (Hakan'ın Chrome'u): tanıtım EN/TR, SSS EN/TR, karşılaştırma EN/TR, 3+3 rehber.
+Bing URL Submission 2026-12-05: 15 adres (tanıtım EN/TR, SSS EN/TR, karşılaştırma EN/TR, 3+3 rehber, llms.txt ve Besmele'nin
+kalan iki isim sayfası 98–99). Bing'de toplam ~327; gönderilmeyen yalnız gizlilik/destek sayfaları (gerekmez).
 
 ## Site dışı (Hakan)
 - [ ] AlternativeTo, Product Hunt, ilgili Reddit toplulukları (önce yorumlarla karma biriktir; haftalık self-promotion
