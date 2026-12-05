@@ -259,7 +259,7 @@ def page(t):
 
 PRIVACY = {
     "en": dict(
-        h="Privacy Policy", date=f"{NAME} · Effective November 30, 2026 (version 1.2.1)",
+        h="Privacy Policy", date=f"{NAME} · Effective December 5, 2026 (version 1.4)",
         sections=[
             (None, "Birbdoku is a logic puzzle game. It needs no account. From version 1.1 it shows ads, "
                    "offers optional in-app purchases and uses anonymous analytics. From version 1.2 it asks your permission before ads may track you. This page explains, in plain words, what the "
@@ -289,30 +289,38 @@ PRIVACY = {
              "Analytics for Firebase (for example a level started or finished, a setting changed, an item bought), with a "
              "random app-instance identifier. We use them only to improve the game. They are not linked to you, not used for "
              "advertising and not sold."),
-            ("Weekly season ranking", "From level 11 the game puts you in a weekly group of up to 50 players. For this it stores a "
-             "season entry in Apple's CloudKit public database: the name in your profile (the one you typed; if you never typed one and are signed in to Game Center, your "
-             "Game Center nickname is copied there once; otherwise \"Player\" with a few random letters), your avatar and frame, your level, this week's feathers and levels cleared, and a random player "
-             "code that is not linked to your name or Apple Account. Players in your group can see your name, avatar, frame and "
+            ("Rankings (our server)", "From version 1.4 the rankings and friends run on our own small server (Cloudflare, "
+             "address birb.hyapps.app) instead of Apple's CloudKit, so they work without an iCloud account. On first use the game "
+             "registers a random player code there and gets a key back; where your device supports it, Apple's App Attest proves "
+             "it is the real app (it identifies the app, not you). From level 11 the server keeps your entry in this year's and "
+             "the all-time ranking: the name in your profile (the one you typed; if you never typed one and are signed in to Game "
+             "Center, your Game Center nickname is copied there once; otherwise \"Player\" with a few random letters), your avatar "
+             "and frame, your level, and your feathers and levels cleared. All players can see your name, avatar, frame, level and "
              "feathers. Names are filtered for offensive words; you can report a name or block a player by touching and holding "
-             "their row. Reported names are reviewed by us. Old entries are not shown after their week. To have your entries "
-             "deleted, write to us."),
-            ("Friends", "You can add friends with their player code or an invitation link. Your public profile in CloudKit then "
-             "holds your name, avatar, frame, level, profile numbers (for example streaks and stars), your garden's name and "
-             "whether you played today, and, if you joined through an invitation, the code of the friend who invited you. "
-             "Friends can see these. You can remove a friend or block and report a player from their profile card."),
+             "their row (blocking stays on your device; reports come to us). Your IP address is used only to limit sign-ups and is "
+             "not stored by us; Cloudflare keeps short-lived technical logs. Until version 1.3 the weekly season used a season "
+             "entry in Apple's CloudKit public database with the same details for this week."),
+            ("Friends", "You can add friends with their player code or an invitation link. Your profile card then holds your name, "
+             "avatar, frame, level, this year's feathers, profile numbers (for example streaks and stars), your garden's name and "
+             "whether you played today, and, if you joined through an invitation, the code of the friend who invited you. Friends "
+             "can see these, and a tap on your ranking row shows the same card. You can remove a friend (the link is removed for "
+             "both of you) or block and report a player from their profile card. Until version 1.3 this card was kept in CloudKit; "
+             "1.4 moves your friend code and friends to our server once."),
             ("Game Center", "Game Center is optional. If you are signed in, the game sends your highest level, Bird Duo level, daily "
-             "puzzle time and weekly feathers to Game Center leaderboards, and the achievements you earn, which Apple runs."),
+             "puzzle time to Game Center leaderboards, and the achievements you earn, which Apple runs."),
             ("This website", "hyapps.app uses Cloudflare Web Analytics, which counts visits without cookies and without identifying you."),
             ("Children", "Birbdoku is not directed at children under 13 and has no chat. Ads are filtered by content rating so that "
              "mature or adult ads are not shown. Other players only see the profile details described above."),
             ("Your choices", "Turn off \"Save progress (iCloud)\", Game Center or the season ranking, change your ad consent in "
-             "Settings and the tracking permission in iOS Settings → Privacy & Security → Tracking, and delete all your data by deleting the app (and its iCloud data in Settings → your name → iCloud). To "
-             "have a season entry or your public profile removed, write to us."),
+             "Settings and the tracking permission in iOS Settings → Privacy & Security → Tracking. Turning off the season ranking "
+             "removes your ranking entries from our server; \"Delete my friend profile\" in Friends removes your code, card links "
+             "and friends for everyone. Deleting the app removes what is on your device (and its iCloud data in Settings → your "
+             "name → iCloud). To have everything on our server deleted, write to us with your friend code or the name you use."),
             ("Changes and contact", "If a future version changes any of this, this page will say so first, with a new date. "
              "Questions: " + MAIL + "."),
         ]),
     "tr": dict(
-        h="Gizlilik Politikası", date="Birbdoku: Kuş Bulmaca Oyunu · Yürürlük: 30 Kasım 2026 (1.2.1 sürümü)",
+        h="Gizlilik Politikası", date="Birbdoku: Kuş Bulmaca Oyunu · Yürürlük: 5 Aralık 2026 (1.4 sürümü)",
         sections=[
             (None, "Birbdoku bir mantık bulmacası oyunudur. Hesap gerektirmez. 1.1 sürümünden itibaren reklam "
                    "gösterir, isteğe bağlı uygulama içi satın alma sunar ve anonim analitik kullanır. 1.2 sürümünden itibaren reklamların seni izleyebilmesi için önce iznini ister. Bu sayfa oyunun neyi nerede "
@@ -341,25 +349,33 @@ PRIVACY = {
             ("Anonim analitik (Firebase)", "App Store'dan kurulan kopyalar Google Analytics for Firebase'e anonim kullanım olayları "
              "gönderir (ör. bölüm başladı ya da bitti, ayar değişti, ürün alındı) ve rastgele bir uygulama örneği kimliği taşır. "
              "Bunları yalnız oyunu geliştirmek için kullanırız. Sana bağlanmaz, reklam için kullanılmaz ve satılmaz."),
-            ("Haftalık sezon sıralaması", "11. seviyeden sonra oyun seni en fazla 50 kişilik haftalık bir gruba koyar. Bunun için "
-             "Apple'ın CloudKit herkese açık veritabanında bir sezon kaydı tutar: profildeki ad (yazdığın ad; hiç yazmadıysan ve Game Center'a giriş yaptıysan "
-             "Game Center takma adın bir kez oraya kopyalanır; yoksa \"Player\" ve birkaç rastgele harf), avatarın ve çerçeven, seviyen, bu haftaki tüylerin ve geçtiğin bölüm sayısı, adınla ya da Apple "
-             "Hesabınla bağlantısı olmayan rastgele bir oyuncu kodu. Grubundaki oyuncular adını, avatarını, çerçeveni ve tüylerini "
-             "görür. İsimler kötü kelimelere karşı süzülür; bir satıra basılı tutarak ismi bildirebilir ya da oyuncuyu "
-             "engelleyebilirsin. Bildirilen isimleri biz inceleriz. Eski kayıtlar haftası bitince gösterilmez. Kayıtlarının "
-             "silinmesini istersen bize yaz."),
-            ("Arkadaşlar", "Arkadaşlarını oyuncu koduyla ya da davet bağlantısıyla ekleyebilirsin. CloudKit'teki herkese açık profilin "
-             "o zaman adını, avatarını, çerçeveni, seviyeni, profil sayılarını (ör. seriler, yıldızlar), bahçenin adını ve bugün "
-             "oynayıp oynamadığını, davetle geldiysen seni davet eden arkadaşın kodunu tutar. Arkadaşların bunları görür. Bir "
-             "arkadaşı profil kartından çıkarabilir, bir oyuncuyu engelleyebilir ya da bildirebilirsin."),
+            ("Sıralamalar (kendi sunucumuz)", "1.4 sürümünden itibaren sıralamalar ve arkadaşlar Apple'ın CloudKit'i yerine "
+             "kendi küçük sunucumuzda (Cloudflare, adres birb.hyapps.app) çalışır; böylece iCloud hesabı olmadan da çalışır. İlk "
+             "kullanımda oyun orada rastgele bir oyuncu kodu kaydeder ve bir anahtar alır; cihazın destekliyorsa Apple'ın App "
+             "Attest'i bunun gerçek uygulama olduğunu kanıtlar (uygulamayı tanır, seni değil). 11. seviyeden sonra sunucu seni bu "
+             "yılın ve tüm zamanların sıralamasında tutar: profildeki ad (yazdığın ad; hiç yazmadıysan ve Game Center'a giriş "
+             "yaptıysan Game Center takma adın bir kez oraya kopyalanır; yoksa \"Player\" ve birkaç rastgele harf), avatarın ve "
+             "çerçeven, seviyen, tüylerin ve geçtiğin bölüm sayısı. Tüm oyuncular adını, avatarını, çerçeveni, seviyeni ve "
+             "tüylerini görür. İsimler kötü kelimelere karşı süzülür; bir satıra basılı tutarak ismi bildirebilir ya da oyuncuyu "
+             "engelleyebilirsin (engelleme cihazında kalır, bildirimler bize gelir). IP adresin yalnız kayıtları sınırlamak için "
+             "kullanılır, biz saklamayız; Cloudflare kısa süreli teknik kayıtlar tutar. 1.3 sürümüne kadar haftalık sezon, aynı "
+             "bilgileri bu hafta için Apple'ın CloudKit herkese açık veritabanında tutuyordu."),
+            ("Arkadaşlar", "Arkadaşlarını oyuncu koduyla ya da davet bağlantısıyla ekleyebilirsin. Profil kartın o zaman adını, "
+             "avatarını, çerçeveni, seviyeni, bu yılki tüylerini, profil sayılarını (ör. seriler, yıldızlar), bahçenin adını ve "
+             "bugün oynayıp oynamadığını, davetle geldiysen seni davet eden arkadaşın kodunu tutar. Arkadaşların bunları görür; "
+             "sıralamadaki satırına dokunan da aynı kartı görür. Bir arkadaşı çıkarabilir (bağ ikiniz için de silinir), bir "
+             "oyuncuyu profil kartından engelleyebilir ya da bildirebilirsin. 1.3 sürümüne kadar bu kart CloudKit'teydi; 1.4 "
+             "arkadaş kodunu ve arkadaşlarını bir kez sunucumuza taşır."),
             ("Game Center", "Game Center isteğe bağlıdır. Giriş yaptıysan oyun en yüksek seviyeni, Kuş İkilisi seviyeni, günlük "
-             "bulmaca süreni, haftalık tüylerini ve kazandığın başarımları Apple'ın işlettiği Game Center'a gönderir."),
+             "bulmaca süreni ve kazandığın başarımları Apple'ın işlettiği Game Center'a gönderir."),
             ("Bu web sitesi", "hyapps.app, ziyaretleri çerezsiz ve seni tanımadan sayan Cloudflare Web Analytics kullanır."),
             ("Çocuklar", "Birbdoku 13 yaş altı çocuklara yönelik değildir ve sohbet içermez. Reklamlar içerik derecesine göre süzülür; "
              "yetişkinlere yönelik reklamlar gösterilmez. Diğer oyuncular yalnız yukarıda anlatılan profil bilgilerini görür."),
             ("Seçimlerin", "\"İlerlemeyi kaydet (iCloud)\"u, Game Center'ı ya da sezon sıralamasını kapatabilir, reklam iznini "
-             "Ayarlar'dan, izleme iznini iOS Ayarlar → Gizlilik ve Güvenlik → İzleme'den değiştirebilir, uygulamayı (ve Ayarlar → adın → iCloud'daki verisini) silerek bütün verilerini "
-             "silebilirsin. Bir sezon kaydının ya da herkese açık profilinin silinmesini istersen bize yaz."),
+             "Ayarlar'dan, izleme iznini iOS Ayarlar → Gizlilik ve Güvenlik → İzleme'den değiştirebilirsin. Sezon sıralamasını "
+             "kapatmak sunucumuzdaki sıralama kayıtlarını siler; Arkadaşlar'daki \"Arkadaş profilimi sil\" kodunu, kartının "
+             "bağlarını ve arkadaşlarını herkes için kaldırır. Uygulamayı silmek cihazındakini (ve Ayarlar → adın → iCloud'daki "
+             "verisini) siler. Sunucumuzdaki her şeyin silinmesini istersen arkadaş kodunla ya da kullandığın adla bize yaz."),
             ("Değişiklikler ve iletişim", "İleriki bir sürüm bunlardan birini değiştirirse bu sayfa önce bunu yeni tarihle yazar. "
              "Sorular için: " + MAIL + "."),
         ]),
@@ -383,7 +399,7 @@ def privacy():
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Birbdoku Privacy Policy · Gizlilik Politikası</title>
-  <meta name="description" content="Birbdoku privacy policy: no account; AdMob ads with Apple's tracking prompt, purchases, anonymous analytics, iCloud, friends, Game Center and the weekly season.">
+  <meta name="description" content="Birbdoku privacy policy: no account; AdMob ads with Apple's tracking prompt, purchases, anonymous analytics, iCloud, rankings and friends on our server, and Game Center.">
   <link rel="canonical" href="https://hyapps.app/birbdoku/privacy.html">
   <link rel="icon" href="/birbdoku/img/icon.png">
   <link rel="stylesheet" href="/birbdoku/birbdoku.css">
