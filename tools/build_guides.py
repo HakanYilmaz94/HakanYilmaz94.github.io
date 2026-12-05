@@ -40,8 +40,8 @@ APPS = {
                      name={"en": "Birbdoku", "tr": "Birbdoku"}, home={"en": "/birbdoku/", "tr": "/birbdoku/tr/"},
                      og={"en": "/assets/og/birbdoku-en.jpg", "tr": "/assets/og/birbdoku-tr.jpg"},
                      cta_h={"en": "Play a new bird puzzle every day", "tr": "Her gün yeni bir kuş bulmacası çöz"},
-                     cta_p={"en": "Birbdoku: a cozy Queens logic puzzle with two cockatiels. Daily puzzle, hints that teach, a streak garden and a weekly season. Free on iPhone and iPad.",
-                            "tr": "Birbdoku: iki sultan papağanıyla rahat bir Queens mantık bulmacası. Günlük bulmaca, öğreten ipuçları, seri bahçesi ve haftalık sezon. iPhone ve iPad'de ücretsiz."}),
+                     cta_p={"en": "Birbdoku: a cozy Queens logic puzzle with two cockatiels. Daily puzzle, hints that teach, a streak garden and rankings for every player. Free on iPhone and iPad.",
+                            "tr": "Birbdoku: iki sultan papağanıyla rahat bir Queens mantık bulmacası. Günlük bulmaca, öğreten ipuçları, seri bahçesi ve herkese açık sıralamalar. iPhone ve iPad'de ücretsiz."}),
     "besmele": dict(id="6821501310", css=["/besmele/besmele.css"], theme="#0f3324", icon="/besmele/img/icon.png",
                     name={"en": "Bismillah", "tr": "Besmele"}, home={"en": "/besmele/en/", "tr": "/besmele/"},
                     og={"en": "/assets/og/besmele-en.jpg", "tr": "/assets/og/besmele-tr.jpg"},
@@ -538,13 +538,13 @@ BIRB_FACTS = {
            "A long level path from a 4×4 starter to 10×10 boards, with hide-and-seek levels and Bird Duo (two birds per line) from level 50.",
            "Hints that name the technique and explain the next step; binoculars find one bird; Auto X marks the obvious cells.",
            "Two cockatiels, Pika and Chiko, with a different face in every cell, and a streak garden that grows each day you play.",
-           "A weekly season in groups of 50 players, friends with player codes, Game Center leaderboards and achievements.",
+           "This year's and all-time rankings for every player, friends with player codes, Game Center leaderboards and achievements.",
            "iPhone and iPad, 23 languages, puzzles work offline. Free to play with ads; optional purchases remove them or add helpers."],
     "tr": ["Her gün 07:00 UTC'de (TR 10:00) herkese aynı yeni günlük bulmaca (20. seviyeden sonra).",
            "4×4 başlangıç tahtasından 10×10'a uzun bir seviye yolu; saklambaç seviyeleri ve 50. seviyeden sonra Kuş İkilisi (hat başına iki kuş).",
            "Tekniğin adını söyleyip sonraki adımı anlatan ipuçları; bir kuşu bulan dürbün; belli kareleri işaretleyen Otomatik X.",
            "Her karede farklı yüzüyle iki sultan papağanı Pika ve Çiko, oynadığın her gün büyüyen bir seri bahçesi.",
-           "50 kişilik gruplarda haftalık sezon, oyuncu koduyla arkadaşlar, Game Center sıralamaları ve başarımlar.",
+           "Herkese açık bu yıl ve tüm zamanlar sıralaması, oyuncu koduyla arkadaşlar, Game Center sıralamaları ve başarımlar.",
            "iPhone ve iPad, 23 dil, bulmacalar internetsiz. Reklamlı ve ücretsiz; isteğe bağlı satın almalar reklamı kaldırır ya da yardımcı ekler."],
 }
 
@@ -676,7 +676,7 @@ def build_birbdoku_play():
       <p class="big" id="cq-result-time">0:00</p>
       <button type="button" class="cq-share" id="cq-share">{ESC(t['share'])}</button>
       <p class="next" id="cq-next"></p>
-      <p class="more">{ESC('Want more? Birbdoku has a long level path up to 10×10, hide-and-seek levels, Bird Duo, a streak garden and a weekly season.' if en else 'Daha fazlası mı? Birbdoku’da 10×10’a uzanan bir seviye yolu, saklambaç seviyeleri, Kuş İkilisi, seri bahçesi ve haftalık sezon var.')}</p>
+      <p class="more">{ESC('Want more? Birbdoku has a long level path up to 10×10, hide-and-seek levels, Bird Duo, a streak garden and rankings for every player.' if en else 'Daha fazlası mı? Birbdoku’da 10×10’a uzanan bir seviye yolu, saklambaç seviyeleri, Kuş İkilisi, seri bahçesi ve herkese açık sıralamalar var.')}</p>
       <a class="store" href="{ESC(store)}">{ESC(STORE_LABEL[lang])}</a>
     </div>
   </section>
@@ -690,11 +690,11 @@ def build_birbdoku_play():
             ["Her satıra ve her sütuna tam bir kuş koy.", "Her renkli bölgeye tam bir kuş koy.", "Kuşlar birbirine değemez, çapraz da.",
              "Kuş gelemeyecek kareleri X ile işaretle. Her bulmacanın tek çözümü var; tahmin etmen gerekmez."])) + "</ol>\n"
         faq = ([("When does a new puzzle come out?", "Every day at 07:00 UTC, at the same moment for everyone in the world."),
-                ("Is it the same puzzle as in the app?", "Yes. The web puzzle is Birbdoku's daily puzzle. In the app the daily opens after level 20, next to the level path, hide-and-seek levels, Bird Duo, a streak garden and a weekly season."),
+                ("Is it the same puzzle as in the app?", "Yes. The web puzzle is Birbdoku's daily puzzle. In the app the daily opens after level 20, next to the level path, hide-and-seek levels, Bird Duo, a streak garden and rankings for every player."),
                 ("Is it free?", "Yes, today's puzzle is free here and in the app. Your progress is saved in this browser until the next puzzle."),
                 ("Can I play more than one puzzle a day?", "Yes, in the Birbdoku app for iPhone and iPad: the level path goes from 4×4 to 10×10 boards.")] if en else
                [("Yeni bulmaca ne zaman çıkıyor?", "Her gün 07:00 UTC'de (Türkiye saatiyle 10:00), dünyadaki herkes için aynı anda."),
-                ("Uygulamadakiyle aynı bulmaca mı?", "Evet. Web bulmacası Birbdoku'nun günlük bulmacasıdır. Uygulamada günlük bulmaca 20. seviyeden sonra açılır; yanında seviye yolu, saklambaç seviyeleri, Kuş İkilisi, seri bahçesi ve haftalık sezon var."),
+                ("Uygulamadakiyle aynı bulmaca mı?", "Evet. Web bulmacası Birbdoku'nun günlük bulmacasıdır. Uygulamada günlük bulmaca 20. seviyeden sonra açılır; yanında seviye yolu, saklambaç seviyeleri, Kuş İkilisi, seri bahçesi ve herkese açık sıralamalar var."),
                 ("Ücretsiz mi?", "Evet, bugünün bulmacası burada da uygulamada da ücretsiz. İlerlemen yeni bulmacaya kadar bu tarayıcıda saklanır."),
                 ("Günde birden fazla bulmaca çözebilir miyim?", "Evet, iPhone ve iPad için Birbdoku uygulamasında: seviye yolu 4×4'ten 10×10 tahtalara uzanır.")])
         body += f'  <h2>{"Questions" if en else "Sorular"}</h2>\n' + "".join(f"  <h3>{ESC(q)}</h3>\n  <p>{ESC(a)}</p>\n" for q, a in faq)
@@ -2094,7 +2094,7 @@ BH_NEW = [
                            "the Architect's Table lets you design your own house and build it on your lot."]),
                        ("Another offline game from the same studio", [
                            "Birbdoku, a cozy logic puzzle with two cockatiels (one bird in every row, column and color), also plays "
-                           "offline; only the weekly season ranking and friends update when you are back online."]),
+                           "offline; only the rankings and friends update when you are back online."]),
                    ],
                    faq=[("Which iPhone games work in Airplane Mode?",
                          "Any game that does not need an account check, online levels or ads to start. Brickhaven and Birbdoku both play offline; open them once at home before the flight."),
@@ -2134,7 +2134,7 @@ BH_NEW = [
                            "tasarlayıp arsana kurabilirsin."]),
                        ("Aynı stüdyodan internetsiz bir oyun daha", [
                            "İki sultan papağanıyla rahat bir mantık bulmacası olan Birbdoku da (her satıra, sütuna ve renge bir kuş) "
-                           "internetsiz oynanır; yalnız haftalık sezon sıralaması ve arkadaşlar bağlanınca güncellenir."]),
+                           "internetsiz oynanır; yalnız sıralamalar ve arkadaşlar bağlanınca güncellenir."]),
                    ],
                    faq=[("Uçak Modu'nda hangi iPhone oyunları çalışır?",
                          "Açılmak için hesap kontrolü, çevrimiçi bölüm ya da reklam istemeyen her oyun. Brickhaven ve Birbdoku ikisi de internetsiz oynanır; uçuştan önce evde bir kez aç."),
@@ -2305,7 +2305,7 @@ BIRB_NEW = [
                            "and color, and birds never touch. A new daily board comes out at 07:00 UTC, the same for everyone, and you "
                            "can play today's board in your browser too.",
                            "Beyond the daily there is a long level path from 4×4 to 10×10, hide-and-seek levels, hints that explain the "
-                           "logic, a streak garden and a weekly season in groups of 50 players. It is free to play with ads."]),
+                           "logic, a streak garden and rankings for every player (this year and all time). It is free to play with ads."]),
                    ],
                    faq=[("Is there an app with a daily Queens puzzle?",
                          "Birbdoku has a daily Queens-style puzzle (one bird in every row, column and color) on iPhone and iPad, and the same board can be played on hyapps.app."),
@@ -2330,7 +2330,7 @@ BIRB_NEW = [
                            "kuşlar birbirine değmez. Her gün 07:00 UTC'de (TR 10:00) herkese aynı yeni günlük tahta gelir; bugünün "
                            "tahtasını tarayıcında da çözebilirsin.",
                            "Günlük bulmacanın dışında 4×4'ten 10×10'a uzun bir seviye yolu, saklambaç seviyeleri, mantığı anlatan ipuçları, "
-                           "seri bahçesi ve 50 kişilik gruplarda haftalık sezon var. Reklamlı ve ücretsiz oynanır."]),
+                           "seri bahçesi ve herkese açık sıralamalar (bu yıl ve tüm zamanlar) var. Reklamlı ve ücretsiz oynanır."]),
                    ],
                    faq=[("Günlük Queens bulmacası olan bir uygulama var mı?",
                          "Birbdoku'da iPhone ve iPad'de günlük Queens tarzı bir bulmaca var (her satıra, sütuna ve renge bir kuş); aynı tahta hyapps.app'te de çözülebilir."),
@@ -2408,7 +2408,7 @@ BIRB_NEW = [
                    items=["Birbdoku", "Wingspan", "Angry Birds 2", "Bird sort puzzles", "Merlin Bird ID"],
                    sections=[
                        ("The list", {"list": [
-                           "Birbdoku (HY Apps): a cozy logic puzzle with two cockatiels, Pika and Chiko. Place one bird in every row, column and color, birds never touch. Daily puzzle, streak garden, weekly season.",
+                           "Birbdoku (HY Apps): a cozy logic puzzle with two cockatiels, Pika and Chiko. Place one bird in every row, column and color, birds never touch. Daily puzzle, streak garden, yearly and all-time rankings.",
                            "Wingspan: the digital version of the bird-themed board game designed by Elizabeth Hargrave. Collect birds into your wildlife preserve; hundreds of real species with facts.",
                            "Angry Birds 2 (Rovio): fling birds at towers of pigs. The well-known action series, fast and loud rather than calm.",
                            "Bird sort puzzles: a whole genre of color-sorting games where you move birds between branches until each branch holds one color.",
@@ -2429,7 +2429,7 @@ BIRB_NEW = [
                    items=["Birbdoku", "Wingspan", "Angry Birds 2", "Kuş sıralama bulmacaları", "Merlin Bird ID"],
                    sections=[
                        ("Liste", {"list": [
-                           "Birbdoku (HY Apps): iki sultan papağanı Pika ve Çiko ile rahat bir mantık bulmacası. Her satıra, sütuna ve renge bir kuş koy, kuşlar birbirine değmez. Günlük bulmaca, seri bahçesi, haftalık sezon.",
+                           "Birbdoku (HY Apps): iki sultan papağanı Pika ve Çiko ile rahat bir mantık bulmacası. Her satıra, sütuna ve renge bir kuş koy, kuşlar birbirine değmez. Günlük bulmaca, seri bahçesi, yıllık ve tüm zamanlar sıralaması.",
                            "Wingspan: Elizabeth Hargrave'in tasarladığı kuş temalı kutu oyununun dijital hali. Kuşları kendi doğa koruma alanına toplarsın; yüzlerce gerçek tür ve bilgileri.",
                            "Angry Birds 2 (Rovio): kuşları domuzların kulelerine fırlat. Bilinen aksiyon serisi; sakin değil, hızlı ve gürültülü.",
                            "Kuş sıralama bulmacaları: her dalda tek renk kalana kadar kuşları dallar arasında taşıdığın koca bir renk sıralama oyunu türü.",
@@ -2533,7 +2533,7 @@ BIRB_MORE = [
                            "Every board has exactly one solution. The level path starts at 4×4 and grows to 10×10, with hide-and-seek "
                            "levels (some colors hidden, still solvable without guessing) and Bird Duo, two birds per line, from level 50. "
                            "Hints name the technique and explain the next step. There is a daily puzzle at 07:00 UTC with a monthly "
-                           "calendar, a streak garden where the two cockatiels walk and nap, and a weekly season in groups of 50.",
+                           "calendar, a streak garden where the two cockatiels walk and nap, and this year's and all-time rankings for every player.",
                            "Puzzles play offline. It is free to play with ads: none on the first levels, never in the middle of a board, "
                            "and a purchase removes them."]),
                        ("5. Queens in the browser, no download", [
@@ -2554,7 +2554,7 @@ BIRB_MORE = [
                         ("Is there a Queens app with hints?",
                          "Birbdoku's hints name the technique and explain why the next cell must be an X or a bird, instead of only showing the answer."),
                         ("Are there Queens apps that work offline?",
-                         "Yes. Birbdoku's puzzles play offline; only the weekly season ranking and Game Center need the internet.")]),
+                         "Yes. Birbdoku's puzzles play offline; only the rankings, friends and Game Center need the internet.")]),
         "tr": dict(path="/birbdoku/tr/en-iyi-queens-bulmaca-uygulamalari/",
                    title="iPhone İçin En İyi Queens Bulmaca Uygulamaları: Nasıl Seçilir? (5 Oynama Yolu)",
                    desc="Queens bulmaca uygulaması mı arıyorsun? Queens (Star Battle olarak da bilinir) LinkedIn'de, bulmaca "
@@ -2594,7 +2594,7 @@ BIRB_MORE = [
                            "Her tahtanın tam bir çözümü var. Seviye yolu 4×4'ten başlar, 10×10'a büyür; yolda saklambaç seviyeleri (bazı "
                            "renkler gizli, yine de tahminsiz çözülür) ve 50. seviyeden itibaren hat başına iki kuşlu Kuş İkilisi var. "
                            "İpuçları tekniğin adını söyler ve sonraki adımı açıklar. Her gün 07:00 UTC'de (TR 10:00) aylık takvimli günlük "
-                           "bulmaca, iki sultan papağanının gezip uyukladığı bir seri bahçesi ve 50 kişilik gruplarda haftalık sezon var.",
+                           "bulmaca, iki sultan papağanının gezip uyukladığı bir seri bahçesi ve herkese açık bu yıl ve tüm zamanlar sıralaması var.",
                            "Bulmacalar internetsiz oynanır. Reklamlı ve ücretsiz oynanır: ilk bölümlerde reklam yok, tahtanın ortasında hiç "
                            "çıkmaz ve bir satın alma reklamları kaldırır."]),
                        ("5. Tarayıcıda Queens, indirmeden", [
@@ -2615,7 +2615,7 @@ BIRB_MORE = [
                         ("İpuçlu bir Queens uygulaması var mı?",
                          "Birbdoku'nun ipuçları tekniğin adını söyler ve sonraki karenin neden X ya da kuş olması gerektiğini açıklar; yalnız cevabı göstermez."),
                         ("İnternetsiz çalışan Queens uygulaması var mı?",
-                         "Evet. Birbdoku'nun bulmacaları internetsiz oynanır; yalnız haftalık sezon sıralaması ve Game Center internet ister.")]),
+                         "Evet. Birbdoku'nun bulmacaları internetsiz oynanır; yalnız sıralamalar, arkadaşlar ve Game Center internet ister.")]),
     }),
     dict(app="birbdoku", key="faq", img="play", langs={
         "en": dict(path="/birbdoku/faq/",
@@ -2632,7 +2632,7 @@ BIRB_MORE = [
                            "Devices: iPhone and iPad with iOS 17 or later. Rated 4+.",
                            "Offline: puzzles yes; the season ranking, friends and Game Center use the internet.",
                            "Modes: a level path from 4×4 to 10×10, hide-and-seek levels, Bird Duo (two birds per line, from level 50), a daily puzzle with a monthly calendar.",
-                           "Extras: a streak garden, a weekly season in groups of 50, friends with a player code, Game Center, iCloud saves.",
+                           "Extras: a streak garden, this year's and all-time rankings for every player, friends with a player code, Game Center, iCloud saves.",
                            "Languages: 23, English, Turkish, German, French, Spanish, Italian, Portuguese (Brazil), Dutch, Swedish, Danish, Norwegian, Finnish, Polish, Russian, Japanese, Korean, Chinese (Simplified and Traditional), Indonesian, Thai, Vietnamese, Arabic and Hebrew.",
                            "Made by: HY Apps, an independent one-person studio."]}),
                    ],
@@ -2656,8 +2656,8 @@ BIRB_MORE = [
                          "Every day at 07:00 UTC, the same board for everyone. The calendar lets you play earlier days of the month, and each month a picture puzzle fills in as you solve. Today's board can also be played in the browser on hyapps.app."),
                         ("How does the streak garden work?",
                          "Clear any level on a day and Pika and Chiko's millet grows a little. Gifts arrive on day 3, 5 and 7. A water bottle saves a missed day so the streak goes on."),
-                        ("How does the weekly season work?",
-                         "From level 11, every level you clear adds the feathers you kept (up to 3). You race up to 49 other players in a group of 50, and a new season starts every Monday."),
+                        ("How does the ranking work?",
+                         "From level 11, every level you clear adds the feathers you kept (up to 3). Everyone who plays is in this year's ranking, which starts again on 1 January, and in the all-time list. No iCloud account needed."),
                         ("Does it work without internet?",
                          "Yes for the puzzles. The season ranking, friends and Game Center update when you are online."),
                         ("Does it work on iPad?",
@@ -2686,7 +2686,7 @@ BIRB_MORE = [
                            "Cihazlar: iOS 17 ve sonrası iPhone ve iPad. 4+ yaş.",
                            "İnternet: bulmacalar için gerekmez; sezon sıralaması, arkadaşlar ve Game Center internet kullanır.",
                            "Modlar: 4×4'ten 10×10'a seviye yolu, saklambaç seviyeleri, Kuş İkilisi (hat başına iki kuş, 50. seviyeden), aylık takvimli günlük bulmaca.",
-                           "Ek olarak: seri bahçesi, 50 kişilik gruplarda haftalık sezon, oyuncu koduyla arkadaşlar, Game Center, iCloud kaydı.",
+                           "Ek olarak: seri bahçesi, herkese açık bu yıl ve tüm zamanlar sıralaması, oyuncu koduyla arkadaşlar, Game Center, iCloud kaydı.",
                            "Diller: 23 dil, Türkçe, İngilizce, Almanca, Fransızca, İspanyolca, İtalyanca, Portekizce (Brezilya), Felemenkçe, İsveççe, Danca, Norveççe, Fince, Lehçe, Rusça, Japonca, Korece, Çince (Basitleştirilmiş ve Geleneksel), Endonezce, Tayca, Vietnamca, Arapça ve İbranice.",
                            "Yapan: HY Apps, tek kişilik bağımsız bir stüdyo."]}),
                    ],
@@ -2710,8 +2710,8 @@ BIRB_MORE = [
                          "Her gün 07:00 UTC'de (Türkiye saatiyle 10:00), herkese aynı tahta. Takvimden ayın önceki günlerini de oynayabilirsin; her ay çözdükçe tamamlanan bir resimli yapboz var. Bugünün tahtası hyapps.app'te tarayıcıda da çözülür."),
                         ("Seri bahçesi nasıl işler?",
                          "Bir gün herhangi bir bölümü geçince Pika ile Çiko'nun darısı biraz büyür. 3., 5. ve 7. günde hediye gelir. Suluk kaçırılan bir günü kurtarır, seri devam eder."),
-                        ("Haftalık sezon nasıl işler?",
-                         "11. seviyeden sonra geçtiğin her bölüm koruduğun tüyleri (en fazla 3) ekler. 50 kişilik bir grupta 49 oyuncuyla yarışırsın; her pazartesi yeni sezon başlar."),
+                        ("Sıralama nasıl işler?",
+                         "11. seviyeden sonra geçtiğin her bölüm koruduğun tüyleri (en fazla 3) ekler. Oynayan herkes 1 Ocak'ta yeniden başlayan bu yılın sıralamasında ve tüm zamanlar listesindedir. iCloud hesabı gerekmez."),
                         ("İnternetsiz çalışır mı?",
                          "Bulmacalar için evet. Sezon sıralaması, arkadaşlar ve Game Center çevrimiçi olunca güncellenir."),
                         ("iPad'de çalışır mı?",

@@ -246,7 +246,7 @@ Features:
 - A gentle path: From a 4×4 starter board up to 10×10, with hide-and-seek levels and Bird Duo (two birds per line) along the way.
 - Daily puzzle: A new board every day, the same for everyone. You can also play today's board free in your browser.
 - A streak garden: Pika and Chiko's millet grows each day you clear a level; the cockatiels walk, peck and nap in their garden.
-- Weekly season and friends: Race up to 49 other players in your weekly group, add friends with a player code and visit their gardens.
+- Rankings and friends: Climb this year's ranking and the all-time list with every player, add friends with a player code and visit their gardens.
 
 Questions and answers:
 
@@ -259,14 +259,14 @@ A: Tap a cell once to mark it with an X, tap it twice to place a bird. Every row
 Q: What happens when I place a wrong bird?
 A: You lose one of your three feathers. When all three are gone, start the level again or use a revive to carry on.
 
-Q: How does the weekly season work?
-A: From level 11, every level you clear adds the feathers you kept (up to 3). You race up to 49 other players in a group of 50. A new season starts every Monday.
+Q: How does the ranking work?
+A: From level 11, every level you clear adds the feathers you kept (up to 3). Everyone who plays is in two rankings: this year's, which starts again on 1 January, and the all-time list. No iCloud account needed.
 
 Q: Someone has an offensive name in my group.
 A: Touch and hold their row in the ranking to report the name or block the player.
 
 Q: Does it need the internet?
-A: No for the puzzles. The season ranking and Game Center update when you are online.
+A: No for the puzzles. The rankings, friends and Game Center update when you are online.
 
 Q: Will my progress move to my new phone?
 A: Yes. With "Save progress (iCloud)" on, your progress follows your Apple Account.
@@ -332,10 +332,10 @@ Quick Wits is a party game of quick skill rounds for iPhone: reflex duels, guess
 Questions and answers:
 
 Q: How many players can play?
-A: Solo, up to 8 players passing one phone, or up to 12 in an online room. Group games (Crowd Mind, Lowest Unique, Two Thirds, Same Wavelength) need at least 3 players.
+A: Solo, or up to 4 players for free, passing one phone or in an online room. With the Party Pack: up to 8 on one phone and up to 12 in an online room. Group games (Crowd Mind, Lowest Unique, Two Thirds, Same Wavelength) need at least 3 players.
 
 Q: Is it free?
-A: Yes. All 87 games, the daily challenge and statistics, solo or with friends, as many matches as you like. No ads, no subscription, no purchases.
+A: Solo play is free with all 87 games, and so are the daily challenge and statistics. With friends, 25 games are free each week (12 favourites plus 13 that change every Monday), for up to 4 players and as many matches as you like. No ads, no subscription. The Party Pack is a one-time purchase that opens all 87 games to groups, up to 8 players on one phone and 12 in an online room. In a room the host's pack is enough. Family Sharing is on.
 
 Q: Does everyone need the app?
 A: For pass-the-phone, only one phone needs it. For an online room, everyone plays on their own phone, so everyone needs Quick Wits.

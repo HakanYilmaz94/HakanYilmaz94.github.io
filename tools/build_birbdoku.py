@@ -53,7 +53,7 @@ T = {
             ("📈", "A gentle path", "From a 4×4 starter board up to 10×10, with hide-and-seek levels and Bird Duo (two birds per line) along the way."),
             ("📅", "Daily puzzle", "A new board every day, the same for everyone. You can also play today's board free in your browser."),
             ("🌱", "A streak garden", "Pika and Chiko's millet grows each day you clear a level; the cockatiels walk, peck and nap in their garden."),
-            ("🏆", "Weekly season and friends", "Race up to 49 other players in your weekly group, add friends with a player code and visit their gardens."),
+            ("🏆", "Rankings and friends", "Climb this year's ranking and the all-time list with every player, add friends with a player code and visit their gardens."),
         ],
         support_h="Support",
         contact="A bug, an idea or a question? Write to us at {mail}. We read every message.",
@@ -63,10 +63,10 @@ T = {
              "every color needs exactly one bird, and birds may not touch, not even diagonally. Drag across the board to mark many cells."),
             ("What happens when I place a wrong bird?", "You lose one of your three feathers. When all three are gone, start the level again "
              "or use a revive to carry on."),
-            ("How does the weekly season work?", "From level 11, every level you clear adds the feathers you kept (up to 3). You race up "
-             "to 49 other players in a group of 50. A new season starts every Monday."),
+            ("How does the ranking work?", "From level 11, every level you clear adds the feathers you kept (up to 3). Everyone who "
+             "plays is in two rankings: this year's, which starts again on 1 January, and the all-time list. No iCloud account needed."),
             ("Someone has an offensive name in my group.", "Touch and hold their row in the ranking to report the name or block the player."),
-            ("Does it need the internet?", "No for the puzzles. The season ranking and Game Center update when you are online."),
+            ("Does it need the internet?", "No for the puzzles. The rankings, friends and Game Center update when you are online."),
             ("Will my progress move to my new phone?", "Yes. With \"Save progress (iCloud)\" on, your progress follows your Apple Account."),
             ("Is Birbdoku like LinkedIn Queens?", "Yes, it uses the same rules (also known as Star Battle): one per row, column and colored region, never touching. Birbdoku draws birds instead of crowns and adds a level path, a daily puzzle and hints that explain the logic. It is not affiliated with LinkedIn."),
             ("Is there a cockatiel game?", "Birbdoku stars two cockatiels: Pika, a lutino with a pink bow, and Chiko, a grey cockatiel. They play on the board and live in a garden that grows as you play."),
@@ -102,7 +102,7 @@ T = {
             ("📈", "Yumuşak bir yol", "4×4 başlangıç tahtasından 10×10'a; yol boyunca saklambaç seviyeleri ve Kuş İkilisi (hat başına iki kuş)."),
             ("📅", "Günlük bulmaca", "Her gün herkese aynı yeni tahta. Bugünün tahtasını tarayıcında da ücretsiz çözebilirsin."),
             ("🌱", "Seri bahçesi", "Bölüm geçtiğin her gün Pika ile Çiko'nun darısı büyür; sultan papağanları bahçelerinde yürür, gagalar, uyuklar."),
-            ("🏆", "Haftalık sezon ve arkadaşlar", "Haftalık grubundaki 49 oyuncuyla yarış, oyuncu koduyla arkadaş ekle, bahçelerini ziyaret et."),
+            ("🏆", "Sıralamalar ve arkadaşlar", "Tüm oyuncularla bu yılın sıralamasında ve tüm zamanlar listesinde yüksel, oyuncu koduyla arkadaş ekle, bahçelerini ziyaret et."),
         ],
         support_h="Destek",
         contact="Bir hata, bir fikir ya da bir soru mu var? {mail} adresine yaz. Her mesajı okuyoruz.",
@@ -111,10 +111,10 @@ T = {
             ("Nasıl oynanır?", "Bir kareye bir kez dokununca X konur, iki kez dokununca kuş konur. Her satırda, her sütunda ve her "
              "renkte tam bir kuş olmalı; kuşlar çaprazdan bile birbirine değemez. Birçok kareyi işaretlemek için parmağını sürükle."),
             ("Yanlış kuş koyarsam ne olur?", "Üç tüyünden birini kaybedersin. Üçü de giderse bölüme baştan başla ya da canlandırmayla devam et."),
-            ("Haftalık sezon nasıl işler?", "11. seviyeden sonra geçtiğin her bölüm koruduğun tüyleri (en fazla 3) ekler. 50 kişilik bir "
-             "grupta 49 oyuncuyla yarışırsın. Her pazartesi yeni sezon başlar."),
+            ("Sıralama nasıl işler?", "11. seviyeden sonra geçtiğin her bölüm koruduğun tüyleri (en fazla 3) ekler. Oynayan herkes "
+             "iki sıralamadadır: 1 Ocak'ta yeniden başlayan bu yılın sıralaması ve tüm zamanlar listesi. iCloud hesabı gerekmez."),
             ("Grubumda kötü bir isim var.", "Sıralamada o satıra basılı tut; ismi bildirebilir ya da oyuncuyu engelleyebilirsin."),
-            ("İnternet gerekir mi?", "Bulmacalar için hayır. Sezon sıralaması ve Game Center çevrimiçi olunca güncellenir."),
+            ("İnternet gerekir mi?", "Bulmacalar için hayır. Sıralamalar, arkadaşlar ve Game Center çevrimiçi olunca güncellenir."),
             ("İlerlemem yeni telefonuma geçer mi?", "Evet. \"İlerlemeyi kaydet (iCloud)\" açıksa ilerlemen Apple Hesabınla gelir."),
             ("LinkedIn Queens gibi mi?", "Evet, aynı kuralları kullanır (Star Battle olarak da bilinir): her satıra, sütuna ve renkli bölgeye bir tane, birbirine değmeden. Birbdoku taç yerine kuş çizer; seviye yolu, günlük bulmaca ve mantığı anlatan ipuçları ekler. LinkedIn ile bağlantısı yoktur."),
             ("Sultan papağanı oyunu mu?", "Evet: Birbdoku'nun iki kahramanı sultan papağanı. Pembe fiyonklu lutino Pika ve gri Çiko tahtada oynar, oynadıkça büyüyen bir bahçede yaşar."),
