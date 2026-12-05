@@ -3,7 +3,7 @@
 
 Usage: python3 -I tools/build_quickwits.py   (run from the site repo root)
 Writes quickwits/index.html and quickwits/tr/index.html. Shares assets/app.css with the guide pages.
-Until the app is on the App Store, LIVE is False: the store button is a "coming soon" badge.
+LIVE = True since 2026-12-05 (1.1 on the App Store); with False the store button is a "coming soon" badge.
 """
 import html
 import json
@@ -11,7 +11,9 @@ import os
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 APP_ID = "6826451513"
-LIVE = False
+LIVE = True
+VERSION = "1.1"
+RELEASED = "2026-12-05"
 
 
 def meta_desc(text, limit=160):
@@ -31,14 +33,14 @@ T = {
         name="Quick Wits",
         store=f"https://apps.apple.com/app/apple-store/id{APP_ID}?pt=129592179&ct=web&mt=8",
         title="Quick Wits · Party Games & Reaction Games with Friends (iPhone)",
-        desc="Quick Wits is a party game of quick skill rounds for iPhone: reflex duels, guessing, memory and group games. "
+        desc="Quick Wits is a party game of quick skill rounds for iPhone and iPad: reflex duels, guessing, memory and group games. "
              "Play solo, pass one phone around, or open an online room where everyone plays on their own phone.",
         og_desc="Quick skill games with friends: reflex duels, guessing, memory and group games.",
         nav_features="Features", nav_support="Support", privacy_href="privacy.html",
         eyebrow="A party game for iPhone",
         h1="Who has the <em>quickest wits</em> at the table?",
         lead="87 short skill games, 1,000 points a round. Out-draw your friends, count flashing dots, keep the beat, find cities on the map and guess what the group will pick.",
-        cta="Download on the App Store", soon="Coming soon to the App Store", cta_note="Free · iPhone · iOS 17+",
+        cta="Download on the App Store", soon="Coming soon to the App Store", cta_note="Free · iPhone & iPad · iOS 17+",
         marquee=["87 mini games", "Pass the phone", "Online rooms", "Up to 12 players", "Daily challenge",
                  "Reflex duels", "Group games", "English & Türkçe"],
         rules_kicker="Three ways to play", rules_h="One phone or everyone's.",
@@ -55,9 +57,9 @@ T = {
             ("home", "Daily challenge", "Five games. Same for everyone. Every day.",
              "A new five-game challenge every day, one try each. Build a streak and compare your score on the Game Center leaderboard."),
         ],
-        stats=[("87", "mini games"), ("12", "players online"), ("1,000", "points a round"), ("0", "ads in a party")],
+        stats=[("87", "mini games"), ("12", "players online"), ("1,000", "points a round"), ("0", "ads")],
         fair_h="Fair by design.",
-        fair="Timing is measured on your own phone, so a slow connection never costs you points. No ads in the middle of a party, no tracking, no account needed.",
+        fair="Timing is measured on your own phone, so a slow connection never costs you points. No ads at all, no tracking, no account needed.",
         support_h="Support",
         contact="Found a bug, have an idea for a game or a question? Write to us at {mail}.",
         faq=[
@@ -84,14 +86,14 @@ T = {
         name="Kıvrak Zeka",
         store=f"https://apps.apple.com/tr/app/apple-store/id{APP_ID}?pt=129592179&ct=web&mt=8",
         title="Kıvrak Zeka · Arkadaşlarla Parti ve Refleks Oyunları (iPhone)",
-        desc="Kıvrak Zeka, iPhone için kısa yetenek turlarından oluşan bir parti oyunu: refleks düelloları, tahmin, hafıza ve grup oyunları. "
+        desc="Kıvrak Zeka, iPhone ve iPad için kısa yetenek turlarından oluşan bir parti oyunu: refleks düelloları, tahmin, hafıza ve grup oyunları. "
              "Tek başına oyna, telefonu elden ele dolaştır ya da herkesin kendi telefonunda oynadığı online oda aç.",
         og_desc="Arkadaşlarla kısa yetenek oyunları: refleks düelloları, tahmin, hafıza ve grup oyunları.",
         nav_features="Özellikler", nav_support="Destek", privacy_href="../privacy.html#tr",
         eyebrow="iPhone için bir parti oyunu",
         h1="Masadaki en <em>kıvrak zeka</em> kim?",
         lead="87 kısa yetenek oyunu, tur başına 1.000 puan. Düelloda arkadaşından hızlı ol, parlayan noktaları say, ritmi tut, şehirleri haritada bul, grubun ne seçeceğini tahmin et.",
-        cta="App Store'dan indir", soon="Yakında App Store'da", cta_note="Ücretsiz · iPhone · iOS 17+",
+        cta="App Store'dan indir", soon="Yakında App Store'da", cta_note="Ücretsiz · iPhone ve iPad · iOS 17+",
         marquee=["87 mini oyun", "Telefonu pasla", "Online oda", "12 oyuncuya kadar", "Günlük meydan okuma",
                  "Refleks düelloları", "Grup oyunları", "Türkçe ve İngilizce"],
         rules_kicker="Üç oyun şekli", rules_h="Tek telefon ya da herkesinki.",
@@ -108,9 +110,9 @@ T = {
             ("home", "Günlük meydan okuma", "Beş oyun. Herkese aynı. Her gün.",
              "Her gün yeni bir beş oyunluk meydan okuma, tek hak. Serini büyüt, puanını Game Center sıralamasında karşılaştır."),
         ],
-        stats=[("87", "mini oyun"), ("12", "online oyuncu"), ("1.000", "tur başına puan"), ("0", "partide reklam")],
+        stats=[("87", "mini oyun"), ("12", "online oyuncu"), ("1.000", "tur başına puan"), ("0", "reklam")],
         fair_h="Adil tasarım.",
-        fair="Süre senin telefonunda ölçülür; yavaş bağlantı sana puan kaybettirmez. Parti ortasında reklam yok, izleme yok, hesap gerekmez.",
+        fair="Süre senin telefonunda ölçülür; yavaş bağlantı sana puan kaybettirmez. Hiç reklam yok, izleme yok, hesap gerekmez.",
         support_h="Destek",
         contact="Bir hata buldun, bir oyun fikrin ya da sorun mu var? {mail} adresine yaz.",
         faq=[
@@ -153,6 +155,32 @@ def store_button(t):
     return f'<span class="store" aria-disabled="true">{html.escape(t["soon"])}</span>'
 
 
+def app_ld(t, canonical):
+    en = t["lang"] == "en"
+    data = {"@context": "https://schema.org", "@type": ["VideoGame", "MobileApplication"],
+            "name": t["name"], "alternateName": ["Quick Wits", "Kıvrak Zeka"], "description": t["desc"], "url": canonical,
+            "inLanguage": t["lang"], "availableLanguage": ["en", "tr"], "operatingSystem": "iOS 17 or later",
+            "softwareVersion": VERSION, "datePublished": RELEASED, "contentRating": "9+",
+            "applicationCategory": "GameApplication", "applicationSubCategory": "Party game",
+            "gamePlatform": ["iPhone", "iPad"], "genre": ["Party", "Casual", "Trivia"], "playMode": ["SinglePlayer", "MultiPlayer"],
+            "numberOfPlayers": {"@type": "QuantitativeValue", "minValue": 1, "maxValue": 12},
+            "keywords": ("party games, games to play with friends, pass and play, one phone party game, reaction game, reflex test, "
+                         "group games, game night, mini games, daily challenge" if en else
+                         "parti oyunu, arkadaşlarla oyun, tek telefonla oyun, telefonu pasla, refleks oyunu, grup oyunları, "
+                         "oyun gecesi, mini oyunlar, günlük meydan okuma"),
+            "isFamilyFriendly": True,
+            "featureList": t["rules"] + [f"{k}: {h} {b}" for _, k, h, b in t["features"]],
+            "image": "https://hyapps.app/quickwits/img/icon.png",
+            "screenshot": [f"https://hyapps.app/quickwits/img/{t['lang']}-{s}.jpg" for s in ("home", "game", "turn", "scores")],
+            "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
+            "author": {"@type": "Organization", "name": "HY Apps", "url": "https://hyapps.app/"},
+            "publisher": {"@type": "Organization", "name": "HY Apps", "url": "https://hyapps.app/", "email": "hyapps@outlook.com"}}
+    if LIVE:
+        data["installUrl"] = t["store"]
+        data["sameAs"] = [f"https://apps.apple.com/app/id{APP_ID}"]
+    return data
+
+
 def faq_ld(t):
     data = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
         {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in t["faq"]]}
@@ -162,10 +190,14 @@ def faq_ld(t):
 GUIDES = {
     "en": ("Guides", [("Games to play with friends on one phone", "/quickwits/games-to-play-with-friends-on-one-phone/"),
                       ("Reaction time test", "/quickwits/reaction-time-test/"),
-                      ("Group games for game night", "/quickwits/group-games-for-game-night/")]),
+                      ("Group games for game night", "/quickwits/group-games-for-game-night/"),
+                      ("Best party games for iPhone", "/quickwits/best-party-games-iphone/"),
+                      ("Quick Wits FAQ", "/quickwits/faq/")]),
     "tr": ("Rehberler", [("Tek telefonla arkadaşlarla oynanacak oyunlar", "/quickwits/tr/tek-telefonla-oynanan-oyunlar/"),
                          ("Refleks testi", "/quickwits/tr/refleks-testi/"),
-                         ("Oyun gecesi için grup oyunları", "/quickwits/tr/oyun-gecesi-grup-oyunlari/")]),
+                         ("Oyun gecesi için grup oyunları", "/quickwits/tr/oyun-gecesi-grup-oyunlari/"),
+                         ("iPhone için en iyi parti oyunları", "/quickwits/tr/en-iyi-parti-oyunlari/"),
+                         ("Kıvrak Zeka SSS", "/quickwits/tr/sss/")]),
 }
 
 
@@ -244,14 +276,7 @@ def page(t):
   <link rel="icon" href="/assets/favicon.png">
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
   <link rel="stylesheet" href="/assets/app.css">
-  <script type="application/ld+json">{json.dumps({"@context": "https://schema.org", "@type": ["VideoGame", "MobileApplication"],
-      "name": t["name"], "description": t["desc"], "url": canonical, "inLanguage": t["lang"], "operatingSystem": "iOS 17 or later",
-      "applicationCategory": "GameApplication", "gamePlatform": ["iPhone"], "genre": ["Party", "Casual"], "playMode": "MultiPlayer",
-      "image": "https://hyapps.app/quickwits/img/icon.png",
-      "screenshot": [f"https://hyapps.app/quickwits/img/{t['lang']}-{s}.jpg" for s in ("home", "game", "turn", "scores")],
-      "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
-      "author": {"@type": "Organization", "name": "HY Apps", "url": "https://hyapps.app/"},
-      "publisher": {"@type": "Organization", "name": "HY Apps", "url": "https://hyapps.app/"}}, ensure_ascii=False)}</script>
+  <script type="application/ld+json">{json.dumps(app_ld(t, canonical), ensure_ascii=False)}</script>
 {faq_ld(t)}
   <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{{"token": "89e9ceae59114244a972f60af4a20851"}}'></script><!-- End Cloudflare Web Analytics -->
 </head>

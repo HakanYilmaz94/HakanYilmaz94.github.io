@@ -327,7 +327,15 @@ A: Write to hyapps@outlook.com. The developer reads and answers every message.
 - Title: Quick Wits · Party Games & Reaction Games with Friends (iPhone)
 - Platform: iOS 17 or later
 
-Quick Wits is a party game of quick skill rounds for iPhone: reflex duels, guessing, memory and group games. Play solo, pass one phone around, or open an online room where everyone plays on their own phone.
+Quick Wits is a party game of quick skill rounds for iPhone and iPad: reflex duels, guessing, memory and group games. Play solo, pass one phone around, or open an online room where everyone plays on their own phone.
+
+Features:
+- Solo: beat your own best score, any time.
+- Pass the phone: one iPhone, taking turns. Up to 4 players free, up to 8 with the Party Pack.
+- Online room: everyone joins with a 4-letter code or an invite link and plays at once. Up to 4 free, up to 12 with the Party Pack.
+- 87 mini games: Quick to learn. Hard to master. Reflex duels, colour traps, optical illusions, estimates, a world map, billiards and tower physics, memory tests, rhythm and sound games, little detective cases, and games that use the phone itself: tilt it, blow into it, count the buzzes. Each round takes seconds.
+- Group games: Read the room. Some games are scored against the whole table: pick what most people pick, find the lowest number nobody else chose, or land on the group's wavelength.
+- Daily challenge: Five games. Same for everyone. Every day. A new five-game challenge every day, one try each. Build a streak and compare your score on the Game Center leaderboard.
 
 Questions and answers:
 
@@ -348,6 +356,54 @@ A: Open the app and join with the same code: you get your seat back and continue
 
 Q: When does the daily challenge change?
 A: Every day at 07:00 UTC, the same moment everywhere, so everyone plays the same five games and rounds and shares one leaderboard.
+
+Q: Is Quick Wits free?
+A: Yes. Solo play with all 87 games, the daily challenge and statistics are free. With friends, 25 games are free each week (12 favourites plus 13 that change every Monday), for up to 4 players and as many matches as you like.
+
+Q: What is the Party Pack?
+A: A one-time in-app purchase for game nights: all 87 games with friends, up to 8 players on one phone and up to 12 in an online room. It is not a subscription. Family Sharing is on, and Restore Purchases brings it back on a new device.
+
+Q: Does everyone in an online room need the Party Pack?
+A: No. In a room the host's pack is enough: the host picks from every game, the room opens to up to 12 players and the others don't need to buy anything.
+
+Q: Are there ads?
+A: No. Quick Wits has no ads at all, not in solo play and not in the middle of a party.
+
+Q: How do I invite friends to an online room?
+A: Open an online room and share its 4-letter code or the invite link. Friends tap the link or type the code in the app and play at the same moment.
+
+Q: Does it work without internet?
+A: Solo play, pass the phone and the daily challenge work offline, except Map Pin, which loads a map. Online rooms need a connection.
+
+Q: Is it fair if someone has a slow connection?
+A: Yes. Reaction times are measured on each player's own phone, and every phone builds exactly the same round from a shared seed, so nobody gets an easier question and lag does not cost points.
+
+Q: What kinds of games are there?
+A: Reflex duels (Quick Draw, Balloon Pop, Colour Trap), visual games (Dot Flash, Odd Shade), predictions (Will It Fall?, Billiards, What Year?, Map Pin), memory (Chimp Test, Where Was It?), rhythm and sound (Keep the Beat, Blow!), little cases (Detective, Code Breaker) and group games where your score depends on the others.
+
+Q: What is the daily challenge?
+A: The same five games for everyone, one try each, renewed every day at 07:00 UTC. Keep a streak, compare on the Game Center leaderboard and add the home screen widget if you like.
+
+Q: Does it work on iPad?
+A: Yes. Quick Wits runs on iPhone and iPad with iOS 17 or later, in portrait and landscape on iPad. An iPad makes a great shared screen for pass the phone.
+
+Q: Which languages does it support?
+A: English and Turkish. You can switch the language in Settings.
+
+Q: Is it suitable for children?
+A: It is rated 9+ on the App Store. Rounds are short and there is no chat: in online rooms players only see names and scores. Younger children may need help with reading the rules.
+
+Q: Do I need an account?
+A: No. Just type a name. Game Center is optional and only used for the daily leaderboard.
+
+Q: What happens if my phone drops out of an online room?
+A: Open the app and join with the same code: you get your seat back and continue from the current round. The host can also choose not to wait.
+
+Q: What data does it use?
+A: Online rooms send your chosen name, a random player ID and your scores to the room server for the match. Crash reports help fix bugs. There is no tracking and no advertising data. Details: https://hyapps.app/quickwits/privacy.html
+
+Q: How do I contact the developer?
+A: Write to hyapps@outlook.com with a bug, a game idea or a question.
 
 
 ## Bismillah (Besmele)

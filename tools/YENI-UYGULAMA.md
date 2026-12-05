@@ -67,6 +67,13 @@ Sayfa 1.2.1'e göre (12 dil). Gizlilik: Game Center takma adının profil adına
 dil cevabı (EN+TR, `build_guides.py` BIRB faq), `llms.txt` "12 languages" → 23; build_birbdoku + build_guides + build_llms, push, indexnow.
 Meta açıklamalar artık bütün builder'larda `meta_desc()` ile 160'a kısalır (tam metin görünür girişte ve şemada kalır).
 
+### Quick Wits 2026-12-05
+1.1 yayında (Parti Paketi dahil). `build_quickwits.py` `LIVE = True` (+ `VERSION`, `RELEASED`, zengin şema: iPad, 1–12 oyuncu,
+9+, EN/TR, installUrl/sameAs); davet sayfası `/quickwits/join/` mağaza düğmesi; yeni rehberler (QW_NEW): SSS `/quickwits/faq/` +
+`/quickwits/tr/sss/`, karşılaştırma `/quickwits/best-party-games-iphone/` + `/quickwits/tr/en-iyi-parti-oyunlari/`; llms.txt satırı
+genişletildi; ana sayfalarda "Coming soon/Yakında" yerine "No ads/Reklamsız"; basın sayfası mağaza bağlantısı. IndexNow gönderildi.
+**Bing URL Submission henüz yapılmadı** (Hakan'ın Chrome'u): tanıtım EN/TR, SSS EN/TR, karşılaştırma EN/TR, 3+3 rehber.
+
 ## Site dışı (Hakan)
 - [ ] AlternativeTo, Product Hunt, ilgili Reddit toplulukları (önce yorumlarla karma biriktir; haftalık self-promotion
       başlıkları), basın kitiyle küçük bloglar.

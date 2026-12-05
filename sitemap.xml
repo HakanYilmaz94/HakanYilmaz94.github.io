@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  <url><loc>https://hyapps.app/</loc><lastmod>2026-12-01</lastmod>
+  <url><loc>https://hyapps.app/</loc><lastmod>2026-12-05</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://hyapps.app/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://hyapps.app/tr/"/></url>
-  <url><loc>https://hyapps.app/tr/</loc><lastmod>2026-12-01</lastmod>
+  <url><loc>https://hyapps.app/tr/</loc><lastmod>2026-12-05</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://hyapps.app/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://hyapps.app/tr/"/></url>
-  <url><loc>https://hyapps.app/quickwits/</loc><lastmod>2026-12-04</lastmod>
+  <url><loc>https://hyapps.app/quickwits/</loc><lastmod>2026-12-05</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://hyapps.app/quickwits/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://hyapps.app/quickwits/tr/"/></url>
-  <url><loc>https://hyapps.app/quickwits/tr/</loc><lastmod>2026-12-04</lastmod>
+  <url><loc>https://hyapps.app/quickwits/tr/</loc><lastmod>2026-12-05</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://hyapps.app/quickwits/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://hyapps.app/quickwits/tr/"/></url>
   <url><loc>https://hyapps.app/quickwits/privacy.html</loc><lastmod>2026-10-27</lastmod></url>
@@ -48,10 +48,10 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://hyapps.app/birbdoku/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://hyapps.app/birbdoku/tr/"/></url>
   <url><loc>https://hyapps.app/birbdoku/privacy.html</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://hyapps.app/press/</loc><lastmod>2026-12-01</lastmod>
+  <url><loc>https://hyapps.app/press/</loc><lastmod>2026-12-05</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://hyapps.app/press/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://hyapps.app/tr/press/"/></url>
-  <url><loc>https://hyapps.app/tr/press/</loc><lastmod>2026-12-01</lastmod>
+  <url><loc>https://hyapps.app/tr/press/</loc><lastmod>2026-12-05</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://hyapps.app/press/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://hyapps.app/tr/press/"/></url>
   <url><loc>https://hyapps.app/besmele/</loc><lastmod>2026-11-30</lastmod>
@@ -928,6 +928,18 @@
   <url><loc>https://hyapps.app/piecefully/tr/baslangic-rehberi/</loc><lastmod>2026-11-30</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://hyapps.app/piecefully/beginners-guide/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://hyapps.app/piecefully/tr/baslangic-rehberi/"/></url>
+  <url><loc>https://hyapps.app/quickwits/faq/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hyapps.app/quickwits/faq/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://hyapps.app/quickwits/tr/sss/"/></url>
+  <url><loc>https://hyapps.app/quickwits/tr/sss/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hyapps.app/quickwits/faq/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://hyapps.app/quickwits/tr/sss/"/></url>
+  <url><loc>https://hyapps.app/quickwits/best-party-games-iphone/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hyapps.app/quickwits/best-party-games-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://hyapps.app/quickwits/tr/en-iyi-parti-oyunlari/"/></url>
+  <url><loc>https://hyapps.app/quickwits/tr/en-iyi-parti-oyunlari/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hyapps.app/quickwits/best-party-games-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://hyapps.app/quickwits/tr/en-iyi-parti-oyunlari/"/></url>
   <url><loc>https://hyapps.app/pyramidcraft/pyramid-building-game/</loc><lastmod>2026-11-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://hyapps.app/pyramidcraft/pyramid-building-game/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://hyapps.app/pyramidcraft/tr/piramit-yapma-oyunu/"/></url>

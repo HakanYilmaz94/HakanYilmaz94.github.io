@@ -7,7 +7,7 @@ Usage: python3 -I tools/build_guides.py   (run from the site repo root)
   (Hikmet/Ortak/icerik.json, icerik_en.json), plus two how-to guides per language.
 - Birbdoku: Queens rules, strategy, LinkedIn Queens alternative, a playable web daily, cockatiel / bird game / brain teaser pages (EN + TR).
 - Crownly (off the App Store since 2026-11-23): old guide URLs are redirect stubs to the Birbdoku pages.
-- Quick Wits: one-phone party games, a reaction time test (with a live test on the page) and group games for game night.
+- Quick Wits: one-phone party games, a reaction time test (with a live test on the page) and group games for game night; FAQ and best party games comparison (EN + TR), in EXTRA (QW_NEW).
 - Brickhaven: a cozy offline building game page and a beginner's guide.
 - Glowfly: a relaxing idle merge game page and a beginner's guide (EN + TR).
 - Piecefully: FAQ, shattered-glass jigsaw page, best jigsaw apps comparison and a beginner's guide (EN + TR), in EXTRA (PF_NEW).
@@ -52,8 +52,8 @@ APPS = {
                       name={"en": "Quick Wits", "tr": "Kıvrak Zeka"}, home={"en": "/quickwits/", "tr": "/quickwits/tr/"},
                       og={"en": "/assets/og/quickwits-en.jpg", "tr": "/assets/og/quickwits-tr.jpg"},
                       cta_h={"en": "87 quick games for your next game night", "tr": "Bir sonraki oyun gecen için 87 kısa oyun"},
-                      cta_p={"en": "Quick Wits: reflex duels, guessing, memory and group games. Pass one phone or open an online room. Free on iPhone.",
-                             "tr": "Kıvrak Zeka: refleks düelloları, tahmin, hafıza ve grup oyunları. Tek telefonu dolaştır ya da online oda aç. iPhone'da ücretsiz."}),
+                      cta_p={"en": "Quick Wits: reflex duels, guessing, memory and group games. Pass one phone or open an online room. Free on iPhone and iPad.",
+                             "tr": "Kıvrak Zeka: refleks düelloları, tahmin, hafıza ve grup oyunları. Tek telefonu dolaştır ya da online oda aç. iPhone ve iPad'de ücretsiz."}),
     "brickhaven": dict(id="6826958666", css=["/brickhaven/guide.css"], theme="#2f9fa8", icon="/brickhaven/img/icon.png",
                        name={"en": "Brickhaven", "tr": "Brickhaven"}, home={"en": "/brickhaven/", "tr": "/brickhaven/tr/"},
                        og={"en": "/assets/og/brickhaven-en.jpg", "tr": "/assets/og/brickhaven-tr.jpg"},
@@ -3046,11 +3046,230 @@ PF_NEW = [
 ]
 EXTRA += PF_NEW
 
+QW_NEW = [
+    dict(app="quickwits", key="faq", img="home", langs={
+        "en": dict(path="/quickwits/faq/",
+                   title="Quick Wits FAQ: Players, Price, Ads, Offline, iPad and Online Rooms",
+                   desc="Plain answers about Quick Wits, a party game of 87 quick skill games for iPhone and iPad: players, Party Pack, ads, offline play and online rooms.",
+                   intro=["Quick Wits is a party game for iPhone and iPad: 87 mini games of a few seconds each, played alone, by passing "
+                          "one phone around the table or in an online room where everyone plays on their own phone. Here are short answers "
+                          "to the questions people ask most. If yours is missing, write to hyapps@outlook.com: the developer answers every message."],
+                   sections=[
+                       ("Quick Wits at a glance", {"list": [
+                           "Genre: party game of quick skill rounds (reflex, visual, prediction, memory, rhythm and sound, little cases, group games).",
+                           "Content: 87 mini games, 1,000 points a round, plus a five-game daily challenge.",
+                           "Ways to play: solo, pass the phone (one device, taking turns) or an online room (everyone on their own phone).",
+                           "Players: 1 to 4 for free; up to 8 on one phone and up to 12 in an online room with the Party Pack.",
+                           "Devices: iPhone and iPad, iOS 17 or later.",
+                           "Offline: solo, pass the phone and the daily challenge (Map Pin needs the internet). Online rooms need a connection.",
+                           "Price model: free to download; solo play is complete; the Party Pack is a one-time purchase for groups. No ads, no subscription.",
+                           "Languages: English and Turkish.",
+                           "Age rating: 9+ on the App Store."]}),
+                   ],
+                   faq=[("Is Quick Wits free?",
+                         "Yes. Solo play with all 87 games, the daily challenge and statistics are free. With friends, 25 games are free each week (12 favourites plus 13 that change every Monday), for up to 4 players and as many matches as you like."),
+                        ("What is the Party Pack?",
+                         "A one-time in-app purchase for game nights: all 87 games with friends, up to 8 players on one phone and up to 12 in an online room. It is not a subscription. Family Sharing is on, and Restore Purchases brings it back on a new device."),
+                        ("Does everyone in an online room need the Party Pack?",
+                         "No. In a room the host's pack is enough: the host picks from every game, the room opens to up to 12 players and the others don't need to buy anything."),
+                        ("Are there ads?",
+                         "No. Quick Wits has no ads at all, not in solo play and not in the middle of a party."),
+                        ("How many players can play?",
+                         "One player alone, or up to 4 for free. With the Party Pack, up to 8 on one phone and up to 12 in an online room. Group games such as Crowd Mind or Same Wavelength need at least 3 players."),
+                        ("Does everyone need the app?",
+                         "For pass the phone, only one phone needs it. In an online room everyone plays on their own phone, so everyone needs Quick Wits."),
+                        ("How do I invite friends to an online room?",
+                         "Open an online room and share its 4-letter code or the invite link. Friends tap the link or type the code in the app and play at the same moment."),
+                        ("Does it work without internet?",
+                         "Solo play, pass the phone and the daily challenge work offline, except Map Pin, which loads a map. Online rooms need a connection."),
+                        ("Is it fair if someone has a slow connection?",
+                         "Yes. Reaction times are measured on each player's own phone, and every phone builds exactly the same round from a shared seed, so nobody gets an easier question and lag does not cost points."),
+                        ("What kinds of games are there?",
+                         "Reflex duels (Quick Draw, Balloon Pop, Colour Trap), visual games (Dot Flash, Odd Shade), predictions (Will It Fall?, Billiards, What Year?, Map Pin), memory (Chimp Test, Where Was It?), rhythm and sound (Keep the Beat, Blow!), little cases (Detective, Code Breaker) and group games where your score depends on the others."),
+                        ("What is the daily challenge?",
+                         "The same five games for everyone, one try each, renewed every day at 07:00 UTC. Keep a streak, compare on the Game Center leaderboard and add the home screen widget if you like."),
+                        ("Does it work on iPad?",
+                         "Yes. Quick Wits runs on iPhone and iPad with iOS 17 or later, in portrait and landscape on iPad. An iPad makes a great shared screen for pass the phone."),
+                        ("Which languages does it support?",
+                         "English and Turkish. You can switch the language in Settings."),
+                        ("Is it suitable for children?",
+                         "It is rated 9+ on the App Store. Rounds are short and there is no chat: in online rooms players only see names and scores. Younger children may need help with reading the rules."),
+                        ("Do I need an account?",
+                         "No. Just type a name. Game Center is optional and only used for the daily leaderboard."),
+                        ("What happens if my phone drops out of an online room?",
+                         "Open the app and join with the same code: you get your seat back and continue from the current round. The host can also choose not to wait."),
+                        ("What data does it use?",
+                         "Online rooms send your chosen name, a random player ID and your scores to the room server for the match. Crash reports help fix bugs. There is no tracking and no advertising data. Details: https://hyapps.app/quickwits/privacy.html"),
+                        ("How do I contact the developer?",
+                         "Write to hyapps@outlook.com with a bug, a game idea or a question.")]),
+        "tr": dict(path="/quickwits/tr/sss/",
+                   title="Kıvrak Zeka SSS: Oyuncu Sayısı, Fiyat, Reklam, İnternet, iPad ve Online Oda",
+                   desc="iPhone ve iPad için 87 kısa yetenek oyunlu parti oyunu Kıvrak Zeka hakkında kısa cevaplar: oyuncu sayısı, Parti Paketi, reklam, internet ve online oda.",
+                   intro=["Kıvrak Zeka, iPhone ve iPad için bir parti oyunu: her biri birkaç saniye süren 87 mini oyun; tek başına, tek "
+                          "telefonu masada dolaştırarak ya da herkesin kendi telefonunda oynadığı online odada oynanır. En çok sorulan "
+                          "sorulara kısa cevaplar aşağıda. Sorun burada yoksa hyapps@outlook.com adresine yaz: geliştirici her mesajı yanıtlar."],
+                   sections=[
+                       ("Bir bakışta Kıvrak Zeka", {"list": [
+                           "Tür: kısa yetenek turlarından oluşan parti oyunu (refleks, görsel, tahmin, hafıza, ritim ve ses, küçük vakalar, grup oyunları).",
+                           "İçerik: 87 mini oyun, tur başına 1.000 puan ve beş oyunluk günlük meydan okuma.",
+                           "Oyun şekilleri: tek başına, telefonu pasla (tek cihaz, sırayla) ya da online oda (herkes kendi telefonunda).",
+                           "Oyuncu: ücretsiz 1–4 kişi; Parti Paketi ile tek telefonda 8, online odada 12 kişiye kadar.",
+                           "Cihaz: iPhone ve iPad, iOS 17 ve üstü.",
+                           "İnternetsiz: tek başına, telefonu pasla ve günlük meydan okuma (Haritada Bul internet ister). Online oda bağlantı ister.",
+                           "Fiyat modeli: indirmesi ücretsiz; tek başına oyun eksiksiz; Parti Paketi gruplar için tek seferlik satın alma. Reklam ve abonelik yok.",
+                           "Diller: Türkçe ve İngilizce.",
+                           "Yaş sınırı: App Store'da 9+."]}),
+                   ],
+                   faq=[("Kıvrak Zeka ücretsiz mi?",
+                         "Evet. Tek başına 87 oyunun hepsi, günlük meydan okuma ve istatistikler ücretsiz. Arkadaşlarla her hafta 25 oyun ücretsiz (12 sevilen oyun ve her pazartesi değişen 13 oyun), 4 kişiye kadar ve istediğin kadar maç."),
+                        ("Parti Paketi nedir?",
+                         "Oyun geceleri için tek seferlik bir uygulama içi satın alma: arkadaşlarla 87 oyunun hepsi, tek telefonda 8, online odada 12 kişiye kadar. Abonelik değildir. Aile Paylaşımı açık; Satın alımları geri yükle yeni cihazda geri getirir."),
+                        ("Online odada herkesin Parti Paketi alması gerekir mi?",
+                         "Hayır. Odada ev sahibinin paketi yeterli: ev sahibi bütün oyunlardan seçer, oda 12 kişiye açılır, diğerleri bir şey satın almaz."),
+                        ("Reklam var mı?",
+                         "Hayır. Kıvrak Zeka'da hiç reklam yok; ne tek başına oyunda ne parti ortasında."),
+                        ("Kaç kişi oynayabilir?",
+                         "Tek başına ya da ücretsiz 4 kişiye kadar. Parti Paketi ile tek telefonda 8, online odada 12 kişiye kadar. Çoğunluk ya da Aynı Frekans gibi grup oyunları en az 3 oyuncu ister."),
+                        ("Herkesin uygulamayı indirmesi gerekiyor mu?",
+                         "Telefonu pasla modunda yalnız bir telefon yeter. Online odada herkes kendi telefonunda oynadığı için herkeste Kıvrak Zeka olmalı."),
+                        ("Arkadaşlarımı online odaya nasıl çağırırım?",
+                         "Online oda aç, 4 harfli kodu ya da davet bağlantısını paylaş. Arkadaşların bağlantıya dokunur ya da kodu uygulamaya yazar ve aynı anda oynarsınız."),
+                        ("İnternetsiz oynanır mı?",
+                         "Tek başına, telefonu pasla ve günlük meydan okuma internetsiz çalışır; yalnız Haritada Bul harita yüklediği için internet ister. Online oda bağlantı gerektirir."),
+                        ("Bağlantısı yavaş olan biri dezavantajlı olur mu?",
+                         "Hayır. Tepki süresi her oyuncunun kendi telefonunda ölçülür ve her telefon aynı turu ortak bir tohumdan birebir aynı üretir; kimseye daha kolay soru düşmez, gecikme puan kaybettirmez."),
+                        ("Hangi tür oyunlar var?",
+                         "Refleks düelloları (Silahşor, Balon Patlat, Renk Tuzağı), görsel oyunlar (Nokta Şimşeği, Farklı Ton), tahmin (Devrilir mi?, Bilardo, Hangi Yıl?, Haritada Bul), hafıza (Şempanze Testi, Neredeydi?), ritim ve ses (Ritmi Tut, Üfle!), küçük vakalar (Dedektif, Şifre Kırıcı) ve puanının diğerlerine bağlı olduğu grup oyunları."),
+                        ("Günlük meydan okuma nedir?",
+                         "Herkese aynı beş oyun, her birinde tek hak; her gün 07:00 UTC'de (Türkiye saatiyle 10:00) yenilenir. Serini sürdür, Game Center sıralamasında karşılaştır, istersen ana ekran widget'ını ekle."),
+                        ("iPad'de çalışır mı?",
+                         "Evet. Kıvrak Zeka iOS 17 ve üstü iPhone ve iPad'de çalışır; iPad'de dik ve yatay. Telefonu pasla için iPad masada harika bir ortak ekran olur."),
+                        ("Hangi dilleri destekliyor?",
+                         "Türkçe ve İngilizce. Dili Ayarlar'dan değiştirebilirsin."),
+                        ("Çocuklar için uygun mu?",
+                         "App Store'da 9+. Turlar kısa ve sohbet yok: online odada oyuncular yalnız adları ve puanları görür. Küçük çocuklar kuralları okumak için yardım isteyebilir."),
+                        ("Hesap açmak gerekiyor mu?",
+                         "Hayır. Bir ad yazman yeter. Game Center isteğe bağlı, yalnız günlük sıralama için."),
+                        ("Online odada telefonum düşerse ne olur?",
+                         "Uygulamayı açıp aynı kodla katıl: yerin geri gelir ve kaldığın turdan devam edersin. Ev sahibi beklemeden devam etmeyi de seçebilir."),
+                        ("Hangi verileri kullanıyor?",
+                         "Online oda, maç için seçtiğin adı, rastgele bir oyuncu kimliğini ve puanlarını oda sunucusuna gönderir. Çökme raporları hataları düzeltmeye yarar. İzleme ve reklam verisi yok. Ayrıntı: https://hyapps.app/quickwits/privacy.html#tr"),
+                        ("Geliştiriciye nasıl ulaşırım?",
+                         "Hata, oyun fikri ya da soru için hyapps@outlook.com adresine yaz.")]),
+    }),
+    dict(app="quickwits", key="best", img="turn", langs={
+        "en": dict(path="/quickwits/best-party-games-iphone/",
+                   title="Best Party Games for iPhone: One Phone, Online Rooms or a TV",
+                   desc="How to pick a party game for iPhone: one phone or everyone's, group size, offline play and price model. Six well-known options compared honestly.",
+                   intro=["Party games on the iPhone work in very different ways: some need only one phone passed around, some need "
+                          "everyone's phone, and some need a TV as the shared screen. Here is what to check, then six well-known options. "
+                          "One of them, Quick Wits, is our own game; the others are described only with widely known facts."],
+                   items=["Quick Wits", "Heads Up!", "Jackbox Party Packs", "Psych!", "Spaceteam", "GamePigeon"],
+                   sections=[
+                       ("What to check first", {"list": [
+                           "Devices: does one phone do, does everyone need the app, or do you need a TV or computer screen?",
+                           "Group size: two players, a family table of four, or a crowd of ten?",
+                           "Kind of fun: skill and reflexes, bluffing and words, acting out, or cooperation.",
+                           "Offline: can you play on a trip or in a cabin without internet?",
+                           "Price model: one purchase, packs, a subscription or ads, and whether one person can pay for the whole group.",
+                           "Language: word and trivia games depend on the language; skill games much less."]}),
+                       ("1. Quick Wits (our game): quick skill rounds", [
+                           "87 mini games of a few seconds each: reflex duels, visual and memory tests, predictions, rhythm games and group "
+                           "games scored against the whole table. Play solo, pass one phone (up to 8 players) or open an online room (up to 12). "
+                           "Free with solo play complete and 25 group games a week for up to 4; a one-time Party Pack opens everything, and in a "
+                           "room the host's pack is enough. No ads. Pass the phone works offline. Best if you want short, fair skill rounds that "
+                           "need little reading."]),
+                       ("2. Heads Up!: guess the word on your forehead", [
+                           "The well-known charades game: one player holds the phone to their forehead and guesses the word while the others "
+                           "give clues; tilt to pass or score. One phone, any group size, extra decks as purchases. Best for loud, acting-out fun."]),
+                       ("3. Jackbox Party Packs: games on a shared screen", [
+                           "Collections of drawing, writing and trivia games shown on a TV or computer, while players join from their phones in a "
+                           "web browser. Packs are bought on a console, computer or streaming device, not on the phone. Best for big groups with "
+                           "a TV and a love of jokes and drawing."]),
+                       ("4. Psych!: bluff your friends", [
+                           "A trivia bluffing game: everyone writes a fake answer to fool the others, then picks the answer they think is true. "
+                           "Each player uses their own phone. Best for groups who enjoy words and inside jokes."]),
+                       ("5. Spaceteam: shout together", [
+                           "A cooperative party game where each player sees different controls and must shout instructions to the others to keep "
+                           "a spaceship together. Everyone needs their own device on the same network. Best for chaotic cooperative fun."]),
+                       ("6. GamePigeon: games inside iMessage", [
+                           "A collection of turn-based games such as pool, word games and cup pong played inside Messages, usually between two "
+                           "people. Best for playing with friends who are not in the same room."]),
+                       ("How to choose", {"list": [
+                           "One phone on the table, short fair skill rounds, solo too: Quick Wits.",
+                           "Acting out and guessing words with any group: Heads Up!.",
+                           "A TV in the room and a big crowd: Jackbox Party Packs.",
+                           "Words, bluffing and inside jokes: Psych!.",
+                           "Cooperation and chaos: Spaceteam.",
+                           "Friends who are far away: GamePigeon."]}),
+                   ],
+                   faq=[("Which party games work on one iPhone?",
+                         "Pass-the-phone games such as Quick Wits (up to 8 players with the Party Pack) and forehead guessing games such as Heads Up! need only one phone."),
+                        ("Which party games work without internet?",
+                         "Quick Wits' pass the phone and solo modes play offline. Games where everyone joins from their own phone usually need a connection or a shared network."),
+                        ("Is there a party game without ads?",
+                         "Quick Wits has no ads at all; groups unlock everything with a one-time Party Pack instead.")]),
+        "tr": dict(path="/quickwits/tr/en-iyi-parti-oyunlari/",
+                   title="iPhone İçin En İyi Parti Oyunları: Tek Telefon, Online Oda ya da TV",
+                   desc="iPhone'da parti oyunu seçerken nelere bakılır: tek telefon mu herkesinki mi, grup büyüklüğü, internetsiz oyun ve fiyat modeli. Bilinen altı seçenek, dürüstçe.",
+                   intro=["iPhone'daki parti oyunları çok farklı işler: kimi elden ele dolaşan tek telefonla oynanır, kimi herkesin "
+                          "telefonunu ister, kimi ortak ekran olarak TV gerektirir. Önce neye bakılacağı, sonra bilinen altı seçenek. Biri, "
+                          "Kıvrak Zeka, bizim oyunumuz; diğerleri yalnız herkesçe bilinen bilgilerle anlatıldı."],
+                   items=["Kıvrak Zeka", "Heads Up!", "Jackbox Party Packs", "Psych!", "Spaceteam", "GamePigeon"],
+                   sections=[
+                       ("Önce neye bakmalı?", {"list": [
+                           "Cihaz: tek telefon yetiyor mu, herkesin uygulamayı indirmesi mi gerekiyor, yoksa TV ya da bilgisayar ekranı mı lazım?",
+                           "Grup büyüklüğü: iki kişi mi, dört kişilik aile masası mı, on kişilik kalabalık mı?",
+                           "Eğlence türü: yetenek ve refleks mi, blöf ve kelime mi, anlatma mı, iş birliği mi?",
+                           "İnternetsiz: yolculukta ya da yazlıkta internet olmadan oynanır mı?",
+                           "Fiyat modeli: tek satın alma, paketler, abonelik ya da reklam; tek kişi bütün grup için ödeyebiliyor mu?",
+                           "Dil: kelime ve bilgi oyunları dile bağlıdır, yetenek oyunları çok daha az. Türkçe desteğe bak."]}),
+                       ("1. Kıvrak Zeka (bizim oyunumuz): kısa yetenek turları", [
+                           "Her biri birkaç saniyelik 87 mini oyun: refleks düelloları, görsel ve hafıza testleri, tahminler, ritim oyunları ve "
+                           "tüm masaya göre puanlanan grup oyunları. Tek başına, tek telefonu dolaştırarak (8 kişiye kadar) ya da online odada "
+                           "(12 kişiye kadar). Ücretsiz: tek başına eksiksiz, arkadaşlarla haftada 25 oyun 4 kişiye kadar; tek seferlik Parti "
+                           "Paketi her şeyi açar, odada ev sahibinin paketi yeter. Reklam yok, Türkçe. Telefonu pasla internetsiz çalışır. "
+                           "Az okuma isteyen kısa, adil turlar istiyorsan."]),
+                       ("2. Heads Up!: alnındaki kelimeyi bil", [
+                           "Bilinen anlatma oyunu: bir oyuncu telefonu alnına tutar, diğerleri ipucu verirken kelimeyi tahmin eder; telefonu "
+                           "eğerek geçer ya da puan alır. Tek telefon, her grup büyüklüğü, ek desteler satın alınır. Gürültülü, anlatmalı eğlence için."]),
+                       ("3. Jackbox Party Packs: ortak ekranda oyunlar", [
+                           "Çizim, yazı ve bilgi oyunlarından oluşan koleksiyonlar TV ya da bilgisayarda görünür, oyuncular telefonlarından web "
+                           "tarayıcısıyla katılır. Paketler telefonda değil konsol, bilgisayar ya da yayın cihazında satın alınır. TV'si olan "
+                           "kalabalık ve espri seven gruplar için."]),
+                       ("4. Psych!: arkadaşlarını blöfle kandır", [
+                           "Blöflü bilgi oyunu: herkes diğerlerini kandıracak sahte bir cevap yazar, sonra doğru sandığı cevabı seçer. Her oyuncu "
+                           "kendi telefonunu kullanır. Kelime ve iç espri seven gruplar için."]),
+                       ("5. Spaceteam: birlikte bağırın", [
+                           "Her oyuncunun farklı kontroller gördüğü ve uzay gemisini ayakta tutmak için diğerlerine talimat bağırdığı iş birliği "
+                           "oyunu. Herkesin aynı ağda kendi cihazı olmalı. Kaotik iş birliği eğlencesi için."]),
+                       ("6. GamePigeon: iMessage içinde oyunlar", [
+                           "Mesajlar içinde oynanan bilardo, kelime oyunları ve bardak pongu gibi sıra tabanlı oyunlar; genelde iki kişilik. "
+                           "Aynı odada olmayan arkadaşlarla oynamak için."]),
+                       ("Nasıl seçilir?", {"list": [
+                           "Masada tek telefon, kısa adil yetenek turları, tek başına da: Kıvrak Zeka.",
+                           "Her grupla kelime anlatma: Heads Up!.",
+                           "Odada TV ve kalabalık: Jackbox Party Packs.",
+                           "Kelime, blöf ve iç espriler: Psych!.",
+                           "İş birliği ve kaos: Spaceteam.",
+                           "Uzaktaki arkadaşlar: GamePigeon."]}),
+                   ],
+                   faq=[("Tek iPhone'la hangi parti oyunları oynanır?",
+                         "Kıvrak Zeka gibi telefonu pasla oyunları (Parti Paketi ile 8 kişiye kadar) ve Heads Up! gibi alında tahmin oyunları tek telefonla oynanır."),
+                        ("İnternetsiz hangi parti oyunları oynanır?",
+                         "Kıvrak Zeka'nın telefonu pasla ve tek başına modları internetsiz çalışır. Herkesin kendi telefonundan katıldığı oyunlar genelde bağlantı ya da ortak ağ ister."),
+                        ("Reklamsız parti oyunu var mı?",
+                         "Kıvrak Zeka'da hiç reklam yok; gruplar her şeyi tek seferlik Parti Paketi ile açar.")]),
+    }),
+]
+EXTRA += QW_NEW
+
 EXTRA_RELATED = {  # existing guides of each app, shown under the new pages
     "brickhaven": {lang: [(BG[lang][k][1].split(":")[0], BG[lang][k][0]) for k in ("cozy", "tips", "buildings", "design")] for lang in ("en", "tr")},
     "glowfly": {lang: [(GG[lang][k][1].split(":")[0], GG[lang][k][0]) for k in ("idle", "offline", "tips")] for lang in ("en", "tr")},
     "birbdoku": {lang: [(BIRB_PLAY[lang][1].split(":")[0], BIRB_PLAY[lang][0])] + [(BDG[lang][k][1].split(":")[0], BDG[lang][k][0]) for k in ("rules", "strategy", "alt")] for lang in ("en", "tr")},
     "piecefully": {"en": [("Piecefully home", "/piecefully/")], "tr": [("Piecefully ana sayfa", "/piecefully/tr/")]},
+    "quickwits": {lang: [(QG[lang][k][1].split(":")[0], QG[lang][k][0]) for k in ("phone", "reaction", "group")] for lang in ("en", "tr")},
     "besmele": {"en": [("How prayer times are calculated", "/besmele/en/how-prayer-times-are-calculated/"),
                        ("How to find the Qibla direction", "/besmele/en/how-to-find-qibla/")],
                 "tr": [("Namaz vakitleri nasıl hesaplanır?", "/besmele/namaz-vakitleri-nasil-hesaplanir/"),
@@ -3059,8 +3278,9 @@ EXTRA_RELATED = {  # existing guides of each app, shown under the new pages
 EXTRA_IMG = {"brickhaven": lambda lang, name: (f"/brickhaven/img/{lang}-{name}.jpg", 720, 480),
              "glowfly": lambda lang, name: (f"/glowfly/img/{name}.jpg", 600, 900),
              "birbdoku": lambda lang, name: (f"/birbdoku/img/shots/{lang}-{name}.jpg", 540, 1173),
-             "piecefully": lambda lang, name: (f"/piecefully/img/{lang}-{name}.jpg", 600, 1303)}
-EXTRA_HOME = {"brickhaven": BG, "glowfly": GG, "birbdoku": BDG}
+             "piecefully": lambda lang, name: (f"/piecefully/img/{lang}-{name}.jpg", 600, 1303),
+             "quickwits": lambda lang, name: (f"/quickwits/img/{lang}-{name}.jpg", 500, 1086)}
+EXTRA_HOME = {"brickhaven": BG, "glowfly": GG, "birbdoku": BDG, "quickwits": QG}
 EXTRA_MORE = {"en": "More guides", "tr": "Diğer rehberler"}
 EXTRA_Q = {"en": "Questions", "tr": "Sorular"}
 
