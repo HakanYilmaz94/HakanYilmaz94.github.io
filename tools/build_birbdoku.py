@@ -311,9 +311,8 @@ PRIVACY = {
             ("This website", "hyapps.app uses Cloudflare Web Analytics, which counts visits without cookies and without identifying you."),
             ("Children", "Birbdoku is not directed at children under 13 and has no chat. Ads are filtered by content rating so that "
              "mature or adult ads are not shown. Other players only see the profile details described above."),
-            ("Your choices", "Turn off \"Save progress (iCloud)\", Game Center or the season ranking, change your ad consent in "
-             "Settings and the tracking permission in iOS Settings → Privacy & Security → Tracking. Turning off the season ranking "
-             "removes your ranking entries from our server; \"Delete my friend profile\" in Friends removes your code, card links "
+            ("Your choices", "Turn off \"Save progress (iCloud)\" or Game Center, change your ad consent in "
+             "Settings and the tracking permission in iOS Settings → Privacy & Security → Tracking. \"Delete my friend profile\" in Friends removes your code, card links "
              "and friends for everyone. Deleting the app removes what is on your device (and its iCloud data in Settings → your "
              "name → iCloud). To have everything on our server deleted, write to us with your friend code or the name you use."),
             ("Changes and contact", "If a future version changes any of this, this page will say so first, with a new date. "
@@ -371,9 +370,8 @@ PRIVACY = {
             ("Bu web sitesi", "hyapps.app, ziyaretleri çerezsiz ve seni tanımadan sayan Cloudflare Web Analytics kullanır."),
             ("Çocuklar", "Birbdoku 13 yaş altı çocuklara yönelik değildir ve sohbet içermez. Reklamlar içerik derecesine göre süzülür; "
              "yetişkinlere yönelik reklamlar gösterilmez. Diğer oyuncular yalnız yukarıda anlatılan profil bilgilerini görür."),
-            ("Seçimlerin", "\"İlerlemeyi kaydet (iCloud)\"u, Game Center'ı ya da sezon sıralamasını kapatabilir, reklam iznini "
-             "Ayarlar'dan, izleme iznini iOS Ayarlar → Gizlilik ve Güvenlik → İzleme'den değiştirebilirsin. Sezon sıralamasını "
-             "kapatmak sunucumuzdaki sıralama kayıtlarını siler; Arkadaşlar'daki \"Arkadaş profilimi sil\" kodunu, kartının "
+            ("Seçimlerin", "\"İlerlemeyi kaydet (iCloud)\"u ya da Game Center'ı kapatabilir, reklam iznini "
+             "Ayarlar'dan, izleme iznini iOS Ayarlar → Gizlilik ve Güvenlik → İzleme'den değiştirebilirsin. Arkadaşlar'daki \"Arkadaş profilimi sil\" kodunu, kartının "
              "bağlarını ve arkadaşlarını herkes için kaldırır. Uygulamayı silmek cihazındakini (ve Ayarlar → adın → iCloud'daki "
              "verisini) siler. Sunucumuzdaki her şeyin silinmesini istersen arkadaş kodunla ya da kullandığın adla bize yaz."),
             ("Değişiklikler ve iletişim", "İleriki bir sürüm bunlardan birini değiştirirse bu sayfa önce bunu yeni tarihle yazar. "
