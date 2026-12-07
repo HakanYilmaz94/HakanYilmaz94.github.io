@@ -143,7 +143,7 @@ Features:
 - Plays while you're away: Your lights keep working for hours after you close the game. Come back to nights cleared and light to collect.
 - Glass, rock and hard stone: Thin glass shatters at a touch, big rocks take a beating. Tap the walls yourself or hold to speed everything up.
 - Skills and upgrades: Level up each light and pick a skill at levels 5, 10, 20, 30 and 45 from three choices: splash, golden hits, tailwind, mastery and more.
-- Calm by design: A soft chillhop soundtrack, gentle stone and glass sounds and no timers chasing you. Play in 9 languages. Ads only ever play when you choose to watch one for a reward.
+- Calm by design: A soft chillhop soundtrack, gentle stone and glass sounds and no timers chasing you. Play in 23 languages. Ads only ever play when you choose to watch one for a reward.
 
 Questions and answers:
 
@@ -169,7 +169,7 @@ Q: What is star dust?
 A: From night 100 you can start over: your night, light and levels reset, and you earn star dust for how far you got. Dust is never spent. It makes your lights faster for good and unlocks lasting rewards. Your story album, gems and Workshop upgrades stay.
 
 Q: Which languages does Glowfly speak?
-A: English, Turkish, German, French, Spanish, Italian, Brazilian Portuguese, Japanese and Korean.
+A: 23 languages: English, Turkish, German, French, Spanish, Italian, Brazilian Portuguese, Japanese, Korean, Simplified and Traditional Chinese, Russian, Dutch, Swedish, Danish, Norwegian, Finnish, Polish, Indonesian, Thai, Vietnamese, Arabic and Hebrew.
 
 Q: Is it suitable for children?
 A: Glowfly has no violence, no chat and no account. In-app purchases are protected by your Apple Account and Screen Time settings.
