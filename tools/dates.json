@@ -1375,23 +1375,23 @@
 "published": "2026-11-10"
 },
 "/glowfly/": {
-"hash": "be2f115599aff268",
-"modified": "2026-11-30",
+"hash": "c1c5899340b4b4e9",
+"modified": "2026-12-07",
 "published": "2026-11-07"
 },
 "/glowfly/beginners-guide/": {
-"hash": "127eff57bf358d33",
-"modified": "2026-11-09",
+"hash": "d6360d91f70120ca",
+"modified": "2026-12-07",
 "published": "2026-11-07"
 },
 "/glowfly/idle-breakout-alternative/": {
-"hash": "4255b45d51120275",
-"modified": "2026-11-21",
+"hash": "37585fd76d91892e",
+"modified": "2026-12-07",
 "published": "2026-11-21"
 },
 "/glowfly/idle-brick-breaker/": {
-"hash": "07e75162a7dc838c",
-"modified": "2026-11-21",
+"hash": "e6be733ce9216cbc",
+"modified": "2026-12-07",
 "published": "2026-11-21"
 },
 "/glowfly/idle-games-offline-progress/": {
@@ -1410,23 +1410,23 @@
 "published": "2026-11-07"
 },
 "/glowfly/relaxing-idle-merge-game/": {
-"hash": "e6662741b998c7cc",
-"modified": "2026-11-11",
+"hash": "20fd050c8bca8d20",
+"modified": "2026-12-07",
 "published": "2026-11-07"
 },
 "/glowfly/tr/": {
-"hash": "656f176845c51f1c",
-"modified": "2026-11-30",
+"hash": "0dd7b2bf6cae1b4a",
+"modified": "2026-12-07",
 "published": "2026-11-07"
 },
 "/glowfly/tr/baslangic-rehberi/": {
-"hash": "9c5607bb58253bbe",
-"modified": "2026-11-09",
+"hash": "1245e7bdcf1a63c8",
+"modified": "2026-12-07",
 "published": "2026-11-07"
 },
 "/glowfly/tr/idle-breakout-alternatifi/": {
-"hash": "dcce6f6e59669730",
-"modified": "2026-11-21",
+"hash": "236b7df26759b488",
+"modified": "2026-12-07",
 "published": "2026-11-21"
 },
 "/glowfly/tr/idle-oyunlarda-kapaliyken-ilerleme/": {
@@ -1435,13 +1435,13 @@
 "published": "2026-11-07"
 },
 "/glowfly/tr/idle-tugla-kirma-oyunu/": {
-"hash": "cda9a0634a01025a",
-"modified": "2026-11-21",
+"hash": "6db9a5919e5a25c2",
+"modified": "2026-12-07",
 "published": "2026-11-21"
 },
 "/glowfly/tr/rahatlatici-idle-birlestirme-oyunu/": {
-"hash": "b545749e35de70ae",
-"modified": "2026-11-11",
+"hash": "67e134559d4ad9ce",
+"modified": "2026-12-07",
 "published": "2026-11-07"
 },
 "/glowfly/tr/zorla-reklamsiz-idle-oyunlar/": {
@@ -1505,8 +1505,8 @@
 "published": "2026-11-30"
 },
 "/press/": {
-"hash": "a1937b50b15ba906",
-"modified": "2026-12-05",
+"hash": "4b299e6b4bc0bf10",
+"modified": "2026-12-07",
 "published": "2026-11-21"
 },
 "/pyramidcraft/": {
@@ -1625,8 +1625,8 @@
 "published": "2026-10-20"
 },
 "/tr/press/": {
-"hash": "876329f0a81f8ba4",
-"modified": "2026-12-05",
+"hash": "4abe71494a7d489a",
+"modified": "2026-12-07",
 "published": "2026-11-21"
 }
 }

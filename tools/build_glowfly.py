@@ -5,7 +5,8 @@ Usage: python3 -I tools/build_glowfly.py   (run from the site repo root)
 Writes glowfly/index.html, glowfly/tr/index.html and glowfly/privacy.html; style in glowfly/glowfly.css.
 Until the app is on the App Store, LIVE is False: the store button is a "coming soon" badge and there is no Smart App Banner.
 Pictures: glowfly/img/icon.png (the app icon, 512) and ch1…ch10.jpg (one postcard per chapter, drawn with the game's own
-painters: Glowfly/Tools/scene_sheet.sh with SHEET_SCALE=2).
+painters: Glowfly/Tools/scene_sheet.sh with SHEET_SCALE=2), ch11…ch30.jpg (the game's FLUX scenes, App/Scenes/cNN_s05.heic
+cropped to 2:3, 600×900).
 English names follow the app's English build; if they change in the translation, change them here too.
 """
 import html
@@ -22,6 +23,7 @@ STORE = True
 # The privacy policy may run ahead of the pages: it describes 1.1 (purchases, AdMob) from the day 1.1 went to review
 # (2026-11-09), because App Review compares it with the App Privacy answers. Landing page and FAQ follow STORE.
 PRIVACY_STORE = True
+VERSION = "1.5"  # the version the pages describe (1.5: star dust, endless nights, 30 chapters, five skill slots)
 ANALYTICS = ("<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' "
              "data-cf-beacon='{\"token\": \"89e9ceae59114244a972f60af4a20851\"}'></script><!-- End Cloudflare Web Analytics -->")
 
@@ -43,8 +45,8 @@ T = {
         store=f"https://apps.apple.com/app/apple-store/id{APP_ID}?pt=129592179&ct=web&mt=8",
         title="Glowfly: Idle Brick Breaker · A relaxing idle game of fireflies, light and night skies (iPhone & iPad)",
         desc="Glowfly is a relaxing idle merge game for iPhone and iPad. Fireflies of light bounce through the dark, break "
-             "glass walls and reveal a hand-drawn night landscape. Merge ten lights into a brighter one, find the fallen "
-             "stars across 10 chapters and 1,000 nights. It keeps playing while you're away.",
+             "glass walls and reveal a night landscape. Merge ten lights into a brighter one, travel through 30 chapters "
+             "of night skies and keep going: the nights never end. It keeps playing while you're away.",
         eyebrow="A relaxing idle merge game for iPhone & iPad",
         h1="Light up the night, <em>one firefly at a time.</em>",
         lead="The stars have fallen to the earth. Lumi, a small light, sets out to bring them home. Send your lights "
@@ -52,17 +54,22 @@ T = {
         soon="Coming soon to the App Store", cta="Download on the App Store",
         note="iPhone & iPad · Plays while you're away · Free to play",
         nav_story="The story", nav_support="Support",
-        story_kicker="10 chapters, 1,000 nights", story_h="Every chapter is a new night sky.",
+        story_kicker="30 chapters, nights without end", story_h="Every chapter is a new night sky.",
         chapters=["Forest Night", "Lakeshore", "Lavender Field", "Northern Lights", "Lighthouse",
-                  "Desert Night", "Sleeping Town", "Deep Sea", "Moon and Planets", "Milky Way"],
+                  "Desert Night", "Sleeping Town", "Deep Sea", "Moon and Planets", "Milky Way",
+                  "Cherry Garden", "Mushroom Forest", "Rainforest", "Bamboo Forest", "Volcano Island", "Tropical Beach",
+                  "Mountain Monastery", "Canal City", "Firefly Marsh", "Crystal Caves", "Glaciers", "Savanna",
+                  "Autumn Forest", "Rice Terraces", "Ancient Ruins", "Floating Islands", "Flower Valley", "Snowy Village",
+                  "Lantern Festival", "Cosmic Garden"],
         chapter_word="Chapter",
         features=[
             ("✨", "Merge into brighter light", "Ten lights merge into one stronger light. Twelve kinds of light, each brighter and more beautiful than the last."),
-            ("🌙", "A story told in postcards", "Every ten nights Lumi finds a fallen star and a postcard joins your story: a cabin in the woods, a lighthouse, a sleeping town, the Milky Way."),
+            ("🌙", "A story told in postcards", "Every ten nights a postcard joins your story: a cabin in the woods, a lighthouse, the Milky Way, then cherry gardens, crystal caves and floating islands. Night 1,000 completes the sky, and the journey goes on."),
+            ("🌠", "Star dust", "From night 100 you can start over for star dust. Dust is never spent: it makes every light faster for good and unlocks lasting rewards, like auto merge and a longer offline time."),
             ("💤", "Plays while you're away", "Your lights keep working for hours after you close the game. Come back to nights cleared and light to collect."),
             ("🪨", "Glass, rock and hard stone", "Thin glass shatters at a touch, big rocks take a beating. Tap the walls yourself or hold to speed everything up."),
-            ("⭐", "Skills and upgrades", "Level up each light, pick a skill at levels 5, 20 and 40, and strengthen all your lights at once."),
-            ("🎧", "Calm by design", "Soft lo-fi music, gentle glass sounds and no timers chasing you." + (" Ads only ever play when you choose to watch one for a reward." if STORE else "")),
+            ("⭐", "Skills and upgrades", "Level up each light and pick a skill at levels 5, 10, 20, 30 and 45 from three choices: splash, golden hits, tailwind, mastery and more."),
+            ("🎧", "Calm by design", "A soft chillhop soundtrack, gentle stone and glass sounds and no timers chasing you. Play in 9 languages." + (" Ads only ever play when you choose to watch one for a reward." if STORE else "")),
         ],
         support_h="Support",
         contact="A bug, an idea or a question? Write to us at {mail}. We read every message.",
@@ -82,6 +89,15 @@ T = {
              "contain and the chance of each prize before you open one."),
             ("Will my progress move to my new phone?",
              "Yes. The game keeps a backup in your own iCloud." + (" Purchases come back with Restore Purchases on the Glowfly Plus screen." if STORE else "")),
+            ("Does the game end?",
+             "No. The story reaches its finale on night 1,000, then the journey continues through new chapters, and the nights "
+             "never run out. Star dust lets you start over whenever you like and come back stronger."),
+            ("What is star dust?",
+             "From night 100 you can start over: your night, light and levels reset, and you earn star dust for how far you got. "
+             "Dust is never spent. It makes your lights faster for good and unlocks lasting rewards. Your story album, gems and "
+             "Workshop upgrades stay."),
+            ("Which languages does Glowfly speak?",
+             "English, Turkish, German, French, Spanish, Italian, Brazilian Portuguese, Japanese and Korean."),
             ("Is it suitable for children?",
              ("Glowfly has no violence, no chat and no account. In-app purchases are protected by your Apple Account and Screen Time settings." if STORE else "Glowfly has no violence, no chat, no account, no ads and no in-app purchases.")),
         ],
@@ -99,8 +115,8 @@ T = {
         store=f"https://apps.apple.com/tr/app/apple-store/id{APP_ID}?pt=129592179&ct=web&mt=8",
         title="Glowfly: Idle Işık Birleştirme · Ateşböcekleri, ışık ve gece gökyüzüyle rahatlatıcı bir idle oyun (iPhone ve iPad)",
         desc="Glowfly, iPhone ve iPad için rahatlatıcı bir idle birleştirme oyunu. Ateşböceği gibi ışıklar karanlıkta "
-             "seker, cam duvarları kırar ve altından elle çizilmiş bir gece manzarası çıkar. On ışığı birleştirip daha "
-             "parlak bir ışık yap, 10 bölüm ve 1.000 gece boyunca düşen yıldızları bul. Sen yokken de oynamaya devam eder.",
+             "seker, cam duvarları kırar ve altından bir gece manzarası çıkar. On ışığı birleştirip daha parlak bir ışık "
+             "yap, 30 bölüm boyunca gece gökyüzlerini gez ve devam et: geceler bitmez. Sen yokken de oynamaya devam eder.",
         eyebrow="iPhone ve iPad için rahatlatıcı bir idle birleştirme oyunu",
         h1="Geceyi <em>ateşböcekleriyle</em> aydınlat.",
         lead="Yıldızlar yeryüzüne düştü. Küçük bir ışık olan Lumi onları evine götürmek için yola çıkıyor. Işıklarını "
@@ -108,17 +124,22 @@ T = {
         soon="Yakında App Store'da", cta="App Store'dan indir",
         note="iPhone ve iPad · Sen yokken de oynar · Ücretsiz",
         nav_story="Hikâye", nav_support="Destek",
-        story_kicker="10 bölüm, 1.000 gece", story_h="Her bölüm yeni bir gece gökyüzü.",
+        story_kicker="30 bölüm, bitmeyen geceler", story_h="Her bölüm yeni bir gece gökyüzü.",
         chapters=["Orman Gecesi", "Göl Kıyısı", "Lavanta Tarlası", "Kuzey Işıkları", "Deniz Feneri",
-                  "Çöl Gecesi", "Uyuyan Kasaba", "Derin Deniz", "Ay ve Gezegenler", "Samanyolu"],
+                  "Çöl Gecesi", "Uyuyan Kasaba", "Derin Deniz", "Ay ve Gezegenler", "Samanyolu",
+                  "Kiraz Bahçesi", "Mantar Ormanı", "Yağmur Ormanı", "Bambu Ormanı", "Volkan Adası", "Tropik Kumsal",
+                  "Dağ Manastırı", "Kanal Şehri", "Ateşböceği Bataklığı", "Kristal Mağaralar", "Buzullar", "Savan",
+                  "Sonbahar Ormanı", "Pirinç Terasları", "Antik Harabeler", "Uçan Adalar", "Çiçek Vadisi", "Karlı Köy",
+                  "Fener Festivali", "Kozmik Bahçe"],
         chapter_word="Bölüm",
         features=[
             ("✨", "Birleştir, daha parlak yap", "On ışık birleşip daha güçlü tek bir ışık olur. On iki ayrı ışık, her biri öncekinden daha parlak ve güzel."),
-            ("🌙", "Kartpostallarla bir hikâye", "Her on gecede Lumi düşmüş bir yıldız bulur ve hikâyene bir kartpostal eklenir: ormanda bir kulübe, bir deniz feneri, uyuyan bir kasaba, Samanyolu."),
+            ("🌙", "Kartpostallarla bir hikâye", "Her on gecede hikâyene bir kartpostal eklenir: ormanda bir kulübe, bir deniz feneri, Samanyolu, sonra kiraz bahçeleri, kristal mağaralar ve uçan adalar. 1.000. gece gökyüzünü tamamlar, yolculuk sürer."),
+            ("🌠", "Yıldız tozu", "100. geceden sonra yıldız tozu için baştan başlayabilirsin. Toz harcanmaz: bütün ışıkları kalıcı olarak hızlandırır ve oto birleştirme, daha uzun kapalı süre gibi kalıcı ödüller açar."),
             ("💤", "Sen yokken de oynar", "Oyunu kapattıktan sonra ışıkların saatlerce çalışmaya devam eder. Döndüğünde aydınlanmış geceler ve toplanacak ışıltı seni bekler."),
             ("🪨", "Cam, kaya ve sert taş", "İnce cam bir dokunuşta kırılır, iri kayalar dayanır. Duvarlara kendin dokun ya da basılı tutup her şeyi hızlandır."),
-            ("⭐", "Beceriler ve güçlendirmeler", "Her ışığın seviyesini yükselt, 5, 20 ve 40. seviyede bir beceri seç, bütün ışıklarını birden güçlendir."),
-            ("🎧", "Sakin oyun", "Yumuşak lo-fi müzik, hafif cam sesleri, seni kovalayan zamanlayıcı yok." + (" Reklam yalnız bir ödül için izlemeyi seçtiğinde oynar." if STORE else "")),
+            ("⭐", "Beceriler ve güçlendirmeler", "Her ışığın seviyesini yükselt; 5, 10, 20, 30 ve 45. seviyede üç seçenekten bir beceri seç: sıçrama, altın vuruş, rüzgâr payı, ustalık ve dahası."),
+            ("🎧", "Sakin oyun", "Yumuşak chillhop müzik, hafif taş ve cam sesleri, seni kovalayan zamanlayıcı yok. 9 dilde oynanır." + (" Reklam yalnız bir ödül için izlemeyi seçtiğinde oynar." if STORE else "")),
         ],
         support_h="Destek",
         contact="Bir hata, bir fikir ya da bir soru mu var? {mail} adresine yaz. Her mesajı okuyoruz.",
@@ -138,6 +159,15 @@ T = {
              "olasılığını kutuyu açmadan önce açıkça listeler."),
             ("İlerlemem yeni telefonuma geçer mi?",
              "Evet. Oyun kendi iCloud'unda bir yedek tutar." + (" Satın almalar Glowfly Plus ekranındaki Satın alımları geri yükle ile geri gelir." if STORE else "")),
+            ("Oyunun sonu var mı?",
+             "Hayır. Hikâye 1.000. gecede finaline ulaşır, sonra yolculuk yeni bölümlerle sürer ve geceler hiç bitmez. Yıldız "
+             "tozuyla istediğin zaman baştan başlayıp daha güçlü dönebilirsin."),
+            ("Yıldız tozu nedir?",
+             "100. geceden sonra baştan başlayabilirsin: gece, ışıltı ve seviyeler sıfırlanır, geldiğin geceye göre yıldız tozu "
+             "kazanırsın. Toz harcanmaz; ışıklarını kalıcı olarak hızlandırır ve kalıcı ödüller açar. Hikâye albümün, elmasların "
+             "ve Atölye geliştirmelerin kalır."),
+            ("Glowfly hangi dillerde?",
+             "İngilizce, Türkçe, Almanca, Fransızca, İspanyolca, İtalyanca, Brezilya Portekizcesi, Japonca ve Korece."),
             ("Çocuklar için uygun mu?",
              ("Glowfly'da şiddet, sohbet ve hesap yoktur. Uygulama içi satın almalar Apple Hesabın ve Ekran Süresi ayarlarınla korunur." if STORE else "Glowfly'da şiddet, sohbet, hesap, reklam ve uygulama içi satın alma yoktur.")),
         ],
@@ -163,7 +193,7 @@ def page(t):
     i, lang = t["img"], t["lang"]
     mail = '<a href="mailto:hyapps@outlook.com?subject=Glowfly">hyapps@outlook.com</a>'
     cards = "".join(f'<figure><img src="{i}ch{n + 1}.jpg" alt="{html.escape(t["chapters"][n])}, Glowfly" width="600" height="900" loading="lazy">'
-                    f'<figcaption>{t["chapter_word"]} {n + 1}<b>{html.escape(t["chapters"][n])}</b></figcaption></figure>' for n in range(10))
+                    f'<figcaption>{t["chapter_word"]} {n + 1}<b>{html.escape(t["chapters"][n])}</b></figcaption></figure>' for n in range(len(t["chapters"])))
     feats = "".join(f'<div class="feat"><span class="em" aria-hidden="true">{e}</span><h3>{html.escape(h)}</h3><p>{html.escape(p)}</p></div>'
                     for e, h, p in t["features"])
     faq = "".join(f"<details><summary>{html.escape(q)}</summary><p>{html.escape(a)}</p></details>" for q, a in t["faq"])
@@ -174,7 +204,9 @@ def page(t):
         "alternateName": "Glowfly", "operatingSystem": "iOS 18 or later", "applicationCategory": "GameApplication",
         "applicationSubCategory": "Idle game, merge game, casual game", "genre": ["Idle", "Merge", "Casual"],
         "description": t["desc"], "url": canonical, "inLanguage": lang, "image": "https://hyapps.app/glowfly/img/icon.png",
-        "screenshot": [f"https://hyapps.app/glowfly/img/ch{n}.jpg" for n in (1, 5, 8, 10)],
+        "screenshot": [f"https://hyapps.app/glowfly/img/ch{n}.jpg" for n in (1, 5, 10, 20, 30)],
+        "softwareVersion": VERSION, "datePublished": "2026-11-09", "contentRating": "4+",
+        "availableLanguage": ["en", "tr", "de", "fr", "es", "it", "pt-BR", "ja", "ko"],
         "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
         "gamePlatform": ["iPhone", "iPad"], "playMode": "SinglePlayer", "numberOfPlayers": {"@type": "QuantitativeValue", "value": 1},
         "keywords": ("idle game, merge game, relaxing game, offline progress, idle merge, fireflies, night sky, casual game"

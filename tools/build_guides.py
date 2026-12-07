@@ -76,8 +76,8 @@ APPS = {
                     name={"en": "Glowfly", "tr": "Glowfly"}, home={"en": "/glowfly/", "tr": "/glowfly/tr/"},
                     og={"en": "/assets/og/glowfly-en.jpg", "tr": "/assets/og/glowfly-tr.jpg"},
                     cta_h={"en": "Light up the night, one firefly at a time", "tr": "Geceyi ateşböcekleriyle aydınlat"},
-                    cta_p={"en": "Glowfly: a relaxing idle merge game for iPhone and iPad. 10 chapters, 1,000 nights, and it plays while you're away. Free to play.",
-                           "tr": "Glowfly: iPhone ve iPad için rahatlatıcı bir idle birleştirme oyunu. 10 bölüm, 1.000 gece; sen yokken de oynar. Ücretsiz."}),
+                    cta_p={"en": "Glowfly: a relaxing idle merge game for iPhone and iPad. 30 chapters, nights that never end, and it plays while you're away. Free to play.",
+                           "tr": "Glowfly: iPhone ve iPad için rahatlatıcı bir idle birleştirme oyunu. 30 bölüm, bitmeyen geceler; sen yokken de oynar. Ücretsiz."}),
 }
 
 
@@ -1199,11 +1199,11 @@ def build_glowfly_guides():
             [("Lights that bounce", "Each light flies in a straight line, bounces off the walls and breaks the glass and rock it hits. Every broken piece reveals a little more of the night landscape underneath."),
              ("Ten become one", "Collect ten lights of the same kind and merge them into one brighter, stronger light. There are twelve kinds of light, from a soft spark to the brightest star."),
              ("A night at a time", "When every wall is broken, the whole landscape lights up and the next night begins. Every ten nights a fallen star is found and a postcard joins your story."),
-             ("A story to the end", "Ten chapters, from a forest cabin to a lighthouse, a desert, a sleeping town, the deep sea, the planets and the Milky Way. Night 1,000 completes the sky.")] if en else
+             ("A story, then a journey without end", "Ten story chapters, from a forest cabin to a lighthouse, a desert, a sleeping town, the deep sea, the planets and the Milky Way. Night 1,000 completes the sky; twenty more chapters follow, from cherry gardens to floating islands, and the nights never run out. From night 100, star dust lets you start over and come back faster.")] if en else
             [("Seken ışıklar", "Her ışık düz bir çizgide uçar, duvarlardan seker ve çarptığı camı ve kayayı kırar. Kırılan her parça alttaki gece manzarasından biraz daha gösterir."),
              ("On ışık, bir ışık", "Aynı türden on ışık topla ve onları daha parlak, daha güçlü tek bir ışıkta birleştir. Yumuşak bir kıvılcımdan en parlak yıldıza kadar on iki ayrı ışık var."),
              ("Gece gece", "Bütün duvarlar kırılınca manzaranın tamamı aydınlanır ve sıradaki gece başlar. Her on gecede düşmüş bir yıldız bulunur ve hikâyene bir kartpostal eklenir."),
-             ("Sonuna kadar bir hikâye", "Ormandaki bir kulübeden deniz fenerine, çöle, uyuyan bir kasabaya, derin denize, gezegenlere ve Samanyolu'na on bölüm. 1.000. gece gökyüzünü tamamlar.")]))
+             ("Bir hikâye, sonra bitmeyen bir yolculuk", "Ormandaki bir kulübeden deniz fenerine, çöle, uyuyan bir kasabaya, derin denize, gezegenlere ve Samanyolu'na on hikâye bölümü. 1.000. gece gökyüzünü tamamlar; ardından kiraz bahçelerinden uçan adalara yirmi bölüm daha gelir ve geceler hiç bitmez. 100. geceden sonra yıldız tozuyla baştan başlayıp daha hızlı dönebilirsin.")]))
         body += steps("Why it stays relaxing" if en else "Neden rahatlatıcı kalır", (
             ["It plays while you're away: your lights keep working for hours after you close the game, and you come back to nights already cleared.",
              "No ad ever plays on its own. Some rewards can be earned by choosing to watch a short video, and that's all.",
@@ -1286,20 +1286,20 @@ def build_glowfly_guides():
                  ("Add lights to the lowest card", "The + is always on your lowest light. Once three kinds of light are open, each press adds five at once."),
                  ("Merge at ten", "When a card shows 10/10, merge: ten lights become one of the next kind, which is far stronger. Three kinds of light are in play at a time."),
                  ("Level up, too", "The ▲ button raises a light's level and every copy of it gets stronger. When adding lights gets expensive, levels are often the better deal."),
-                 ("Pick skills at levels 5, 20 and 40", "Each light has three skill slots. A glowing slot is waiting for you to choose: more power, more light earned, faster flight or stronger hits on hard rock."),
+                 ("Pick skills at levels 5, 10, 20, 30 and 45", "Each light has five skill slots, and each pick offers three skills: more power, more light earned, splash hits, golden hits, a tailwind after every break and more. A glowing slot is waiting for you to choose."),
                  ("Nothing is wasted", "When a fourth kind of light opens, the lowest one fades away, but a quarter of its levels passes on to the light above it."),
                  ("Tap and hold", "Tap a wall to hit it yourself, or hold the speed button to make everything faster. Glass breaks in one hit; big rocks take many."),
-                 ("Use Power boosts for big walls", "A Power boost makes every light hit harder (and their trails flicker with flames). Light boosts double what you earn."),
+                 ("Start over for star dust", "From night 100 you can start over for star dust. Dust is never spent: every bit makes your lights faster for good, and milestones unlock lasting rewards like auto merge. Start over when progress feels slow."),
                  ("Before bed, Deep Sleep", "The lights keep working for 4 hours after you leave. Deep Sleep adds more, so start it before a long break."),
                  ("Open boxes and daily gifts", "Star Boxes drop now and then and at every chapter end; the game shows exactly what each can contain. Claim the daily gift every day for boosts and gems.")] if en else
                 [("Sık sık topla", "Kazandığın ışıltı üstteki Topla düğmesinde bekler. Hiçbir şey kaybolmaz ama toplanmamış ışıltı harcanamaz; alışverişten önce topla."),
                  ("Işığı en alttaki karta ekle", "+ her zaman en alttaki ışığındadır. Üç ışık açıldıktan sonra her basış beş ışığı birden ekler."),
                  ("10'da birleştir", "Bir kart 10/10 olunca birleştir: on ışık, çok daha güçlü bir sonraki ışık olur. Aynı anda üç ışık oyundadır."),
                  ("Seviye de yükselt", "▲ düğmesi ışığın seviyesini yükseltir, o ışığın bütün kopyaları güçlenir. Işık eklemek pahalılaşınca seviye çoğu zaman daha kârlıdır."),
-                 ("5, 20 ve 40. seviyede beceri seç", "Her ışığın üç beceri yuvası var. Parlayan yuva seçim bekliyor: daha çok güç, daha çok ışıltı, daha hızlı uçuş ya da sert kayaya daha güçlü vuruş."),
+                 ("5, 10, 20, 30 ve 45. seviyede beceri seç", "Her ışığın beş beceri yuvası var ve her seçimde üç beceri sunulur: daha çok güç, daha çok ışıltı, sıçrayan vuruş, altın vuruş, her kırılıştan sonra rüzgâr payı ve dahası. Parlayan yuva seçim bekliyor."),
                  ("Hiçbir şey boşa gitmez", "Dördüncü ışık açılınca en alttaki ışık solar, ama seviyelerinin dörtte biri bir üstteki ışığa geçer."),
                  ("Dokun ve basılı tut", "Bir duvara dokunarak kendin vur ya da her şeyi hızlandırmak için Hızlandır'a basılı tut. Cam tek vuruşta kırılır, iri kayalar çok vuruş ister."),
-                 ("Büyük duvarlara Güç takviyesi", "Güç takviyesi bütün ışıkların daha sert vurmasını sağlar (izlerinden alevler yükselir). Işıltı takviyeleri kazancını ikiye katlar."),
+                 ("Yıldız tozu için baştan başla", "100. geceden sonra yıldız tozu için baştan başlayabilirsin. Toz harcanmaz: her parçası ışıklarını kalıcı olarak hızlandırır, eşikler oto birleştirme gibi kalıcı ödüller açar. İlerleme yavaşladığında baştan başla."),
                  ("Yatmadan önce Derin uyku", "Ayrıldıktan sonra ışıklar 4 saat çalışır. Derin uyku bu süreyi uzatır; uzun bir aradan önce başlat."),
                  ("Kutuları ve günlük hediyeyi aç", "Yıldız kutuları ara sıra ve her bölüm sonunda düşer; oyun her birinden neler çıkabileceğini açıkça gösterir. Takviye ve elmas için günlük hediyeyi her gün al.")])
         for i, (h, p) in enumerate(tips):
@@ -1581,7 +1581,7 @@ EXTRA = [
                        ("What Glowfly changes", [
                            "In Glowfly the balls are fireflies of light and the blocks are glass, rock and hard stone over a hand-drawn "
                            "night landscape. Ten identical lights merge into one brighter light, twelve kinds in all. Every ten nights "
-                           "Lumi finds a fallen star and a postcard joins the story, across 10 chapters and 1,000 nights.",
+                           "a postcard joins the story: 30 chapters, and the nights never end.",
                            "Lights keep working for hours after you close the game, ads play only when you choose one for a reward, "
                            "and the music is soft lo-fi."]),
                        ("Tips for any idle brick breaker", {"list": [
@@ -1612,7 +1612,7 @@ EXTRA = [
                        ("Glowfly neyi değiştiriyor", [
                            "Glowfly'da toplar ışık böcekleri, bloklar ise elle çizilmiş bir gece manzarasının üstündeki cam, kaya ve sert "
                            "taştır. On aynı ışık birleşip daha parlak bir ışık olur; toplam on iki tür. Her on gecede bir Lumi düşen bir "
-                           "yıldız bulur ve hikâyeye bir kartpostal eklenir: 10 bölüm, 1.000 gece.",
+                           "yıldız bulur ve hikâyeye bir kartpostal eklenir: 30 bölüm ve bitmeyen geceler.",
                            "Oyunu kapattıktan sonra ışıklar saatlerce çalışmaya devam eder, reklam yalnız ödül için sen seçersen oynar, "
                            "müzik yumuşak lo-fi."]),
                        ("Her idle tuğla kırma oyunu için ipuçları", {"list": [
@@ -1869,8 +1869,9 @@ ALT = [
                            "Progress keeps going while the game is closed."]}),
                        ("What Glowfly adds", {"list": [
                            "Merging: ten identical lights become one brighter light, twelve kinds in all.",
-                           "Skills at levels 5, 20 and 40 for each light.",
-                           "A story told in postcards: Lumi brings fallen stars home across 10 chapters and 1,000 nights.",
+                           "Five skill slots per light (levels 5, 10, 20, 30, 45), three choices each.",
+                           "Star dust: start over from night 100 and come back faster for good.",
+                           "A story told in postcards across 30 chapters, and nights that never end.",
                            "Hand-drawn night landscapes and soft lo-fi music.",
                            "No forced ads: an ad plays only if you choose one for a reward."]}),
                    ],
@@ -1891,8 +1892,9 @@ ALT = [
                            "Oyun kapalıyken de ilerleme sürer."]}),
                        ("Glowfly'ın kattıkları", {"list": [
                            "Birleştirme: on aynı ışık daha parlak tek bir ışık olur; toplam on iki tür.",
-                           "Her ışık için 5, 20 ve 40. seviyelerde beceri seçimi.",
-                           "Kartpostallarla anlatılan hikâye: Lumi düşen yıldızları eve getirir; 10 bölüm, 1.000 gece.",
+                           "Her ışık için beş beceri yuvası (5, 10, 20, 30, 45. seviye), her seçimde üç seçenek.",
+                           "Yıldız tozu: 100. geceden sonra baştan başla, kalıcı olarak daha hızlı dön.",
+                           "30 bölüm boyunca kartpostallarla anlatılan hikâye ve bitmeyen geceler.",
                            "Elle çizilmiş gece manzaraları ve yumuşak lo-fi müzik.",
                            "Zorla reklam yok: reklam yalnız ödül için sen seçersen oynar."]}),
                    ],

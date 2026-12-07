@@ -77,3 +77,9 @@ kalan iki isim sayfası 98–99). Bing'de toplam ~327; gönderilmeyen yalnız gi
 ## Site dışı (Hakan)
 - [ ] AlternativeTo, Product Hunt, ilgili Reddit toplulukları (önce yorumlarla karma biriktir; haftalık self-promotion
       başlıkları), basın kitiyle küçük bloglar.
+
+### Glowfly 1.5 2026-12-07
+Tanıtım (EN/TR): 30 bölüm kartı (11–30 FLUX sahneleri `img/ch11…30.jpg`), "30 chapters, nights without end", yıldız tozu
+özelliği, 5 beceri yuvası, 9 dil, chillhop; SSS'ye "oyun bitiyor mu / yıldız tozu / diller"; şemaya `softwareVersion` (VERSION),
+`availableLanguage`, `datePublished`. Yeni ikon (`img/icon.png`) + OG görselleri; rehberler, basın, llms.txt "1,000 nights"tan
+arındı. Sayfalar 1.5'i anlatıyor (1.5 yayına girmeden yayınlandı, Hakan istedi).

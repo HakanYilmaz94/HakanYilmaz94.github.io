@@ -134,15 +134,16 @@ A: Pyramid Craft has no violence, no chat, no account, no ads and no in-app purc
 - Title: Glowfly: Idle Brick Breaker · A relaxing idle game of fireflies, light and night skies (iPhone & iPad)
 - Platform: iOS 18 or later
 
-Glowfly is a relaxing idle merge game for iPhone and iPad. Fireflies of light bounce through the dark, break glass walls and reveal a hand-drawn night landscape. Merge ten lights into a brighter one, find the fallen stars across 10 chapters and 1,000 nights. It keeps playing while you're away.
+Glowfly is a relaxing idle merge game for iPhone and iPad. Fireflies of light bounce through the dark, break glass walls and reveal a night landscape. Merge ten lights into a brighter one, travel through 30 chapters of night skies and keep going: the nights never end. It keeps playing while you're away.
 
 Features:
 - Merge into brighter light: Ten lights merge into one stronger light. Twelve kinds of light, each brighter and more beautiful than the last.
-- A story told in postcards: Every ten nights Lumi finds a fallen star and a postcard joins your story: a cabin in the woods, a lighthouse, a sleeping town, the Milky Way.
+- A story told in postcards: Every ten nights a postcard joins your story: a cabin in the woods, a lighthouse, the Milky Way, then cherry gardens, crystal caves and floating islands. Night 1,000 completes the sky, and the journey goes on.
+- Star dust: From night 100 you can start over for star dust. Dust is never spent: it makes every light faster for good and unlocks lasting rewards, like auto merge and a longer offline time.
 - Plays while you're away: Your lights keep working for hours after you close the game. Come back to nights cleared and light to collect.
 - Glass, rock and hard stone: Thin glass shatters at a touch, big rocks take a beating. Tap the walls yourself or hold to speed everything up.
-- Skills and upgrades: Level up each light, pick a skill at levels 5, 20 and 40, and strengthen all your lights at once.
-- Calm by design: Soft lo-fi music, gentle glass sounds and no timers chasing you. Ads only ever play when you choose to watch one for a reward.
+- Skills and upgrades: Level up each light and pick a skill at levels 5, 10, 20, 30 and 45 from three choices: splash, golden hits, tailwind, mastery and more.
+- Calm by design: A soft chillhop soundtrack, gentle stone and glass sounds and no timers chasing you. Play in 9 languages. Ads only ever play when you choose to watch one for a reward.
 
 Questions and answers:
 
@@ -160,6 +161,15 @@ A: Boxes drop from the sky now and then and at every chapter end. The game lists
 
 Q: Will my progress move to my new phone?
 A: Yes. The game keeps a backup in your own iCloud. Purchases come back with Restore Purchases on the Glowfly Plus screen.
+
+Q: Does the game end?
+A: No. The story reaches its finale on night 1,000, then the journey continues through new chapters, and the nights never run out. Star dust lets you start over whenever you like and come back stronger.
+
+Q: What is star dust?
+A: From night 100 you can start over: your night, light and levels reset, and you earn star dust for how far you got. Dust is never spent. It makes your lights faster for good and unlocks lasting rewards. Your story album, gems and Workshop upgrades stay.
+
+Q: Which languages does Glowfly speak?
+A: English, Turkish, German, French, Spanish, Italian, Brazilian Portuguese, Japanese and Korean.
 
 Q: Is it suitable for children?
 A: Glowfly has no violence, no chat and no account. In-app purchases are protected by your Apple Account and Screen Time settings.
