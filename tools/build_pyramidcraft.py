@@ -313,8 +313,7 @@ PRIVACY_V11 = {
     "en": dict(
         h="Privacy Policy", date=f"{NAME} · Effective with version 1.1",
         sections=[
-            (None, "Pyramid Craft is a building game you can play offline. It needs no account and does not track you across "
-                   "other companies' apps or websites. From version 1.1 it shows ads, offers optional purchases and counts "
+            (None, "Pyramid Craft is a building game you can play offline. It needs no account. From version 1.1 it shows ads, offers optional purchases and counts "
                    "anonymous statistics. This page explains, in plain words, what is collected, why, and by whom."),
             ("No account", "You do not need an account to play. We never ask for your name, e-mail address, contacts or precise location."),
             ("Stored on your device and in your iCloud", "Your progress and settings are stored on your device. If iCloud is on, "
@@ -322,10 +321,15 @@ PRIVACY_V11 = {
              "this data; it is handled by Apple under <a href=\"https://www.apple.com/legal/privacy/\">Apple's privacy policy</a>."),
             ("Ads (Google AdMob)", "The game shows a full-screen ad about every ten minutes of play, at a pause (never with the full game)."
              " Ads come from Google AdMob, which may process your device's IP address (for a rough location), "
-             "device and app information and how ads are viewed, to show and measure ads and prevent fraud. The game does not use "
-             "the advertising identifier (IDFA) and never shows the tracking prompt. In the EEA, the UK and Switzerland, Google's "
-             "consent form asks first, and ads are limited to what you allow. See "
+             "device and app information and how ads are viewed, to show and measure ads and prevent fraud. In the EEA, the UK and "
+             "Switzerland, Google's consent form asks first, and ads are limited to what you allow. See "
              "<a href=\"https://policies.google.com/technologies/partner-sites\">how Google uses information from apps</a>."),
+            ("Tracking permission (App Tracking Transparency)", "From version 1.1, before ads start, the game shows Apple's "
+             "\"Allow to track\" prompt once. If you allow it, Google AdMob may use your device's advertising identifier (IDFA) "
+             "to show ads that are more relevant to you and to measure them. If you ask the app not to track, the IDFA is not "
+             "shared and you still see ads, just less personalized ones. The game works the same either way. You can change "
+             "your answer at any time in the iOS Settings app → Privacy & Security → Tracking. We never use the IDFA ourselves "
+             "and never combine it with other data."),
             ("Anonymous statistics (Google Firebase Analytics)", "On copies installed from the App Store, the game counts how it is "
              "played: tutorial steps, layers and monuments finished, buildings and skills chosen, workers hired, when the shop is "
              "opened and purchases started or finished, and ads shown. These events are not linked to your identity, contain no "
@@ -350,8 +354,7 @@ PRIVACY_V11 = {
     "tr": dict(
         h="Gizlilik Politikası", date="Pyramid Craft: Piramit Yapma · 1.1 sürümüyle yürürlükte",
         sections=[
-            (None, "Pyramid Craft internetsiz oynanabilen bir inşa oyunudur. Hesap gerektirmez ve seni başka şirketlerin uygulama ve "
-                   "sitelerinde izlemez. 1.1 sürümünden itibaren reklam gösterir, isteğe bağlı satın almalar sunar ve anonim "
+            (None, "Pyramid Craft internetsiz oynanabilen bir inşa oyunudur. Hesap gerektirmez. 1.1 sürümünden itibaren reklam gösterir, isteğe bağlı satın almalar sunar ve anonim "
                    "istatistik sayar. Bu sayfa neyin, neden ve kim tarafından toplandığını sade bir dille anlatır."),
             ("Hesap yok", "Oynamak için hesap gerekmez. Adını, e-posta adresini, kişilerini ya da tam konumunu hiçbir zaman istemeyiz."),
             ("Cihazında ve iCloud'unda saklananlar", "İlerlemen ve ayarların cihazında saklanır. iCloud açıksa oyun ilerlemenin bir "
@@ -360,9 +363,15 @@ PRIVACY_V11 = {
             ("Reklamlar (Google AdMob)", "Oyun yaklaşık her on dakikalık oyunda bir, bir mola anında tam ekran reklam gösterir "
              "(tam sürümde hiç göstermez). Reklamlar Google AdMob'dan gelir; Google reklamı göstermek, ölçmek "
              "ve sahtekârlığı önlemek için cihazının IP adresini (kaba konum için), cihaz ve uygulama bilgisini ve reklamın nasıl "
-             "görüntülendiğini işleyebilir. Oyun reklam kimliğini (IDFA) kullanmaz ve izleme izni sormaz. AB, İngiltere ve "
+             "görüntülendiğini işleyebilir. AB, İngiltere ve "
              "İsviçre'de önce Google'ın onay formu çıkar; reklamlar verdiğin izinle sınırlıdır. Ayrıntı: "
              "<a href=\"https://policies.google.com/technologies/partner-sites?hl=tr\">Google uygulamalardan gelen bilgileri nasıl kullanır</a>."),
+            ("İzleme izni (App Tracking Transparency)", "1.1 sürümünden itibaren oyun, reklamlar başlamadan önce Apple'ın "
+             "\"İzlemeye izin ver\" penceresini bir kez gösterir. İzin verirsen Google AdMob, sana daha ilgili reklamlar göstermek "
+             "ve onları ölçmek için cihazının reklam kimliğini (IDFA) kullanabilir. Uygulamadan izlememesini istersen IDFA "
+             "paylaşılmaz; reklam yine görürsün, yalnız daha az kişiselleştirilmiş olur. Oyun iki durumda da aynı çalışır. "
+             "Cevabını istediğin zaman iOS Ayarlar → Gizlilik ve Güvenlik → İzleme'den değiştirebilirsin. IDFA'yı kendimiz "
+             "hiç kullanmayız ve başka verilerle birleştirmeyiz."),
             ("Anonim istatistikler (Google Firebase Analytics)", "App Store'dan kurulan kopyalarda oyun nasıl oynandığını sayar: "
              "öğretici adımları, biten katman ve anıtlar, seçilen yapılar ve yetenekler, işe alınan işçiler, mağazanın açılması, "
              "başlayan ya da biten satın almalar ve gösterilen reklamlar. Bu olaylar kimliğine bağlanmaz, kişisel bilgi içermez ve "
@@ -424,7 +433,7 @@ def privacy():
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Pyramid Craft Privacy Policy · Gizlilik Politikası</title>
-  <meta name="description" content="{'Pyramid Craft privacy policy: no account, no tracking; ads (AdMob), purchases and anonymous statistics explained.' if PRIVACY_VERSION == '1.1' else 'Pyramid Craft privacy policy: no account, no data collected, no ads, no tracking.'}">
+  <meta name="description" content="{'Pyramid Craft privacy policy: no account; ads (AdMob), the tracking prompt, purchases and anonymous statistics explained.' if PRIVACY_VERSION == '1.1' else 'Pyramid Craft privacy policy: no account, no data collected, no ads, no tracking.'}">
   <link rel="canonical" href="https://hyapps.app/pyramidcraft/privacy.html">
   <link rel="icon" href="/pyramidcraft/img/icon.png">
   <link rel="stylesheet" href="/pyramidcraft/pyramidcraft.css">
