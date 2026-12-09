@@ -304,7 +304,7 @@ PRIVACY = {
 
 # The 1.1 policy (ads, purchases, anonymous statistics). Ready since 2026-11-21; set PRIVACY_VERSION = "1.1" and rebuild
 # when 1.1 goes to review (not before: 1.0 collects nothing). Piramit/Plans/gizlilik-1.1.md has the rest of the list.
-PRIVACY_VERSION = "1.0"   # also switches the page's "no ads, no purchases" lines (see V11_TEXT)
+PRIVACY_VERSION = "1.1"   # also switches the page's "no ads, no purchases" lines (see V11_TEXT)
 # Preview without publishing: python3 -I tools/build_pyramidcraft.py --preview <dir> (writes only <dir>/privacy.html, 1.1)
 PREVIEW = sys.argv[sys.argv.index("--preview") + 1] if "--preview" in sys.argv else None
 if PREVIEW: PRIVACY_VERSION = "1.1"

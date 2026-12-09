@@ -106,7 +106,7 @@ Features:
 Questions and answers:
 
 Q: Is Pyramid Craft free?
-A: Yes. It is free to play, with no ads and no in-app purchases.
+A: Yes. The whole Mudbrick Tomb is free. The full game, a one-time purchase, opens the other monuments and removes ads; Deluxe adds every companion; gold for more workers is optional. Without it, a short ad may show at a break, at most about once every ten minutes, never in the middle of an action.
 
 Q: Does it need the internet?
 A: No. The whole game plays offline. Game Center leaderboards update when you are online.
@@ -124,7 +124,7 @@ Q: Will my progress move to my new phone?
 A: Yes. The game keeps a backup in your own iCloud. Sign in with the same Apple Account and iCloud on the new phone.
 
 Q: Is it suitable for children?
-A: Pyramid Craft has no violence, no chat, no account, no ads and no in-app purchases.
+A: Pyramid Craft has no violence, no chat and no account. It has optional purchases and occasional ads at breaks, which Screen Time can limit.
 
 
 ## Glowfly
