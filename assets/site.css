@@ -67,7 +67,7 @@ summary { cursor: pointer; font-weight: 600; }
 details p { margin: 8px 0 0; }
 
 /* Studio home */
-.studio-hero { position: relative; overflow: hidden; color: #fbf4e6; text-align: center; padding: 110px 16px 120px;
+.studio-hero { position: relative; overflow: hidden; color: #fbf4e6; text-align: center; padding: 64px 16px 96px;
                background: radial-gradient(120% 90% at 50% 0%, #3d2660 0%, #24163a 60%, #170d27 100%); }
 .studio-hero .blobs { position: absolute; inset: 0; filter: blur(70px); opacity: .45; pointer-events: none; }
 .studio-hero .blobs i { position: absolute; width: 36vmax; height: 36vmax; border-radius: 50%; animation: drift 20s ease-in-out infinite alternate; }
@@ -80,18 +80,15 @@ details p { margin: 8px 0 0; }
 .studio-hero h1 { font-size: clamp(40px, 7vw, 76px); max-width: 860px; margin: 0 auto; }
 .studio-hero h1 em { font-style: italic; background: linear-gradient(180deg, #ffe7a3, #e2a92a); -webkit-background-clip: text; background-clip: text; color: transparent; }
 .studio-hero p { font-size: clamp(18px, 2.2vw, 21px); color: rgba(251, 244, 230, .75); max-width: 600px; margin: 22px auto 0; }
-.studio-apps { max-width: 980px; margin: -70px auto 0; padding: 0 16px 40px; position: relative; display: grid;
-               grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+.studio-apps { max-width: 1240px; margin: -70px auto 0; padding: 0 16px 40px; position: relative; display: grid;
+               grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 20px; }
 .app-tile { display: block; text-decoration: none; color: var(--ink); background: var(--card); border: 1px solid var(--border);
-            border-radius: 28px; padding: 28px; box-shadow: 0 24px 60px rgba(36, 22, 58, .18); transition: transform .25s, box-shadow .25s; }
+            border-radius: 28px; padding: 24px; box-shadow: 0 24px 60px rgba(36, 22, 58, .18); transition: transform .25s, box-shadow .25s; }
 .app-tile:hover { transform: translateY(-4px); box-shadow: 0 30px 70px rgba(36, 22, 58, .26); }
 .app-tile img { width: 88px; height: 88px; border-radius: 20px; margin-bottom: 18px; box-shadow: 0 10px 24px rgba(36, 22, 58, .2); }
 .app-tile h3 { font-size: 26px; margin-bottom: 6px; }
 .app-tile p { color: var(--muted); margin: 0 0 14px; font-size: 16px; }
 .app-tile .go { color: var(--gold); font-weight: 600; font-size: 15px; }
-.principles { max-width: 980px; margin: 0 auto; padding: 50px 16px 80px; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 28px; }
-.principles h3 { font-size: 22px; margin-bottom: 6px; }
-.principles p { color: var(--muted); font-size: 16px; margin: 0; }
 .studio-foot { text-align: center; padding: 30px 16px 50px; color: var(--muted); font-size: 14px; border-top: 1px solid var(--border); }
 .studio-foot a { margin: 0 10px; }
 @media (prefers-reduced-motion: reduce) { .studio-hero .blobs i { animation: none; } .app-tile { transition: none; } }
@@ -100,3 +97,4 @@ details p { margin: 8px 0 0; }
 .studio-hero .lang a { font-size: 13px; font-weight: 700; letter-spacing: .04em; padding: 4px 11px; border-radius: 999px;
                        color: rgba(251,244,230,.8); text-decoration: none; }
 .studio-hero .lang a.on { background: #fbf4e6; color: #24163a; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
