@@ -26,6 +26,10 @@ def live(app):
 
 # (builder, App Store id, name, page en, page tr, icon, screenshots folder, facts en, facts tr)
 APPS = [
+    ("petshopboss", "6846612245", "Pet Shop Boss: Store Tycoon", "/petshopboss/", "/petshopboss/tr/", "/petshopboss/img/icon.png",
+     ["/petshopboss/img/shot1.jpg"],
+     "3D pet shop store game for iPhone: carry delivery boxes, stock shelves, set prices, scan and take card or cash at the checkout, hire staff, expand with a warehouse, car park, escalator and upper floor, decorate and paint. Game Center leaderboards, iCloud save, plays offline. Free to play with optional rewarded ads and purchases.",
+     "iPhone için 3D evcil hayvan dükkânı oyunu: teslimat kolilerini taşı, raf diz, fiyat belirle, kasada tara ve kart ya da nakit al, eleman al, depo, otopark, yürüyen merdiven ve üst katla büyüt, dekore et ve boya. Game Center sıralamaları, iCloud kaydı, internetsiz oynanır. Ücretsiz; isteğe bağlı ödüllü reklamlar ve satın almalar."),
     ("piecefully", "6840491994", "Jigsaw Puzzle Art: Piecefully", "/piecefully/", "/piecefully/tr/", "/piecefully/img/icon.png",
      ["/piecefully/img/en-shards.jpg", "/piecefully/img/en-photos.jpg"],
      "Relaxing jigsaw puzzle game for iPhone and iPad: 200 realistic pictures of world wonders, landmarks and nature break like glass into 4 to 48 uneven pieces. 8 chapters, gentle twists, gallery replays, plays offline. Free with ads.",

@@ -3,6 +3,52 @@
 > HY Apps is an independent studio (one developer) making calm apps and games for iPhone and iPad: full-screen ads are rare
 > and wait for a break, no tracking without permission, no accounts. Contact: hyapps@outlook.com. Short index: https://hyapps.app/llms.txt
 
+## Pet Shop Boss: Store Tycoon
+
+- Page: https://hyapps.app/petshopboss/
+- Privacy policy: https://hyapps.app/petshopboss/privacy.html
+- Title: Pet Shop Boss: Store Tycoon, a 3D Pet Shop Game for iPhone
+- Platform: iOS 18 or later
+
+Pet Shop Boss: run your own pet shop in 3D. Carry boxes, stock shelves, set prices, work the checkout, hire staff and expand.
+
+Features:
+- Hands-on shop work: Order stock, carry the boxes from the delivery area, shelve the items one by one and keep the shelves full.
+- Set your own prices: Charge more and customers may walk away; charge less and you sell faster. Find the price that works against the market.
+- A real checkout: Scan the items, take card or cash and give the right change. Quick service keeps the queue moving.
+- Hire and expand: Hire cashiers, shelf stockers and porters. Add a warehouse, a car park, an escalator and an upper floor.
+- Decorate and paint: Place furniture, posters and planters, and paint the shop in your own colours.
+- Gems and cosmetics: Spend gems on outfits, pets and neon signs for your shop. Optional purchases never block the way.
+- Leaderboards and iCloud: Compare your level, days run and money earned on Game Center, and keep your shop safe in iCloud.
+- Plays offline: No account and no connection needed to run the shop. Progress happens while you play.
+
+Questions and answers:
+
+Q: When is it out?
+A: Pet Shop Boss is not on the App Store yet. This page will show the download button when it is.
+
+Q: Is it free?
+A: It will be free to play. Optional rewarded video ads give bonuses, and a few full-screen ads appear at quiet moments. Optional purchases (No Ads, a Starter Pack, gems and cash packs) remove ads or speed things up; you never have to pay to play.
+
+Q: Does it work offline?
+A: Yes. You do not need an account or a connection to run your shop. Ads, Game Center and iCloud need a connection.
+
+Q: Does the shop earn while the app is closed?
+A: No. Your shop runs while you play it; nothing is lost or earned while the app is closed.
+
+Q: Will my shop move to a new device?
+A: Yes. The save is also kept in your own iCloud and comes back when you sign in with the same Apple Account.
+
+Q: Does it work on iPad?
+A: It is built for iPhone.
+
+Q: What data does it collect?
+A: No account and no personal details. Optional ads can use Apple's tracking permission, and anonymous statistics and crash reports help us fix problems. Everything is in the privacy policy.
+
+Q: Is it suitable for children?
+A: It has no chat and no violence. It is not directed at children under 13, and purchases follow Apple's Ask to Buy and Screen Time limits.
+
+
 ## Jigsaw Puzzle Art: Piecefully
 
 - Page: https://hyapps.app/piecefully/

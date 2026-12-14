@@ -1,7 +1,7 @@
 {
 "/": {
-"hash": "580230feab2f04b9",
-"modified": "2026-12-09",
+"hash": "dc91d13d32c5a960",
+"modified": "2026-12-14",
 "published": "2026-10-11"
 },
 "/besmele/": {
@@ -1449,6 +1449,21 @@
 "modified": "2026-11-21",
 "published": "2026-11-21"
 },
+"/petshopboss/": {
+"hash": "3f3294816ef3e1ad",
+"modified": "2026-12-14",
+"published": "2026-12-14"
+},
+"/petshopboss/privacy.html": {
+"hash": "b5047d68cfe9cc19",
+"modified": "2026-12-14",
+"published": "2026-12-14"
+},
+"/petshopboss/tr/": {
+"hash": "0048a4b8c190e160",
+"modified": "2026-12-14",
+"published": "2026-12-14"
+},
 "/piecefully/": {
 "hash": "f81564872ed3df25",
 "modified": "2026-12-01",
@@ -1505,8 +1520,8 @@
 "published": "2026-11-30"
 },
 "/press/": {
-"hash": "4b299e6b4bc0bf10",
-"modified": "2026-12-07",
+"hash": "760c25d133830397",
+"modified": "2026-12-14",
 "published": "2026-11-21"
 },
 "/pyramidcraft/": {
@@ -1620,13 +1635,13 @@
 "published": "2026-10-29"
 },
 "/tr/": {
-"hash": "8bcc52c07da370ce",
-"modified": "2026-12-09",
+"hash": "e49a60104059ab0f",
+"modified": "2026-12-14",
 "published": "2026-10-20"
 },
 "/tr/press/": {
-"hash": "4abe71494a7d489a",
-"modified": "2026-12-07",
+"hash": "fecca96824e6d636",
+"modified": "2026-12-14",
 "published": "2026-11-21"
 }
 }
