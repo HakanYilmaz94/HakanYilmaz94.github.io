@@ -16,7 +16,7 @@ ANALYTICS = ("<!-- Cloudflare Web Analytics --><script type='module' src='https:
 NAME = "Pet Shop Boss: Store Tycoon"
 SHORT = "Pet Shop Boss"
 MAIL = '<a href="mailto:hyapps@outlook.com?subject=Pet%20Shop%20Boss">hyapps@outlook.com</a>'
-LIVE = False
+LIVE = True
 APP_ID = "6846612245"
 VERSION = "1.0"
 
@@ -307,7 +307,7 @@ def page(t):
         "@context": "https://schema.org", "@type": ["VideoGame", "MobileApplication"], "name": NAME,
         "alternateName": [SHORT], "operatingSystem": "iOS 18 or later",
         "applicationCategory": "GameApplication", "applicationSubCategory": "Simulation", "genre": ["Simulation", "Casual", "Arcade"],
-        "description": t["desc"], "url": canonical, "inLanguage": lang, "availableLanguage": ["en"], "softwareVersion": VERSION,
+        "description": t["desc"], "url": canonical, "inLanguage": lang, "availableLanguage": ["en", "tr", "de", "fr", "es", "it", "pt-BR", "ru", "ja", "ko", "zh-Hans", "zh-Hant", "nl", "sv", "da", "nb", "fi", "pl", "id", "th", "vi", "ar", "he"], "softwareVersion": VERSION,
         "image": "https://hyapps.app/petshopboss/img/icon.png",
         "screenshot": ["https://hyapps.app/petshopboss/img/shot1.jpg"],
         "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
