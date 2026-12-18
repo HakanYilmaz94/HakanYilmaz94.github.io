@@ -3482,6 +3482,123 @@ PS_NEW = [
 ]
 EXTRA += PS_NEW
 
+def _ps(path_en, path_tr, t_en, t_tr, d_en, d_tr, i_en, i_tr, s_en, s_tr, q_en, q_tr):
+    return dict(app="petshopboss", key=path_en.strip("/"), langs={
+        "en": dict(path=path_en, title=t_en, desc=d_en, intro=[i_en], sections=s_en, faq=q_en),
+        "tr": dict(path=path_tr, title=t_tr, desc=d_tr, intro=[i_tr], sections=s_tr, faq=q_tr)})
+
+PS_MORE = [
+    _ps("/petshopboss/cashier-game-iphone/", "/petshopboss/tr/kasiyer-oyunu-iphone/",
+        "A Cashier Game for iPhone: Scan, Take Payment, Give Change",
+        "iPhone İçin Kasiyer Oyunu: Tara, Ödemeyi Al, Para Üstü Ver",
+        "A cashier game for iPhone where you scan items, take card or cash and give change, inside your own 3D pet shop. Offline, free to play.",
+        "Ürün tarayıp kart ya da nakit alıp para üstü verdiğin bir iPhone kasiyer oyunu: kendi 3D evcil hayvan dükkânında. İnternetsiz, ücretsiz.",
+        "Many shop games sell items for you automatically. In Pet Shop Boss the checkout is a small game of its own: you do the till work, and it gets faster as the shop grows.",
+        "Birçok dükkân oyunu ürünleri senin yerine otomatik satar. Pet Shop Boss'ta kasa başlı başına küçük bir oyundur: kasa işini sen yaparsın ve dükkân büyüdükçe hızlanır.",
+        [("How the checkout works", {"list": [
+            "Customers carry their goods to the till and line up.",
+            "Scan each item to add it to the bill.",
+            "The customer pays by card or by cash.",
+            "For cash, give the right change.",
+            "Quick, correct service keeps the queue short and customers patient."]}),
+         ("Beyond the till", [
+            "Between customers you stock shelves, set prices and plan the next order. Later you hire cashiers, shelf stockers and porters so the shop runs while you handle what matters most.",
+            "It plays offline with no account, and the shop only runs while you play it."])],
+        [("Nasıl çalışır", {"list": [
+            "Müşteriler ürünlerini kasaya taşır ve sıraya girer.",
+            "Her ürünü tarayarak faturaya ekle.",
+            "Müşteri kartla ya da nakit öder.",
+            "Nakitte para üstünü doğru ver.",
+            "Hızlı ve doğru hizmet kuyruğu kısa, müşteriyi sabırlı tutar."]}),
+         ("Kasanın ötesi", [
+            "Müşteriler arasında raf dizer, fiyat koyar, sonraki siparişi planlarsın. Sonra kasiyer, raf görevlisi ve taşıyıcı tutarsın; dükkân işlerken sen en önemli işe bakarsın.",
+            "Hesapsız ve internetsiz oynanır; dükkân yalnız sen oynarken işler."])],
+        [("Is there a cashier game for iPhone with real change-giving?", "Yes. In Pet Shop Boss you scan the items, take card or cash and give the right change."),
+         ("Can I hire a cashier?", "Yes, you can hire cashiers, shelf stockers and porters as the shop grows.")],
+        [("Para üstü verdiğim bir iPhone kasiyer oyunu var mı?", "Evet. Pet Shop Boss'ta ürünleri tarar, kart ya da nakit alır ve para üstünü doğru verirsin."),
+         ("Kasiyer tutabilir miyim?", "Evet. Dükkân büyüdükçe kasiyer, raf görevlisi ve taşıyıcı tutabilirsin.")]),
+    _ps("/petshopboss/pet-shop-games-iphone/", "/petshopboss/tr/evcil-hayvan-dukkani-oyunlari/",
+        "Pet Shop Games for iPhone: Tycoon, Care and Decorating Compared",
+        "iPhone İçin Evcil Hayvan Dükkânı Oyunları: Tycoon, Bakım ve Dekorasyon",
+        "Pet shop games for iPhone come in three kinds: pet care, decorating and shop tycoon. What each offers, and where Pet Shop Boss fits.",
+        "iPhone'daki evcil hayvan dükkânı oyunları üç türdür: hayvan bakımı, dekorasyon ve dükkân tycoon'u. Her birinin sunduğu ve Pet Shop Boss'un yeri.",
+        "Search for pet shop games and you get three different kinds. Knowing which you want saves a lot of downloads.",
+        "Evcil hayvan dükkânı oyunu ararsan üç farklı tür çıkar. Hangisini istediğini bilmek çok indirme tasarrufu sağlar.",
+        [("The three kinds", {"list": [
+            "Pet care games: you feed, wash and play with animals. The focus is the pets.",
+            "Decorating games: you design rooms and shops. The focus is the look.",
+            "Shop tycoon games: you run the business, with stock, prices, customers and staff. The focus is the work."]}),
+         ("Where Pet Shop Boss fits", [
+            "Pet Shop Boss is a shop tycoon in a pet shop setting, our own game. You carry boxes, stock shelves, set prices, work the checkout, hire staff and expand; you can also decorate, paint the shop and buy outfits, pets and neon signs with gems. It is not a pet care game, so do not expect to feed or train animals.",
+            "It plays offline with no account, and is free to play."])],
+        [("Üç tür", {"list": [
+            "Hayvan bakımı oyunları: hayvanları besler, yıkar, onlarla oynarsın. Odak hayvanlardır.",
+            "Dekorasyon oyunları: oda ve dükkân tasarlarsın. Odak görünümdür.",
+            "Dükkân tycoon oyunları: stok, fiyat, müşteri ve elemanla işi yönetirsin. Odak iştir."]}),
+         ("Pet Shop Boss nerede duruyor", [
+            "Pet Shop Boss, evcil hayvan dükkânı temalı bir dükkân tycoon'u ve bizim kendi oyunumuz. Koli taşır, raf dizer, fiyat koyar, kasada çalışır, eleman tutar ve genişletirsin; ayrıca dekore eder, dükkânı boyar, elmasla kıyafet, evcil hayvan ve neon tabela alırsın. Hayvan bakımı oyunu değildir, yani hayvan beslemek ya da eğitmek yok.",
+            "Hesapsız ve internetsiz oynanır, ücretsizdir."])],
+        [("Is Pet Shop Boss a pet care game?", "No. It is a shop tycoon set in a pet shop: stock, prices, customers and staff. Pets appear as cosmetics you can buy with gems."),
+         ("Can I decorate the pet shop?", "Yes. Place furniture, posters and planters and paint the shop in your own colours.")],
+        [("Pet Shop Boss bir hayvan bakımı oyunu mu?", "Hayır. Evcil hayvan dükkânı temalı bir dükkân tycoon'u: stok, fiyat, müşteri ve eleman. Evcil hayvanlar elmasla alınan kozmetik olarak görünür."),
+         ("Dükkânı dekore edebilir miyim?", "Evet. Mobilya, poster ve çiçeklik yerleştirip dükkânı kendi renklerine boyayabilirsin.")]),
+    _ps("/petshopboss/supermarket-simulator-alternative-iphone/", "/petshopboss/tr/market-simulatoru-alternatifi-iphone/",
+        "A Supermarket Simulator Alternative for iPhone: Hands-On Shop Work",
+        "iPhone İçin Market Simülatörü Alternatifi: Elle Dükkân İşi",
+        "Looking for a supermarket simulator on iPhone? Pet Shop Boss gives the same hands-on loop of stocking, pricing and checkout in a pet shop.",
+        "iPhone'da market simülatörü mü arıyorsun? Pet Shop Boss aynı elle yapılan döngüyü (stok, fiyat, kasa) evcil hayvan dükkânında sunar.",
+        "Supermarket simulators are best known on PC and consoles. If you want that stock-price-checkout loop in short sessions on your phone, here is what to look for and what Pet Shop Boss offers.",
+        "Market simülatörleri en çok PC ve konsolda bilinir. Aynı stok-fiyat-kasa döngüsünü telefonda kısa oturumlarla istiyorsan nelere bakmalı ve Pet Shop Boss ne sunuyor.",
+        [("What carries over to the phone", {"list": [
+            "Ordering stock and carrying the boxes in yourself.",
+            "Shelving items one at a time.",
+            "Setting your own prices against the market.",
+            "Working the checkout and giving change.",
+            "Hiring staff and expanding the building."]}),
+         ("What is different", [
+            "Pet Shop Boss is an arcade-style 3D game in portrait, built for short sessions, not a full realistic simulation. It sells pet supplies rather than groceries, and the shop only runs while you play. It is free to play and works offline with no account."])],
+        [("Telefona geçenler", {"list": [
+            "Stok sipariş etmek ve kolileri kendin taşımak.",
+            "Ürünleri tek tek dizmek.",
+            "Kendi fiyatını piyasaya göre koymak.",
+            "Kasada çalışıp para üstü vermek.",
+            "Eleman tutmak ve binayı genişletmek."]}),
+         ("Farklı olanlar", [
+            "Pet Shop Boss dikey oynanan, kısa oturumlar için yapılmış arcade tarzı bir 3D oyundur; tam gerçekçi bir simülasyon değildir. Market ürünü değil evcil hayvan ürünleri satar ve dükkân yalnız sen oynarken işler. Ücretsizdir, hesapsız ve internetsiz çalışır."])],
+        [("Is there a supermarket simulator for iPhone?", "Pet Shop Boss is a hands-on shop simulator for iPhone with stocking, pricing and a real checkout, set in a pet shop."),
+         ("Is it as realistic as the PC games?", "No. It is arcade-style and built for short sessions on a phone.")],
+        [("iPhone için market simülatörü var mı?", "Pet Shop Boss, iPhone için stok, fiyat ve gerçek kasa içeren, evcil hayvan dükkânında geçen elle oynanan bir dükkân simülatörüdür."),
+         ("PC oyunları kadar gerçekçi mi?", "Hayır. Arcade tarzıdır ve telefonda kısa oturumlar için yapılmıştır.")]),
+    _ps("/petshopboss/offline-tycoon-games-iphone/", "/petshopboss/tr/internetsiz-tycoon-oyunlari-iphone/",
+        "Offline Tycoon Games for iPhone: No Account, No Timers",
+        "iPhone İçin İnternetsiz Tycoon Oyunları: Hesapsız, Zamanlayıcısız",
+        "Offline tycoon games for iPhone: what to check (account, timers, ads) and how Pet Shop Boss runs a shop with no account or connection.",
+        "iPhone için internetsiz tycoon oyunları: nelere bakmalı (hesap, zamanlayıcı, reklam) ve Pet Shop Boss dükkânı hesapsız, bağlantısız nasıl işletir.",
+        "Plenty of tycoon games say offline but still want a connection to start, to save or to show ads. A short checklist, and how Pet Shop Boss handles each point.",
+        "Birçok tycoon oyunu internetsiz der ama başlamak, kaydetmek ya da reklam göstermek için bağlantı ister. Kısa bir liste ve Pet Shop Boss'un her madde için yaptığı.",
+        [("Checklist", {"list": [
+            "No account to start: Pet Shop Boss needs none.",
+            "Saves on the device, with optional iCloud: yes, the shop is also kept in your own iCloud.",
+            "No clock pressure: the shop runs only while you play, so nothing is lost while the app is closed.",
+            "Ads only where needed: rewarded videos are optional; Game Center and iCloud are the other parts that need a connection.",
+            "Optional purchases: they speed things up and never block the way."]}),
+         ("Good for", [
+            "Planes, commutes and spotty connections. Everything but ads, Game Center and iCloud works without a connection."])],
+        [("Liste", {"list": [
+            "Başlamak için hesap yok: Pet Shop Boss hiçbir hesap istemez.",
+            "Cihazda kayıt, isteğe bağlı iCloud: evet, dükkân ayrıca kendi iCloud'unda tutulur.",
+            "Saat baskısı yok: dükkân yalnız sen oynarken işler, uygulama kapalıyken bir şey kaybetmezsin.",
+            "Reklam yalnız gerektiğinde: ödüllü videolar isteğe bağlıdır; bağlantı isteyen diğer kısımlar Game Center ve iCloud.",
+            "İsteğe bağlı satın almalar: işleri hızlandırır, yolu kapatmaz."]}),
+         ("Şunlar için iyi", [
+            "Uçak, yolculuk ve zayıf bağlantı. Reklamlar, Game Center ve iCloud dışında her şey bağlantısız çalışır."])],
+        [("Can I play Pet Shop Boss without internet?", "Yes. You need no account and no connection to run the shop; ads, Game Center and iCloud need one."),
+         ("Does it have timers?", "No. The shop only runs while you play it.")],
+        [("Pet Shop Boss'u internetsiz oynayabilir miyim?", "Evet. Dükkânı yönetmek için hesap ya da bağlantı gerekmez; reklamlar, Game Center ve iCloud bağlantı ister."),
+         ("Zamanlayıcı var mı?", "Hayır. Dükkân yalnız sen oynarken işler.")]),
+]
+EXTRA += PS_MORE
+
 EXTRA_RELATED = {  # existing guides of each app, shown under the new pages
     "brickhaven": {lang: [(BG[lang][k][1].split(":")[0], BG[lang][k][0]) for k in ("cozy", "tips", "buildings", "design")] for lang in ("en", "tr")},
     "glowfly": {lang: [(GG[lang][k][1].split(":")[0], GG[lang][k][0]) for k in ("idle", "offline", "tips")] for lang in ("en", "tr")},

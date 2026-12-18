@@ -206,7 +206,10 @@ T = {
                ("Serve", "Customers queue at the checkout: scan, take payment, give change."),
                ("Grow", "Level up, unlock licences, hire staff and expand the building.")],
         guides_h="Guides", guides=[("Pet Shop Boss FAQ", "/petshopboss/faq/"), ("Beginner's guide: 10 tips", "/petshopboss/beginners-guide/"),
-                                   ("Shop simulator games: how to choose", "/petshopboss/best-shop-simulator-games-iphone/")],
+                                   ("Shop simulator games: how to choose", "/petshopboss/best-shop-simulator-games-iphone/"),
+                                   ("A cashier game for iPhone", "/petshopboss/cashier-game-iphone/"), ("Pet shop games for iPhone", "/petshopboss/pet-shop-games-iphone/"),
+                                   ("A supermarket simulator alternative", "/petshopboss/supermarket-simulator-alternative-iphone/"),
+                                   ("Offline tycoon games", "/petshopboss/offline-tycoon-games-iphone/")],
         support_h="Support",
         contact="A bug, an idea or a question? Write to us at {mail}. Please include your device model and iOS version. We read every message.",
         faq=[
@@ -260,7 +263,10 @@ T = {
                ("Karşıla", "Müşteriler kasada sıraya girer: tara, ödemeyi al, para üstü ver."),
                ("Büyü", "Seviye atla, ruhsat aç, eleman al, binayı genişlet.")],
         guides_h="Rehberler", guides=[("Pet Shop Boss SSS", "/petshopboss/tr/sss/"), ("Başlangıç rehberi: 10 ipucu", "/petshopboss/tr/baslangic-rehberi/"),
-                                      ("Dükkân simülasyonu oyunları: nasıl seçilir", "/petshopboss/tr/en-iyi-market-simulasyonu-oyunlari/")],
+                                      ("Dükkân simülasyonu oyunları: nasıl seçilir", "/petshopboss/tr/en-iyi-market-simulasyonu-oyunlari/"),
+                                      ("iPhone kasiyer oyunu", "/petshopboss/tr/kasiyer-oyunu-iphone/"), ("Evcil hayvan dükkânı oyunları", "/petshopboss/tr/evcil-hayvan-dukkani-oyunlari/"),
+                                      ("Market simülatörü alternatifi", "/petshopboss/tr/market-simulatoru-alternatifi-iphone/"),
+                                      ("İnternetsiz tycoon oyunları", "/petshopboss/tr/internetsiz-tycoon-oyunlari-iphone/")],
         support_h="Destek",
         contact="Bir hata, bir fikir ya da bir soru mu var? {mail} adresine yaz. Lütfen cihaz modelini ve iOS sürümünü de ekle. Her mesajı okuyoruz.",
         faq=[
