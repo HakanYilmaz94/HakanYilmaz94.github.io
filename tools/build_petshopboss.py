@@ -205,12 +205,13 @@ T = {
                ("Price", "Pick a price for each product; customers decide if it is fair."),
                ("Serve", "Customers queue at the checkout: scan, take payment, give change."),
                ("Grow", "Level up, unlock licences, hire staff and expand the building.")],
-        guides_h="More", guides=[],
+        guides_h="Guides", guides=[("Pet Shop Boss FAQ", "/petshopboss/faq/"), ("Beginner's guide: 10 tips", "/petshopboss/beginners-guide/"),
+                                   ("Shop simulator games: how to choose", "/petshopboss/best-shop-simulator-games-iphone/")],
         support_h="Support",
         contact="A bug, an idea or a question? Write to us at {mail}. Please include your device model and iOS version. We read every message.",
         faq=[
-            ("When is it out?", "Pet Shop Boss is not on the App Store yet. This page will show the download button when it is."),
-            ("Is it free?", "It will be free to play. Optional rewarded video ads give bonuses, and a few full-screen ads "
+            ("Where can I get it?", "Pet Shop Boss: Store Tycoon is on the App Store for iPhone (iOS 18 or later)."),
+            ("Is it free?", "It is free to play. Optional rewarded video ads give bonuses, and a few full-screen ads "
              "appear at quiet moments. Optional purchases (No Ads, a Starter Pack, gems and cash packs) remove ads or speed "
              "things up; you never have to pay to play."),
             ("Does it work offline?", "Yes. You do not need an account or a connection to run your shop. Ads, Game Center and "
@@ -258,12 +259,13 @@ T = {
                ("Fiyatla", "Her ürüne bir fiyat seç; adil olup olmadığına müşteri karar verir."),
                ("Karşıla", "Müşteriler kasada sıraya girer: tara, ödemeyi al, para üstü ver."),
                ("Büyü", "Seviye atla, ruhsat aç, eleman al, binayı genişlet.")],
-        guides_h="Daha fazla", guides=[],
+        guides_h="Rehberler", guides=[("Pet Shop Boss SSS", "/petshopboss/tr/sss/"), ("Başlangıç rehberi: 10 ipucu", "/petshopboss/tr/baslangic-rehberi/"),
+                                      ("Dükkân simülasyonu oyunları: nasıl seçilir", "/petshopboss/tr/en-iyi-market-simulasyonu-oyunlari/")],
         support_h="Destek",
         contact="Bir hata, bir fikir ya da bir soru mu var? {mail} adresine yaz. Lütfen cihaz modelini ve iOS sürümünü de ekle. Her mesajı okuyoruz.",
         faq=[
-            ("Ne zaman çıkıyor?", "Pet Shop Boss henüz App Store'da değil. Çıkınca bu sayfada indirme düğmesi görünecek."),
-            ("Ücretsiz mi?", "Ücretsiz oynanacak. İsteğe bağlı ödüllü video reklamlar bonus verir, sakin anlarda birkaç tam ekran "
+            ("Nereden indiririm?", "Pet Shop Boss: Store Tycoon iPhone için App Store'da (iOS 18 ve sonrası)."),
+            ("Ücretsiz mi?", "Ücretsiz oynanır. İsteğe bağlı ödüllü video reklamlar bonus verir, sakin anlarda birkaç tam ekran "
              "reklam görünür. İsteğe bağlı satın almalar (Reklamsız, Başlangıç Paketi, elmas ve para paketleri) reklamları "
              "kaldırır ya da işleri hızlandırır; oynamak için hiçbir zaman ödeme yapman gerekmez."),
             ("İnternetsiz oynanır mı?", "Evet. Dükkânı yönetmek için hesap ya da bağlantı gerekmez. Reklamlar, Game Center ve "
@@ -381,6 +383,11 @@ def page(t):
     <p class="kicker">{e(t["day_kicker"])}</p>
     <h2>{e(t["day_h"])}</h2>
     <div class="twists">{steps}</div>
+  </section>
+
+  <section class="support" id="guides">
+    <h2>{e(t["guides_h"])}</h2>
+    <div class="guides-links">{"".join(f'<a href="{h}">{e(l)} →</a>' for l, h in t["guides"])}</div>
   </section>
 
   <section class="support" id="support">

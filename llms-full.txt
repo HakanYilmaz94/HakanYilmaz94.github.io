@@ -24,11 +24,11 @@ Features:
 
 Questions and answers:
 
-Q: When is it out?
-A: Pet Shop Boss is not on the App Store yet. This page will show the download button when it is.
+Q: Where can I get it?
+A: Pet Shop Boss: Store Tycoon is on the App Store for iPhone (iOS 18 or later).
 
 Q: Is it free?
-A: It will be free to play. Optional rewarded video ads give bonuses, and a few full-screen ads appear at quiet moments. Optional purchases (No Ads, a Starter Pack, gems and cash packs) remove ads or speed things up; you never have to pay to play.
+A: It is free to play. Optional rewarded video ads give bonuses, and a few full-screen ads appear at quiet moments. Optional purchases (No Ads, a Starter Pack, gems and cash packs) remove ads or speed things up; you never have to pay to play.
 
 Q: Does it work offline?
 A: Yes. You do not need an account or a connection to run your shop. Ads, Game Center and iCloud need a connection.
@@ -47,6 +47,48 @@ A: No account and no personal details. Optional ads can use Apple's tracking per
 
 Q: Is it suitable for children?
 A: It has no chat and no violence. It is not directed at children under 13, and purchases follow Apple's Ask to Buy and Screen Time limits.
+
+Q: Is Pet Shop Boss free?
+A: Yes. You can download it and play without paying. Optional rewarded videos give bonuses, a few full-screen ads appear at quiet moments, and optional purchases (No Ads, a Starter Pack, gems and cash packs) remove ads or speed things up. You never have to pay to play.
+
+Q: What kind of game is it?
+A: A 3D pet shop store tycoon. Unlike a menu-only idle game, you walk around your own shop: carrying boxes, stocking shelves one item at a time and working the checkout yourself, then hiring staff to take over the jobs.
+
+Q: How do I remove ads?
+A: Buy No Ads (or the Starter Pack, which includes it) in the shop. It stops the full-screen ads; rewarded videos stay available if you want their bonuses. Restore Purchases brings it back on a new device.
+
+Q: Does it work without internet?
+A: Yes. You need no account and no connection to run your shop. Ads, Game Center and iCloud need a connection.
+
+Q: How does the checkout work?
+A: Customers line up at the till. You scan each item, take card or cash and, for cash, give the right change. Quick service keeps the queue short and customers patient.
+
+Q: How do prices work?
+A: You set a price for each product. Customers compare it with the market: a fair price sells well, a high price makes some of them walk away, and a low price sells faster but earns less per item.
+
+Q: Can I hire staff?
+A: Yes. You can hire cashiers, shelf stockers and porters at the information desk, paying with cash and later with gems. Staff take over the jobs you did by hand so you can focus on growing the shop.
+
+Q: How do I expand the shop?
+A: Earn XP to level up and unlock licences and new floor tiles, then add shelves, a warehouse, a car park (more and more patient customers), an escalator and an upper floor.
+
+Q: Can I decorate it?
+A: Yes. Place furniture, posters and planters, and paint the shop in your own colours. Gems buy outfits, pets and neon signs.
+
+Q: Will my shop move to a new phone?
+A: Yes. The save is also kept in your own iCloud and comes back when you sign in with the same Apple Account.
+
+Q: Are there leaderboards?
+A: Yes. Game Center ranks your level, days run and money earned against other players.
+
+Q: Which languages does it support?
+A: 23: English, Turkish, German, French, Spanish, Italian, Portuguese (Brazil), Dutch, Swedish, Danish, Norwegian, Finnish, Polish, Russian, Japanese, Korean, Chinese (Simplified and Traditional), Indonesian, Thai, Vietnamese, Arabic and Hebrew. It follows your iPhone language.
+
+Q: Does it track me?
+A: There is no account and nothing is linked to your name. Optional ads can ask for Apple's tracking permission, and anonymous statistics and crash reports help us fix problems. The privacy policy explains everything.
+
+Q: How do I contact you?
+A: Write to hyapps@outlook.com. The developer reads and answers every message.
 
 
 ## Jigsaw Puzzle Art: Piecefully
