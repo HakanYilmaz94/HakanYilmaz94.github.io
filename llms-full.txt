@@ -214,6 +214,42 @@ A: Yes. The game keeps a backup in your own iCloud. Sign in with the same Apple 
 Q: Is it suitable for children?
 A: Pyramid Craft has no violence, no chat and no account. It has optional purchases and occasional ads at breaks, which Screen Time can limit.
 
+Q: Does it have ads?
+A: Without the full game, a short ad may show at a break, at most about once every ten minutes and never in the middle of an action. The full game removes them.
+
+Q: What does the full game include?
+A: It opens the Sky Stairway and the Great Pyramid and removes ads. Check the App Store page for the current price; it is a one-time purchase, not a subscription.
+
+Q: Does it work without internet?
+A: Yes. You need no account and no connection to build. Ads, Game Center (leaderboards, achievements and visiting friends) and iCloud backup need a connection.
+
+Q: How many bricks do the monuments need?
+A: 1,240 for the Mudbrick Tomb, 5,456 for the stepped Sky Stairway and 26,235 for the Great Pyramid. After that you can design a building of your own, layer by layer.
+
+Q: How do workers work?
+A: Pick workers at the market, name them and give them jobs: diggers, moulders, wheel turners and masons. Water wheels and conveyor belts later automate the mud and the moulds.
+
+Q: Can I visit friends?
+A: Yes. Walk round your Game Center friends' worlds and see what they have built.
+
+Q: I got stuck. What can I do?
+A: Jump up one brick with the Jump button. If you are boxed in by your own buildings, open Build and take one down with Remove.
+
+Q: Does it work on iPad?
+A: Yes. Pyramid Craft runs on iPhone and iPad with iOS 18 or later, in landscape.
+
+Q: Will my progress move to a new phone?
+A: Yes. The game keeps a backup in your own iCloud. Sign in with the same Apple Account on the new device.
+
+Q: Which languages does it support?
+A: 23: English, Turkish, German, French, Spanish, Italian, Portuguese (Brazil), Dutch, Swedish, Danish, Norwegian, Finnish, Polish, Russian, Japanese, Korean, Chinese (Simplified and Traditional), Indonesian, Thai, Vietnamese, Arabic and Hebrew.
+
+Q: Does it track me?
+A: There is no account. Before ads start, the game shows Apple's tracking prompt once; if you say no, ads are simply less personalized and the game works the same. Anonymous statistics help us fix problems. The privacy policy explains everything.
+
+Q: How do I contact you?
+A: Write to hyapps@outlook.com. The developer reads and answers every message.
+
 
 ## Glowfly
 

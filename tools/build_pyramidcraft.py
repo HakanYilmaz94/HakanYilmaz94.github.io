@@ -52,7 +52,8 @@ T = {
                ("ufo", "The monuments at sunset"), ("ustalik", "The mastery tree")],
         guides_h="Guides", guides=[("/pyramidcraft/pyramid-building-game/", "An offline pyramid building game"),
                                    ("/pyramidcraft/beginners-guide/", "Beginner's guide: 10 tips"),
-                                   ("/pyramidcraft/how-were-the-pyramids-built/", "How were the pyramids built?")],
+                                   ("/pyramidcraft/how-were-the-pyramids-built/", "How were the pyramids built?"),
+                                   ("/pyramidcraft/faq/", "Pyramid Craft FAQ"), ("/pyramidcraft/best-pyramid-building-games-iphone/", "Pyramid building games: how to choose")],
         mon_kicker="Three monuments", mon_h="From a mudbrick tomb to the Great Pyramid.",
         monuments=[("Mudbrick Tomb", "1,240 bricks"), ("Sky Stairway", "5,456 bricks, stepped"), ("The Great Pyramid", "26,235 bricks")],
         features=[
@@ -98,7 +99,8 @@ T = {
                ("ufo", "Gün batımında anıtlar"), ("ustalik", "Ustalık ağacı")],
         guides_h="Rehberler", guides=[("/pyramidcraft/tr/piramit-yapma-oyunu/", "İnternetsiz piramit yapma oyunu"),
                                       ("/pyramidcraft/tr/baslangic-rehberi/", "Başlangıç rehberi: 10 ipucu"),
-                                      ("/pyramidcraft/tr/piramitler-nasil-yapildi/", "Piramitler nasıl yapıldı?")],
+                                      ("/pyramidcraft/tr/piramitler-nasil-yapildi/", "Piramitler nasıl yapıldı?"),
+                                      ("/pyramidcraft/tr/sss/", "Pyramid Craft SSS"), ("/pyramidcraft/tr/en-iyi-piramit-insa-oyunlari-iphone/", "Piramit inşa oyunları: nasıl seçilir")],
         mon_kicker="Üç anıt", mon_h="Kerpiç mezardan Büyük Piramit'e.",
         monuments=[("Kerpiç Mezar", "1.240 tuğla"), ("Gök Merdiveni", "5.456 tuğla, basamaklı"), ("Büyük Piramit", "26.235 tuğla")],
         features=[
@@ -152,7 +154,8 @@ def page(t):
         "description": t["desc"], "url": canonical, "inLanguage": lang, "image": "https://hyapps.app/pyramidcraft/img/icon.png",
         "screenshot": [f"https://hyapps.app/pyramidcraft/img/{lang}-{k}.jpg" for k, _ in t["shots"]],
         "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
-        "gamePlatform": ["iPhone"], "playMode": "SinglePlayer", "numberOfPlayers": {"@type": "QuantitativeValue", "value": 1},
+        "gamePlatform": ["iPhone", "iPad"], "softwareVersion": "1.1", "datePublished": "2026-12-09",
+        "availableLanguage": ["en", "tr", "de", "fr", "es", "it", "pt-BR", "ru", "ja", "ko", "zh-Hans", "zh-Hant", "nl", "sv", "da", "nb", "fi", "pl", "id", "th", "vi", "ar", "he"], "playMode": "SinglePlayer", "numberOfPlayers": {"@type": "QuantitativeValue", "value": 1},
         "keywords": ("pyramid builder, building game, offline game, ancient egypt, simulation, automation, conveyor belts"
                      if lang == "en" else "piramit oyunu, inşa oyunu, internetsiz oyun, antik mısır, simülasyon, otomasyon"),
         "isFamilyFriendly": True,
@@ -398,13 +401,13 @@ if PRIVACY_VERSION == "1.1":
     PRIVACY = PRIVACY_V11
     # 1.1 has optional purchases and a rare interstitial at a break (at most about one per ten minutes).
     V11_TEXT = {
-        "en": dict(note="iPhone · Plays offline · Free to play",
+        "en": dict(note="iPhone and iPad · Plays offline · Free to play",
                    faq={0: ("Is Pyramid Craft free?", "Yes. The whole Mudbrick Tomb is free. The full game, a one-time purchase, opens the other monuments "
                             "and removes ads; Deluxe adds every companion; gold for more workers is optional. Without it, a short "
                             "ad may show at a break, at most about once every ten minutes, never in the middle of an action."),
                         6: ("Is it suitable for children?", "Pyramid Craft has no violence, no chat and no account. It has optional "
                             "purchases and occasional ads at breaks, which Screen Time can limit.")}),
-        "tr": dict(note="iPhone · İnternetsiz oynanır · Ücretsiz",
+        "tr": dict(note="iPhone ve iPad · İnternetsiz oynanır · Ücretsiz",
                    faq={0: ("Pyramid Craft ücretsiz mi?", "Evet. Kerpiç Mezar'ın tamamı ücretsiz. Tek seferlik tam sürüm diğer anıtları "
                             "açar ve reklamları kaldırır; Deluxe bütün yol arkadaşlarını ekler; ek işçi için altın isteğe bağlıdır. Onsuz, bir molada en "
                             "fazla yaklaşık on dakikada bir kısa bir reklam çıkabilir, asla bir işin ortasında değil."),

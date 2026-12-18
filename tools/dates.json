@@ -1450,7 +1450,7 @@
 "published": "2026-11-21"
 },
 "/petshopboss/": {
-"hash": "0637367d2fb4c1f3",
+"hash": "8a86c3cead60a80e",
 "modified": "2026-12-18",
 "published": "2026-12-14"
 },
@@ -1495,7 +1495,7 @@
 "published": "2026-12-18"
 },
 "/petshopboss/tr/": {
-"hash": "c8aef4c75f8c12e7",
+"hash": "6f50c20cec4bf9e2",
 "modified": "2026-12-18",
 "published": "2026-12-14"
 },
@@ -1595,14 +1595,24 @@
 "published": "2026-11-21"
 },
 "/pyramidcraft/": {
-"hash": "b2be50d9f604ca1d",
-"modified": "2026-12-09",
+"hash": "8723d04d957ce8d0",
+"modified": "2026-12-18",
 "published": "2026-11-19"
 },
 "/pyramidcraft/beginners-guide/": {
 "hash": "83e64984fe34e693",
 "modified": "2026-11-21",
 "published": "2026-11-21"
+},
+"/pyramidcraft/best-pyramid-building-games-iphone/": {
+"hash": "083e278d02ae60bd",
+"modified": "2026-12-18",
+"published": "2026-12-18"
+},
+"/pyramidcraft/faq/": {
+"hash": "b17ff45a426d6f32",
+"modified": "2026-12-18",
+"published": "2026-12-18"
 },
 "/pyramidcraft/how-were-the-pyramids-built/": {
 "hash": "1e930dc8500483e6",
@@ -1620,14 +1630,19 @@
 "published": "2026-11-21"
 },
 "/pyramidcraft/tr/": {
-"hash": "9fb346077f53eb04",
-"modified": "2026-12-09",
+"hash": "4143bcde6542847c",
+"modified": "2026-12-18",
 "published": "2026-11-19"
 },
 "/pyramidcraft/tr/baslangic-rehberi/": {
 "hash": "58d4d0b3e4ed1807",
 "modified": "2026-11-21",
 "published": "2026-11-21"
+},
+"/pyramidcraft/tr/en-iyi-piramit-insa-oyunlari-iphone/": {
+"hash": "b0d5161eb3900c7b",
+"modified": "2026-12-18",
+"published": "2026-12-18"
 },
 "/pyramidcraft/tr/piramit-yapma-oyunu/": {
 "hash": "8261a83fad0d36f4",
@@ -1638,6 +1653,11 @@
 "hash": "3f3fd191d150ad92",
 "modified": "2026-11-21",
 "published": "2026-11-21"
+},
+"/pyramidcraft/tr/sss/": {
+"hash": "07ccb0ff92e6f616",
+"modified": "2026-12-18",
+"published": "2026-12-18"
 },
 "/quickwits/": {
 "hash": "6f1664255c8fc5f2",
