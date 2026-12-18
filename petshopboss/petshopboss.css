@@ -104,3 +104,7 @@ details p { margin: 8px 0 0; color: var(--muted); }
 .shop-shot { display: block; margin: 0 auto; width: min(260px, 70%); border-radius: 22px; border: 3px solid var(--ink); box-shadow: 6px 6px 0 rgba(58, 46, 42, .25); }
 .hero-pic { margin: 8px 0 0; }
 .hero-pic figcaption { margin-top: 10px; font-size: 14px; color: var(--muted); }
+
+.shots-grid { grid-template-columns: repeat(2, 1fr); }
+@media (min-width: 760px) { .shots-grid { grid-template-columns: repeat(3, 1fr); } }
+.shots-grid img { aspect-ratio: 46 / 100; object-fit: contain; }

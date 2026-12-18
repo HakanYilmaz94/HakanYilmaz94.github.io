@@ -20,6 +20,14 @@ LIVE = True
 APP_ID = "6846612245"
 VERSION = "1.0"
 
+SHOTS = {
+    "en": [("dukkan", "Run your shop"), ("kasa", "Serve happy customers: scan, take payment, give change"), ("depo", "Build a warehouse"),
+           ("personel", "Hire staff"), ("boya", "Decorate and paint"), ("seviye", "Level up and unlock licences")],
+    "tr": [("dukkan", "Dükkânını yönet"), ("kasa", "Mutlu müşteriler: tara, ödemeyi al, para üstü ver"), ("depo", "Depo kur"),
+           ("personel", "Eleman tut"), ("boya", "Dekore et ve boya"), ("seviye", "Seviye atla, ruhsat aç")],
+}
+SHOTS_H = {"en": "Screenshots", "tr": "Ekran görüntüleri"}
+
 PRIVACY = {
     "en": dict(h="Privacy Policy", date=f"{NAME} · Effective December 14, 2026", sections=[
         (None, "Pet Shop Boss is a 3D pet-shop store game for iPhone. It needs no account. It shows optional rewarded ads and "
@@ -317,7 +325,7 @@ def page(t):
         "applicationCategory": "GameApplication", "applicationSubCategory": "Simulation", "genre": ["Simulation", "Casual", "Arcade"],
         "description": t["desc"], "url": canonical, "inLanguage": lang, "availableLanguage": ["en", "tr", "de", "fr", "es", "it", "pt-BR", "ru", "ja", "ko", "zh-Hans", "zh-Hant", "nl", "sv", "da", "nb", "fi", "pl", "id", "th", "vi", "ar", "he"], "softwareVersion": VERSION,
         "image": "https://hyapps.app/petshopboss/img/icon.png",
-        "screenshot": ["https://hyapps.app/petshopboss/img/shot1.jpg"],
+        "screenshot": [f"https://hyapps.app/petshopboss/img/{lang}-shot-{n}.jpg" for n, _ in SHOTS[lang]],
         "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
         "gamePlatform": ["iPhone"], "playMode": "SinglePlayer", "numberOfPlayers": {"@type": "QuantitativeValue", "value": 1},
         "keywords": ("pet shop game, store tycoon, shop simulator, cashier game, arcade tycoon, offline game"
@@ -389,6 +397,11 @@ def page(t):
     <p class="kicker">{e(t["day_kicker"])}</p>
     <h2>{e(t["day_h"])}</h2>
     <div class="twists">{steps}</div>
+  </section>
+
+  <section class="shots" id="shots">
+    <h2>{e(SHOTS_H[lang])}</h2>
+    <div class="cards shots-grid">{"".join(f'<figure><img src="{i}{lang}-shot-{n}.jpg" alt="Pet Shop Boss: {e(c)}" width="460" height="1000" loading="lazy"><figcaption>{e(c)}</figcaption></figure>' for n, c in SHOTS[lang])}</div>
   </section>
 
   <section class="support" id="guides">
