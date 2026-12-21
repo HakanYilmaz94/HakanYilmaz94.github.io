@@ -93,3 +93,7 @@ llms.txt satırı, tanıtım sayfası bağlantısı. Bilgiler Steam sayfasından
 Bing 2026-12-22: 7 adres URL Submission + 9 IndexNow. **Durum:** `/pyramidcraft/` 19 Kas'tan beri "Discovered but not crawled",
 `site:hyapps.app/pyramidcraft` 0 sonuç, Backlinks boş; AI Performance (Copilot alıntıları) 28 Kas – 19 Ara toplam 1. Yani eksik olan içerik
 değil, dış bağlantı: Bing'de asıl engel bu görünüyor. AI Performance ekranı ilerlemeyi ölçmek için.
+
+### Million Lemons 2026-12-22
+"Yakında" ile eklendi (tanıtım EN/TR, gizlilik, ana sayfa, basın, llms, OG). Görseller geçici (splash render'ı). **Kalan:** mağaza ekran
+görüntüleri + gerçek ikon, SSS/karşılaştırma rehberleri, tam oyun satın alması (sayfa ve SSS'de), Bing URL Submission. Onay gelince `LIVE = True`.

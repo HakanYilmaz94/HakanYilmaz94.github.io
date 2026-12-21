@@ -3,6 +3,58 @@
 > HY Apps is an independent studio (one developer) making calm apps and games for iPhone and iPad: full-screen ads are rare
 > and wait for a break, no tracking without permission, no accounts. Contact: hyapps@outlook.com. Short index: https://hyapps.app/llms.txt
 
+## Million Lemons
+
+- Page: https://hyapps.app/millionlemons/
+- Privacy policy: https://hyapps.app/millionlemons/privacy.html
+- Title: Million Lemons: a First-Person Lemonade Stand Game for iPhone and iPad
+- Platform: iOS 18 or later
+
+A million lemons on the beach and one lemonade stand. Pick, cut, squeeze and sell, then build the machines that clear the whole pile.
+
+Features:
+- A pile that really shrinks: Every lemon you take comes off the mountain. Dig in and watch the slopes slide down.
+- Work with your own hands: Carry the lemons, cut them on the board, squeeze the juice and fill the cups in first person.
+- Customers on the beach: They queue at the counter and show how many glasses they want. Do not keep them waiting too long.
+- 36 upgrades: From a sand bucket to a loader you drive: better containers, presses, trays, soda and more.
+- Let the machines run: Conveyor belts, motor presses, a harbour crane and a boat take over the heavy work.
+- A real ending: When the last lemon is gone the beach throws a party, and you can start over to beat your time.
+- World ranking: Compare your fastest finish and the lemons you have picked on Game Center.
+- Offline, no ads: No account and no connection needed. There are no ads.
+
+Questions and answers:
+
+Q: When does it come out?
+A: Million Lemons is coming soon to the App Store for iPhone and iPad (iOS 18 or later).
+
+Q: Does it have ads?
+A: No. The game has no ads.
+
+Q: Does it work offline?
+A: Yes. Only iCloud and Game Center need a connection.
+
+Q: Does the game have an end?
+A: Yes. It ends when all 1,000,000 lemons are gone. After that you can keep strolling on the beach or start over and try to be faster.
+
+Q: Will my progress move to a new device?
+A: Yes, through your own iCloud, when you sign in with the same Apple Account.
+
+Q: My device gets warm. What can I do?
+A: Turn on Power Saving Mode in the game's settings. It limits the game to 30 frames a second, and it also turns on by itself while the device is hot.
+
+Q: How do I start over?
+A: Open the settings with the gear button and choose Start Over. Your best time is kept.
+
+Q: I cannot see my place in the ranking.
+A: Sign in to Game Center in the iOS Settings app and open the game again. The fastest finish appears after you clear the beach once.
+
+Q: Which languages does it speak?
+A: English and Turkish.
+
+Q: What data does it collect?
+A: Only anonymous usage statistics; no account and no tracking. Everything is in the privacy policy.
+
+
 ## Pet Shop Boss: Store Tycoon
 
 - Page: https://hyapps.app/petshopboss/
