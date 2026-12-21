@@ -90,3 +90,6 @@ Yeni karşılaştırma sayfası (`PC_NEW` key="similar"): `/pyramidcraft/games-l
 llms.txt satırı, tanıtım sayfası bağlantısı. Bilgiler Steam sayfasından (uygulama 5458210, yalnız Windows, Aralık 2026).
 **Oyunun mobil/Mac sürümü çıkarsa sayfayı, SSS'yi ve llms.txt'yi güncelle.** Mağaza metni/kelimelerinde bu ad kullanılmaz.
 `build_guides.py` bölümleri artık `{"table": satırlar}` ve `{"html": …}` da alır.
+Bing 2026-12-22: 7 adres URL Submission + 9 IndexNow. **Durum:** `/pyramidcraft/` 19 Kas'tan beri "Discovered but not crawled",
+`site:hyapps.app/pyramidcraft` 0 sonuç, Backlinks boş; AI Performance (Copilot alıntıları) 28 Kas – 19 Ara toplam 1. Yani eksik olan içerik
+değil, dış bağlantı: Bing'de asıl engel bu görünüyor. AI Performance ekranı ilerlemeyi ölçmek için.
