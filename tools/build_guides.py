@@ -3650,6 +3650,8 @@ PC_NEW = [
                          "There is no account. Before ads start, the game shows Apple's tracking prompt once; if you say no, ads are simply less personalized and the game works the same. Anonymous statistics help us fix problems. The privacy policy explains everything."),
                         ("Is it suitable for children?",
                          "It has no violence, no chat and no account. It has optional purchases and occasional ads at breaks, which Screen Time and Ask to Buy can limit."),
+                        ("Is there a game like How They Built the Pyramids for iPhone?",
+                         "Pyramid Craft is a similar kind of game for iPhone and iPad: first-person brick making, laying a pyramid layer by layer and automating the work. How They Built the Pyramids is a separate PC game on Steam by Pattez Games and offers online co-op; Pyramid Craft is single-player and by a different studio."),
                         ("How do I contact you?",
                          "Write to hyapps@outlook.com. The developer reads and answers every message.")]),
         "tr": dict(path="/pyramidcraft/tr/sss/",
@@ -3700,6 +3702,8 @@ PC_NEW = [
                          "Hesap yok. Reklamlar başlamadan önce oyun Apple'ın izleme penceresini bir kez gösterir; hayır dersen reklamlar yalnız daha az kişiselleştirilir, oyun aynı çalışır. Anonim istatistikler sorunları düzeltmemize yardım eder. Gizlilik politikası hepsini anlatır."),
                         ("Çocuklar için uygun mu?",
                          "Şiddet, sohbet ve hesap yok. Ekran Süresi ve Satın Alma İzni ile sınırlanabilen isteğe bağlı satın almalar ve molalarda ara sıra reklam var."),
+                        ("iPhone'da How They Built the Pyramids benzeri bir oyun var mı?",
+                         "Pyramid Craft, iPhone ve iPad için benzer türde bir oyun: birinci şahıs tuğla yapımı, katman katman piramit ve işi otomatikleştirme. How They Built the Pyramids, Pattez Games'in Steam'deki ayrı bir PC oyunu ve çevrimiçi birlikte oynanır; Pyramid Craft tek kişiliktir ve başka bir stüdyonundur."),
                         ("Size nasıl ulaşırım?",
                          "hyapps@outlook.com adresine yaz. Geliştirici her mesajı okur ve cevaplar.")]),
     }),
@@ -3754,6 +3758,97 @@ PC_NEW = [
                          "Evet. Pyramid Craft'ta şantiye büyüdükçe işçiler, su çarkları ve bantlar kazı ve kalıplamayı devralır.")]),
     }),
 ]
+PC_STEAM = "https://store.steampowered.com/app/5458210/"
+PC_NEW += [  # people who look for the PC game on a phone (2026-12-21); facts from its Steam page and the App Store
+    dict(app="pyramidcraft", key="similar", img="anit", langs={
+        "en": dict(path="/pyramidcraft/games-like-how-they-built-the-pyramids/",
+                   alt="Laying the Mudbrick Tomb in Pyramid Craft on iPhone",
+                   title="Games Like How They Built the Pyramids for iPhone and iPad",
+                   desc="How They Built the Pyramids is a Windows game on Steam. Here is what to play on iPhone and iPad instead, and how Pyramid Craft compares.",
+                   intro=["How They Built the Pyramids is a co-op building game by Pattez Games, released on Steam for Windows in November 2026. "
+                          "Its Steam page lists no iPhone, iPad, Android or Mac version (checked in December 2026).",
+                          "If you want that kind of game on a phone or tablet, the closest match we know is Pyramid Craft: Brick Builder. It is our own game, "
+                          "so read this as a comparison by its developer. It is a separate game by a different studio: not a port, and not connected to Pattez Games."],
+                   sections=[("The two games side by side", {"table": [
+                       ["", "How They Built the Pyramids", "Pyramid Craft: Brick Builder"],
+                       ["Made by", "Pattez Games", "HY Apps"],
+                       ["Plays on", "Windows PC (Steam)", "iPhone and iPad, iOS 18 or later (App Store)"],
+                       ["Players", "1 to 8, online co-op", "Single-player; you can visit Game Center friends' worlds"],
+                       ["Core loop", "Make bricks from Nile clay, get them up the pyramid, automate", "Dig Nile mud, mould and sun-dry bricks, lay them by hand, automate"],
+                       ["What you build", "One giant pyramid of 23,426 blocks in 26 layers, then monuments", "Three monuments of 1,240, 5,456 and 26,235 bricks, then a building of your own design"],
+                       ["Helpers", "Shabti you hire, machines", "Workers with jobs, water wheels, conveyor belts, ramps, a hand cart"],
+                       ["Mood", "Chaotic and silly with friends", "Calm, no timers"],
+                       ["Offline", "Has a single-player mode", "Yes, with no account"],
+                       ["Price model", "Paid game", "Free to start; one-time purchase for the other monuments"]]}),
+                       ("Pick the PC game if", {"list": [
+                           "You have a Windows PC and want to play together with friends in the same world.",
+                           "You enjoy physics chaos: throwing bricks and launching each other."]}),
+                       ("Pick Pyramid Craft if", {"list": [
+                           "You want to build a pyramid brick by brick in first person on an iPhone or iPad.",
+                           "You like going from hand work to an automated site, at your own pace and without a connection.",
+                           "You want to design your own building once the pyramids are done."]}),
+                       ("Other ancient Egypt games on iPhone", {"list": [
+                           "Egypt: Old Kingdom: a turn from building to strategy. You develop Memphis, manage resources and neighbours and raise the Great Pyramids; plays offline.",
+                           "Tiny Pharaoh: Pixel Strategy: a small real-time strategy game where you build a town and work towards pyramids and the Sphinx.",
+                           "Brickhaven: Cozy Brick Builder: also ours. No Egypt here, but the same hands-on brick laying in a seaside town."]}),
+                       ("Where to find them", {"html": f'<p>The PC game: <a href="{PC_STEAM}" rel="noopener">How They Built the Pyramids on Steam</a>. '
+                           'The iPhone and iPad game: <a href="/pyramidcraft/">Pyramid Craft</a>.</p>'}),
+                       ],
+                   faq=[("Is How They Built the Pyramids on iPhone or iPad?",
+                         "Its Steam page lists Windows only, and we know of no iPhone or iPad version as of December 2026. A similar game on the App Store is Pyramid Craft: Brick Builder, made by a different studio."),
+                        ("What is the closest game to How They Built the Pyramids on mobile?",
+                         "On iPhone and iPad, Pyramid Craft: Brick Builder has a very similar loop: first-person brick making by the Nile, laying a pyramid layer by layer, then workers, water wheels and conveyor belts. It is single-player. We make it, so we are not neutral."),
+                        ("Is Pyramid Craft made by the same developer?",
+                         "No. Pyramid Craft is by HY Apps, How They Built the Pyramids is by Pattez Games. The two are not connected."),
+                        ("Can I play Pyramid Craft in co-op?",
+                         "No. You build alone, with hired workers, and can visit your Game Center friends' worlds. For real co-op, choose the PC game."),
+                        ("Is Pyramid Craft on Android?",
+                         "No. It is for iPhone and iPad only.")]),
+        "tr": dict(path="/pyramidcraft/tr/how-they-built-the-pyramids-benzeri-oyunlar/",
+                   alt="Pyramid Craft'ta Kerpiç Mezar'ı örmek (iPhone)",
+                   title="How They Built the Pyramids Benzeri Oyunlar (iPhone ve iPad)",
+                   desc="How They Built the Pyramids, Steam'de bir Windows oyunu. iPhone ve iPad'de yerine ne oynanır, Pyramid Craft ile farkları neler?",
+                   intro=["How They Built the Pyramids, Pattez Games'in Kasım 2026'da Steam'de Windows için çıkardığı, arkadaşlarla oynanan bir piramit yapma oyunu. "
+                          "Steam sayfasında iPhone, iPad, Android ya da Mac sürümü görünmüyor (Aralık 2026'da bakıldı).",
+                          "Bu tarz bir oyunu telefonda ya da tablette arıyorsan bildiğimiz en yakın seçenek Pyramid Craft: Brick Builder. Bu bizim kendi oyunumuz, "
+                          "yani karşılaştırmayı geliştiricisinden okuyorsun. Başka bir stüdyonun ayrı bir oyunu: o oyunun mobil sürümü değil ve Pattez Games ile bağlantısı yok."],
+                   sections=[("İki oyun yan yana", {"table": [
+                       ["", "How They Built the Pyramids", "Pyramid Craft: Brick Builder"],
+                       ["Yapan", "Pattez Games", "HY Apps"],
+                       ["Nerede oynanır", "Windows PC (Steam)", "iPhone ve iPad, iOS 18 ve üstü (App Store)"],
+                       ["Oyuncu sayısı", "1–8 kişi, çevrimiçi birlikte", "Tek kişilik; Game Center arkadaşlarının dünyasını gezebilirsin"],
+                       ["Oynanış", "Nil kilinden tuğla yap, piramide çıkar, otomatikleştir", "Nil çamurunu kaz, tuğlayı kalıpla ve güneşte kurut, elle ör, otomatikleştir"],
+                       ["Ne inşa edilir", "26 katmanlı, 23.426 blokluk dev bir piramit, sonra anıtlar", "1.240, 5.456 ve 26.235 tuğlalık üç anıt, sonra kendi tasarladığın bina"],
+                       ["Yardımcılar", "Kiralanan Şabtiler, makineler", "Görevli işçiler, su çarkları, bantlar, rampalar, el arabası"],
+                       ["Hava", "Arkadaşlarla kaotik ve komik", "Sakin, zamanlayıcı yok"],
+                       ["İnternetsiz", "Tek kişilik modu var", "Evet, hesap da gerekmez"],
+                       ["Ücret", "Ücretli oyun", "Ücretsiz başlanır; diğer anıtlar tek seferlik satın alma"]]}),
+                       ("PC oyununu seç", {"list": [
+                           "Windows bilgisayarın varsa ve arkadaşlarınla aynı dünyada oynamak istiyorsan.",
+                           "Tuğla fırlatmak, birbirini havaya uçurmak gibi fizik karmaşasını seviyorsan."]}),
+                       ("Pyramid Craft'ı seç", {"list": [
+                           "iPhone ya da iPad'de birinci şahıs gözünden, tuğla tuğla piramit yapmak istiyorsan.",
+                           "El işinden otomatik bir şantiyeye kendi hızında ve internetsiz geçmeyi seviyorsan.",
+                           "Piramitler bitince kendi binanı tasarlamak istiyorsan."]}),
+                       ("iPhone'daki diğer antik Mısır oyunları", {"list": [
+                           "Egypt: Old Kingdom: inşadan çok strateji. Memfis'i geliştirir, kaynakları ve komşuları yönetir, Büyük Piramitleri yükseltirsin; internetsiz oynanır.",
+                           "Tiny Pharaoh: Pixel Strategy: kasaba kurup piramitlere ve Sfenks'e doğru ilerlediğin küçük bir gerçek zamanlı strateji oyunu.",
+                           "Brickhaven: Cozy Brick Builder: bu da bizim. Mısır yok, ama aynı elle tuğla örme işi bir sahil kasabasında."]}),
+                       ("Nereden bulunur", {"html": f'<p>PC oyunu: <a href="{PC_STEAM}" rel="noopener">Steam\'de How They Built the Pyramids</a>. '
+                           'iPhone ve iPad oyunu: <a href="/pyramidcraft/tr/">Pyramid Craft</a>.</p>'}),
+                       ],
+                   faq=[("How They Built the Pyramids telefonda var mı?",
+                         "Steam sayfasında yalnız Windows görünüyor; Aralık 2026 itibarıyla bildiğimiz bir iPhone ya da iPad sürümü yok. App Store'da benzer bir oyun, başka bir stüdyonun yaptığı Pyramid Craft: Brick Builder."),
+                        ("How They Built the Pyramids'e en çok benzeyen mobil oyun hangisi?",
+                         "iPhone ve iPad'de Pyramid Craft: Brick Builder çok benzer bir oynanış sunar: Nil kıyısında birinci şahıs tuğla yapımı, katman katman piramit, sonra işçiler, su çarkları ve bantlar. Tek kişiliktir. Oyunu biz yapıyoruz, yani tarafsız değiliz."),
+                        ("Pyramid Craft'ı aynı geliştirici mi yaptı?",
+                         "Hayır. Pyramid Craft HY Apps'in, How They Built the Pyramids Pattez Games'in oyunu. Aralarında bağlantı yok."),
+                        ("Pyramid Craft arkadaşlarla birlikte oynanır mı?",
+                         "Hayır. Kiraladığın işçilerle tek başına inşa eder, Game Center arkadaşlarının dünyasını gezebilirsin. Birlikte oynamak için PC oyununu seç."),
+                        ("Pyramid Craft Android'de var mı?",
+                         "Hayır. Yalnız iPhone ve iPad için.")]),
+    }),
+]
 EXTRA += PC_NEW
 
 EXTRA_RELATED = {  # existing guides of each app, shown under the new pages
@@ -3772,7 +3867,8 @@ EXTRA_RELATED = {  # existing guides of each app, shown under the new pages
                 "tr": [("Namaz vakitleri nasıl hesaplanır?", "/besmele/namaz-vakitleri-nasil-hesaplanir/"),
                        ("Kıble yönü nasıl bulunur?", "/besmele/kible-nasil-bulunur/")]},
 }
-EXTRA_IMG = {"brickhaven": lambda lang, name: (f"/brickhaven/img/{lang}-{name}.jpg", 720, 480),
+EXTRA_IMG = {"pyramidcraft": lambda lang, name: (f"/pyramidcraft/img/{lang}-{name}.jpg", 1200, 552),
+             "brickhaven": lambda lang, name: (f"/brickhaven/img/{lang}-{name}.jpg", 720, 480),
              "glowfly": lambda lang, name: (f"/glowfly/img/{name}.jpg", 600, 900),
              "birbdoku": lambda lang, name: (f"/birbdoku/img/shots/{lang}-{name}.jpg", 540, 1173),
              "piecefully": lambda lang, name: (f"/piecefully/img/{lang}-{name}.jpg", 600, 1303),
@@ -3780,6 +3876,15 @@ EXTRA_IMG = {"brickhaven": lambda lang, name: (f"/brickhaven/img/{lang}-{name}.j
 EXTRA_HOME = {"brickhaven": BG, "glowfly": GG, "birbdoku": BDG, "quickwits": QG}
 EXTRA_MORE = {"en": "More guides", "tr": "Diğer rehberler"}
 EXTRA_Q = {"en": "Questions", "tr": "Sorular"}
+
+
+def compare_table(rows):
+    """First row = column heads, first column = row heads. Scrolls sideways on a narrow phone."""
+    cell = 'style="text-align:left;vertical-align:top;padding:8px 10px;border-bottom:1px solid rgba(128,128,128,.35)"'
+    head = "".join(f'<th scope="col" {cell}>{ESC(c)}</th>' for c in rows[0])
+    body = "".join(f'<tr><th scope="row" {cell}>{ESC(r[0])}</th>' + "".join(f"<td {cell}>{ESC(c)}</td>" for c in r[1:]) + "</tr>" for r in rows[1:])
+    return ('  <div style="overflow-x:auto"><table style="border-collapse:collapse;min-width:520px;font-size:.95em">'
+            f"<thead><tr>{head}</tr></thead><tbody>{body}</tbody></table></div>\n")
 
 
 def build_extra_guides():
@@ -3791,10 +3896,14 @@ def build_extra_guides():
             body += paras(*[ESC(p) for p in g["intro"]]) + "\n"
             if t.get("img") and app in EXTRA_IMG:
                 src, w, h = EXTRA_IMG[app](lang, t["img"])
-                body += f'  <img class="shot" src="{src}" alt="{ESC(g["title"])}" width="{w}" height="{h}" loading="lazy">\n'
+                body += f'  <img class="shot" src="{src}" alt="{ESC(g.get("alt", g["title"]))}" width="{w}" height="{h}" loading="lazy">\n'
             for head, content in g["sections"]:
                 body += f"  <h2>{ESC(head)}</h2>\n"
-                if isinstance(content, dict):
+                if isinstance(content, dict) and "html" in content:
+                    body += f"  {content['html']}\n"
+                elif isinstance(content, dict) and "table" in content:
+                    body += compare_table(content["table"])
+                elif isinstance(content, dict):
                     body += "  <ul>" + "".join(f"<li>{ESC(x)}</li>" for x in content["list"]) + "</ul>\n"
                 else:
                     body += paras(*[ESC(p) for p in content]) + "\n"

@@ -53,7 +53,8 @@ T = {
         guides_h="Guides", guides=[("/pyramidcraft/pyramid-building-game/", "An offline pyramid building game"),
                                    ("/pyramidcraft/beginners-guide/", "Beginner's guide: 10 tips"),
                                    ("/pyramidcraft/how-were-the-pyramids-built/", "How were the pyramids built?"),
-                                   ("/pyramidcraft/faq/", "Pyramid Craft FAQ"), ("/pyramidcraft/best-pyramid-building-games-iphone/", "Pyramid building games: how to choose")],
+                                   ("/pyramidcraft/faq/", "Pyramid Craft FAQ"), ("/pyramidcraft/best-pyramid-building-games-iphone/", "Pyramid building games: how to choose"),
+                                   ("/pyramidcraft/games-like-how-they-built-the-pyramids/", "Games like How They Built the Pyramids")],
         mon_kicker="Three monuments", mon_h="From a mudbrick tomb to the Great Pyramid.",
         monuments=[("Mudbrick Tomb", "1,240 bricks"), ("Sky Stairway", "5,456 bricks, stepped"), ("The Great Pyramid", "26,235 bricks")],
         features=[
@@ -100,7 +101,8 @@ T = {
         guides_h="Rehberler", guides=[("/pyramidcraft/tr/piramit-yapma-oyunu/", "İnternetsiz piramit yapma oyunu"),
                                       ("/pyramidcraft/tr/baslangic-rehberi/", "Başlangıç rehberi: 10 ipucu"),
                                       ("/pyramidcraft/tr/piramitler-nasil-yapildi/", "Piramitler nasıl yapıldı?"),
-                                      ("/pyramidcraft/tr/sss/", "Pyramid Craft SSS"), ("/pyramidcraft/tr/en-iyi-piramit-insa-oyunlari-iphone/", "Piramit inşa oyunları: nasıl seçilir")],
+                                      ("/pyramidcraft/tr/sss/", "Pyramid Craft SSS"), ("/pyramidcraft/tr/en-iyi-piramit-insa-oyunlari-iphone/", "Piramit inşa oyunları: nasıl seçilir"),
+                                   ("/pyramidcraft/tr/how-they-built-the-pyramids-benzeri-oyunlar/", "How They Built the Pyramids benzeri oyunlar")],
         mon_kicker="Üç anıt", mon_h="Kerpiç mezardan Büyük Piramit'e.",
         monuments=[("Kerpiç Mezar", "1.240 tuğla"), ("Gök Merdiveni", "5.456 tuğla, basamaklı"), ("Büyük Piramit", "26.235 tuğla")],
         features=[

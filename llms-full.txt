@@ -247,6 +247,9 @@ A: 23: English, Turkish, German, French, Spanish, Italian, Portuguese (Brazil), 
 Q: Does it track me?
 A: There is no account. Before ads start, the game shows Apple's tracking prompt once; if you say no, ads are simply less personalized and the game works the same. Anonymous statistics help us fix problems. The privacy policy explains everything.
 
+Q: Is there a game like How They Built the Pyramids for iPhone?
+A: Pyramid Craft is a similar kind of game for iPhone and iPad: first-person brick making, laying a pyramid layer by layer and automating the work. How They Built the Pyramids is a separate PC game on Steam by Pattez Games and offers online co-op; Pyramid Craft is single-player and by a different studio.
+
 Q: How do I contact you?
 A: Write to hyapps@outlook.com. The developer reads and answers every message.
 

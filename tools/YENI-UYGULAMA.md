@@ -83,3 +83,10 @@ Tanıtım (EN/TR): 30 bölüm kartı (11–30 FLUX sahneleri `img/ch11…30.jpg`
 özelliği, 5 beceri yuvası, 9 dil, chillhop; SSS'ye "oyun bitiyor mu / yıldız tozu / diller"; şemaya `softwareVersion` (VERSION),
 `availableLanguage`, `datePublished`. Yeni ikon (`img/icon.png`) + OG görselleri; rehberler, basın, llms.txt "1,000 nights"tan
 arındı. Sayfalar 1.5'i anlatıyor (1.5 yayına girmeden yayınlandı, Hakan istedi).
+
+### Pyramid Craft: "How They Built the Pyramids" arayanlar 2026-12-22
+Yeni karşılaştırma sayfası (`PC_NEW` key="similar"): `/pyramidcraft/games-like-how-they-built-the-pyramids/` +
+`/pyramidcraft/tr/how-they-built-the-pyramids-benzeri-oyunlar/` (tablo, dürüst "hangisini seç", bağlantımız yok notu). SSS'ye soru,
+llms.txt satırı, tanıtım sayfası bağlantısı. Bilgiler Steam sayfasından (uygulama 5458210, yalnız Windows, Aralık 2026).
+**Oyunun mobil/Mac sürümü çıkarsa sayfayı, SSS'yi ve llms.txt'yi güncelle.** Mağaza metni/kelimelerinde bu ad kullanılmaz.
+`build_guides.py` bölümleri artık `{"table": satırlar}` ve `{"html": …}` da alır.
