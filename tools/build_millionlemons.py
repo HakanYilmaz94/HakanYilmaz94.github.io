@@ -39,7 +39,8 @@ PRIVACY = {
         ("No ads, no tracking", "The game contains no advertising, does not use the advertising identifier and does not follow you "
          "across other apps or websites."),
         ("Purchases", "Purchases are handled entirely by Apple through the App Store. We never see your payment details; the game "
-         "only learns whether the full game is unlocked."),
+         "only learns which of its own purchases are active. A completed purchase is also counted in the anonymous statistics above "
+         "(which product, its price and currency), without anything that identifies you."),
         ("This website", "hyapps.app uses Cloudflare Web Analytics, which counts visits without cookies and without identifying you."),
         ("Children", "The game has no chat and no way to share personal information with other players. Purchases follow Apple's Ask "
          "to Buy and Screen Time limits."),
@@ -68,7 +69,8 @@ PRIVACY = {
         ("Reklam yok, izleme yok", "Oyunda reklam yoktur; oyun reklam kimliğini kullanmaz ve seni başka uygulama ya da sitelerde "
          "takip etmez."),
         ("Satın almalar", "Satın almaları tamamen Apple, App Store üzerinden yürütür. Ödeme bilgilerini hiçbir zaman görmeyiz; oyun "
-         "yalnız tam oyunun açılıp açılmadığını öğrenir."),
+         "yalnız kendi ürünlerinden hangilerinin açık olduğunu öğrenir. Tamamlanan bir satın alma, seni tanıtan hiçbir bilgi olmadan "
+         "yukarıdaki anonim istatistiklerde de sayılır (hangi ürün, fiyatı ve para birimi)."),
         ("Bu web sitesi", "hyapps.app, ziyaretleri çerezsiz ve seni tanımadan sayan Cloudflare Web Analytics kullanır."),
         ("Çocuklar", "Oyunda sohbet ya da diğer oyuncularla kişisel bilgi paylaşma yolu yoktur. Satın almalar Apple'ın Satın Alma İzni "
          "ve Ekran Süresi sınırlarına tabidir."),
@@ -148,6 +150,11 @@ T = {
         faq=[
             ("When does it come out?", "Million Lemons is coming soon to the App Store for iPhone and iPad (iOS 18 or later)."),
             ("Does it have ads?", "No. The game has no ads."),
+            ("Is there a trial?", "Yes. The first part of the game is the trial and has no time limit: everything you do by hand, up to your "
+             "first motor. A one-time purchase unlocks the full game with all its machines. There is no subscription."),
+            ("What is in Deluxe?", "The full game plus a dog and a parrot that come along, golden presses and cart paints. These extras "
+             "are only for looks and give no advantage in the ranking. If you already own the full game, you can upgrade."),
+            ("How do I restore my purchase?", "Open the settings, then Full Game &amp; Restore, and choose Restore Purchases."),
             ("Does it work offline?", "Yes. Only iCloud and Game Center need a connection."),
             ("Does the game have an end?", "Yes. It ends when all 1,000,000 lemons are gone. After that you can keep strolling on the beach "
              "or start over and try to be faster."),
@@ -197,6 +204,11 @@ T = {
         faq=[
             ("Ne zaman çıkıyor?", "Million Lemons yakında iPhone ve iPad için App Store'da (iOS 18 ve sonrası)."),
             ("Reklam var mı?", "Hayır. Oyunda reklam yok."),
+            ("Deneme sürümü var mı?", "Evet. Oyunun ilk bölümü denemedir ve süre sınırı yoktur: ilk motoruna kadar elle yaptığın her şey. "
+             "Tek seferlik bir satın alma, bütün makineleriyle tam oyunu açar. Abonelik yoktur."),
+            ("Deluxe'te ne var?", "Tam oyuna ek olarak seninle gelen bir köpek ve bir papağan, altın presler ve tezgâh renkleri. Bu "
+             "ekstralar yalnız görünüm içindir, sıralamada avantaj sağlamaz. Tam oyunu aldıysan Deluxe'e yükseltebilirsin."),
+            ("Satın alımımı nasıl geri yüklerim?", "Ayarları aç, Tam Oyun ve Geri Yükle'ye gir, Satın Alımları Geri Yükle'yi seç."),
             ("İnternetsiz oynanır mı?", "Evet. Yalnız iCloud ve Game Center bağlantı ister."),
             ("Oyunun sonu var mı?", "Evet. 1.000.000 limonun hepsi bitince oyun biter. Sonra kumsalda gezmeye devam edebilir ya da baştan "
              "başlayıp daha hızlı bitirmeyi deneyebilirsin."),
