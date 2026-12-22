@@ -97,3 +97,9 @@ değil, dış bağlantı: Bing'de asıl engel bu görünüyor. AI Performance ek
 ### Million Lemons 2026-12-22
 "Yakında" ile eklendi (tanıtım EN/TR, gizlilik, ana sayfa, basın, llms, OG). Görseller geçici (splash render'ı). **Kalan:** mağaza ekran
 görüntüleri + gerçek ikon, SSS/karşılaştırma rehberleri, tam oyun satın alması (sayfa ve SSS'de), Bing URL Submission. Onay gelince `LIVE = True`.
+
+### Pet Shop Boss 2026-12-22
+Oyunun kendi verisinden iki rehber (EN/TR): 70 ürünün listesi (seviye, reyon, piyasa fiyatı) ve fiyat/eleman/seviye sayıları
+(`tools/petshopboss_guides.py`, veri `tools/petshopboss_products.json`; oyun dengesi değişen sürümde yenile). Rehberlere görsel eklendi,
+sürüm 1.0.1, SSS'de kasiyer/danışma bilgisi düzeltildi. **iPad:** `build_petshopboss.py` `IPAD = False`; iPad'li sürüm yayınlanınca
+`True` + `VERSION`, sonra build_petshopboss + build_guides + build_press + build_llms, `llms.txt` elle (iPhone → iPhone and iPad), push, indexnow.

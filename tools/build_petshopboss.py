@@ -18,7 +18,18 @@ SHORT = "Pet Shop Boss"
 MAIL = '<a href="mailto:hyapps@outlook.com?subject=Pet%20Shop%20Boss">hyapps@outlook.com</a>'
 LIVE = True
 APP_ID = "6846612245"
-VERSION = "1.0"
+VERSION = "1.0.1"
+# The iPad version (1.1) is not out yet. When it is on the App Store: IPAD = True, VERSION, then rerun this and
+# build_guides.py, build_press.py, build_llms.py, and update llms.txt by hand.
+IPAD = False
+DEVICES = {"en": "iPhone and iPad" if IPAD else "iPhone", "tr": "iPhone ve iPad" if IPAD else "iPhone"}
+IPAD_FAQ = {
+    "en": "Yes. On iPad it runs full screen in portrait and landscape and in resizable windows." if IPAD else
+          "It is built for iPhone. You can install the iPhone version on an iPad, where it runs at iPhone size; a version "
+          "made for iPad is in the works.",
+    "tr": "Evet. iPad'de dikey ve yatay tam ekran ya da boyutu değişen pencerede oynanır." if IPAD else
+          "iPhone için yapıldı. iPhone sürümünü iPad'e kurabilirsin, iPhone boyutunda çalışır; iPad'e özel sürüm hazırlanıyor.",
+}
 
 SHOTS = {
     "en": [("dukkan", "Run your shop"), ("kasa", "Serve happy customers: scan, take payment, give change"), ("depo", "Build a warehouse"),
@@ -189,7 +200,7 @@ T = {
         lead="Carry the delivery boxes, stock the shelves, set your prices and ring up every customer. Then hire a team, "
              "build a warehouse and an upper floor, and make the shop yours.",
         soon="Coming soon to the App Store", cta="Download on the App Store",
-        note="iPhone · portrait · plays offline",
+        note="iPhone and iPad · plays offline" if IPAD else "iPhone · portrait · plays offline",
         nav_features="Features", nav_support="Support",
         pic_alt="A pet shop floor with a shelf bay to unlock, a cat and the owner carrying a delivery box", pic_cap="From the game",
         features=[
@@ -213,7 +224,7 @@ T = {
                ("Price", "Pick a price for each product; customers decide if it is fair."),
                ("Serve", "Customers queue at the checkout: scan, take payment, give change."),
                ("Grow", "Level up, unlock licences, hire staff and expand the building.")],
-        guides_h="Guides", guides=[("Pet Shop Boss FAQ", "/petshopboss/faq/"), ("Beginner's guide: 10 tips", "/petshopboss/beginners-guide/"),
+        guides_h="Guides", guides=[("Pet Shop Boss FAQ", "/petshopboss/faq/"), ("Beginner's guide: 10 tips", "/petshopboss/beginners-guide/"), ("All 70 products and their levels", "/petshopboss/products-and-unlock-levels/"), ("Prices, staff and what unlocks when", "/petshopboss/prices-staff-and-unlocks/"),
                                    ("Shop simulator games: how to choose", "/petshopboss/best-shop-simulator-games-iphone/"),
                                    ("A cashier game for iPhone", "/petshopboss/cashier-game-iphone/"), ("Pet shop games for iPhone", "/petshopboss/pet-shop-games-iphone/"),
                                    ("A supermarket simulator alternative", "/petshopboss/supermarket-simulator-alternative-iphone/"),
@@ -231,7 +242,7 @@ T = {
              "while the app is closed."),
             ("Will my shop move to a new device?", "Yes. The save is also kept in your own iCloud and comes back when you sign "
              "in with the same Apple Account."),
-            ("Does it work on iPad?", "It is built for iPhone."),
+            ("Does it work on iPad?", IPAD_FAQ["en"]),
             ("What data does it collect?", "No account and no personal details. Optional ads can use Apple's tracking "
              "permission, and anonymous statistics and crash reports help us fix problems. Everything is in the "
              "<a href=\"privacy.html\">privacy policy</a>."),
@@ -250,7 +261,7 @@ T = {
         lead="Teslimat kolilerini taşı, rafları diz, fiyatları belirle ve her müşteriyi kasada karşıla. Sonra ekip kur, "
              "depo ve üst kat yap, dükkânı kendine göre şekillendir.",
         soon="Yakında App Store'da", cta="App Store'dan indir",
-        note="iPhone · dikey · internetsiz oynanır",
+        note="iPhone ve iPad · internetsiz oynanır" if IPAD else "iPhone · dikey · internetsiz oynanır",
         nav_features="Özellikler", nav_support="Destek",
         pic_alt="Açılmayı bekleyen bir raf bölmesi, bir kedi ve koli taşıyan dükkân sahibi olan evcil hayvan dükkânı zemini", pic_cap="Oyundan",
         features=[
@@ -270,7 +281,7 @@ T = {
                ("Fiyatla", "Her ürüne bir fiyat seç; adil olup olmadığına müşteri karar verir."),
                ("Karşıla", "Müşteriler kasada sıraya girer: tara, ödemeyi al, para üstü ver."),
                ("Büyü", "Seviye atla, ruhsat aç, eleman al, binayı genişlet.")],
-        guides_h="Rehberler", guides=[("Pet Shop Boss SSS", "/petshopboss/tr/sss/"), ("Başlangıç rehberi: 10 ipucu", "/petshopboss/tr/baslangic-rehberi/"),
+        guides_h="Rehberler", guides=[("Pet Shop Boss SSS", "/petshopboss/tr/sss/"), ("Başlangıç rehberi: 10 ipucu", "/petshopboss/tr/baslangic-rehberi/"), ("70 ürünün listesi ve seviyeleri", "/petshopboss/tr/urunler-ve-seviyeler/"), ("Fiyat, eleman ve seviye rehberi", "/petshopboss/tr/fiyat-eleman-ve-seviye-rehberi/"),
                                       ("Dükkân simülasyonu oyunları: nasıl seçilir", "/petshopboss/tr/en-iyi-market-simulasyonu-oyunlari/"),
                                       ("iPhone kasiyer oyunu", "/petshopboss/tr/kasiyer-oyunu-iphone/"), ("Evcil hayvan dükkânı oyunları", "/petshopboss/tr/evcil-hayvan-dukkani-oyunlari/"),
                                       ("Market simülatörü alternatifi", "/petshopboss/tr/market-simulatoru-alternatifi-iphone/"),
@@ -288,7 +299,7 @@ T = {
              "ne kazanırsın."),
             ("Dükkânım yeni cihaza geçer mi?", "Evet. Kayıt ayrıca kendi iCloud'unda tutulur; aynı Apple Hesabı ile giriş "
              "yapınca geri gelir."),
-            ("iPad'de çalışır mı?", "iPhone için yapıldı."),
+            ("iPad'de çalışır mı?", IPAD_FAQ["tr"]),
             ("Hangi verileri topluyor?", "Hesap ve kişisel bilgi yok. İsteğe bağlı reklamlar Apple'ın izleme iznini "
              "kullanabilir; anonim istatistikler ve çökme raporları sorunları düzeltmemize yardım eder. Hepsi "
              "<a href=\"../privacy.html#tr\">gizlilik politikasında</a>."),
@@ -327,7 +338,7 @@ def page(t):
         "image": "https://hyapps.app/petshopboss/img/icon.png",
         "screenshot": [f"https://hyapps.app/petshopboss/img/{lang}-shot-{n}.jpg" for n, _ in SHOTS[lang]],
         "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
-        "gamePlatform": ["iPhone"], "playMode": "SinglePlayer", "numberOfPlayers": {"@type": "QuantitativeValue", "value": 1},
+        "gamePlatform": ["iPhone", "iPad"] if IPAD else ["iPhone"], "playMode": "SinglePlayer", "numberOfPlayers": {"@type": "QuantitativeValue", "value": 1},
         "keywords": ("pet shop game, store tycoon, shop simulator, cashier game, arcade tycoon, offline game"
                      if lang == "en" else "evcil hayvan dükkânı oyunu, mağaza yönetim oyunu, kasiyer oyunu, simülasyon, internetsiz oyun"),
         "featureList": [f"{f[1]}: {f[2]}" for f in t["features"]],
@@ -434,6 +445,7 @@ def write(rel, text):
     print("wrote", rel)
 
 
-write("petshopboss/privacy.html", privacy())
-write("petshopboss/index.html", page(T["en"]))
-write("petshopboss/tr/index.html", page(T["tr"]))
+if __name__ == "__main__":
+    write("petshopboss/privacy.html", privacy())
+    write("petshopboss/index.html", page(T["en"]))
+    write("petshopboss/tr/index.html", page(T["tr"]))

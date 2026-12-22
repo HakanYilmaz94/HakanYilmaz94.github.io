@@ -1,0 +1,635 @@
+{
+"version": "1.0.1",
+"products": [
+{
+"level": 1,
+"en": "Dog Bone",
+"tr": "Köpek Kemiği",
+"cat_en": "Treats",
+"cat_tr": "Ödüller",
+"fix": "stand_bins",
+"market": 3.49
+},
+{
+"level": 1,
+"en": "Play Ball",
+"tr": "Oyun Topu",
+"cat_en": "Toys",
+"cat_tr": "Oyuncaklar",
+"fix": "stand_bins",
+"market": 3.99
+},
+{
+"level": 2,
+"en": "Dog Biscuits",
+"tr": "Köpek Bisküvisi",
+"cat_en": "Treats",
+"cat_tr": "Ödüller",
+"fix": "shelf_low",
+"market": 4.99
+},
+{
+"level": 2,
+"en": "Plush Mouse",
+"tr": "Peluş Fare",
+"cat_en": "Toys",
+"cat_tr": "Oyuncaklar",
+"fix": "stand_bins",
+"market": 3.49
+},
+{
+"level": 2,
+"en": "Fish Flakes",
+"tr": "Balık Yemi",
+"cat_en": "Aquarium",
+"cat_tr": "Akvaryum",
+"fix": "shelf_low",
+"market": 5.99
+},
+{
+"level": 3,
+"en": "Canned Cat Food",
+"tr": "Konserve Kedi Maması",
+"cat_en": "Wet Food",
+"cat_tr": "Yaş Mama",
+"fix": "cooler",
+"market": 1.99
+},
+{
+"level": 3,
+"en": "Cat Pâté",
+"tr": "Kedi Ezmesi",
+"cat_en": "Wet Food",
+"cat_tr": "Yaş Mama",
+"fix": "cooler",
+"market": 1.79
+},
+{
+"level": 4,
+"en": "Squeaky Duck",
+"tr": "Gıcırtılı Ördek",
+"cat_en": "Toys",
+"cat_tr": "Oyuncaklar",
+"fix": "stand_bins",
+"market": 4.99
+},
+{
+"level": 4,
+"en": "Chicken Jerky",
+"tr": "Tavuk Kurusu",
+"cat_en": "Treats",
+"cat_tr": "Ödüller",
+"fix": "stand_bins",
+"market": 7.99
+},
+{
+"level": 4,
+"en": "Dry Cat Food",
+"tr": "Kuru Kedi Maması",
+"cat_en": "Cat Food",
+"cat_tr": "Kedi Maması",
+"fix": "shelf_low",
+"market": 14.99
+},
+{
+"level": 5,
+"en": "Puppy Treats",
+"tr": "Yavru Köpek Ödülü",
+"cat_en": "Treats",
+"cat_tr": "Ödüller",
+"fix": "stand_bins",
+"market": 5.99
+},
+{
+"level": 5,
+"en": "Dry Dog Food",
+"tr": "Kuru Köpek Maması",
+"cat_en": "Dog Food",
+"cat_tr": "Köpek Maması",
+"fix": "shelf_low",
+"market": 24.99
+},
+{
+"level": 5,
+"en": "Collar",
+"tr": "Boyunluk",
+"cat_en": "Accessories",
+"cat_tr": "Aksesuarlar",
+"fix": "pegboard",
+"market": 12.99
+},
+{
+"level": 6,
+"en": "Cat Pouch",
+"tr": "Kedi Poşeti",
+"cat_en": "Wet Food",
+"cat_tr": "Yaş Mama",
+"fix": "cooler",
+"market": 1.29
+},
+{
+"level": 6,
+"en": "Litter Scoop",
+"tr": "Kum Küreği",
+"cat_en": "Hygiene",
+"cat_tr": "Hijyen",
+"fix": "pegboard",
+"market": 7.99
+},
+{
+"level": 6,
+"en": "Canned Dog Food",
+"tr": "Konserve Köpek Maması",
+"cat_en": "Wet Food",
+"cat_tr": "Yaş Mama",
+"fix": "cooler",
+"market": 2.49
+},
+{
+"level": 7,
+"en": "Puppy Food",
+"tr": "Yavru Köpek Maması",
+"cat_en": "Dog Food",
+"cat_tr": "Köpek Maması",
+"fix": "shelf_low",
+"market": 22.99
+},
+{
+"level": 7,
+"en": "Kitten Food",
+"tr": "Yavru Kedi Maması",
+"cat_en": "Cat Food",
+"cat_tr": "Kedi Maması",
+"fix": "shelf_low",
+"market": 16.99
+},
+{
+"level": 7,
+"en": "Grooming Brush",
+"tr": "Tüy Fırçası",
+"cat_en": "Grooming",
+"cat_tr": "Bakım",
+"fix": "pegboard",
+"market": 8.99
+},
+{
+"level": 8,
+"en": "Creamy Treats",
+"tr": "Kremalı Ödül",
+"cat_en": "Treats",
+"cat_tr": "Ödüller",
+"fix": "stand_bins",
+"market": 4.99
+},
+{
+"level": 8,
+"en": "Clumping Litter",
+"tr": "Topaklanan Kum",
+"cat_en": "Hygiene",
+"cat_tr": "Hijyen",
+"fix": "pallet",
+"market": 17.99
+},
+{
+"level": 8,
+"en": "Food Bowl",
+"tr": "Mama Kabı",
+"cat_en": "Accessories",
+"cat_tr": "Aksesuarlar",
+"fix": "stand_bins",
+"market": 8.99
+},
+{
+"level": 9,
+"en": "Dental Sticks",
+"tr": "Diş Çubukları",
+"cat_en": "Treats",
+"cat_tr": "Ödüller",
+"fix": "stand_bins",
+"market": 10.99
+},
+{
+"level": 10,
+"en": "Tuna Delight",
+"tr": "Ton Balıklı Lezzet",
+"cat_en": "Wet Food",
+"cat_tr": "Yaş Mama",
+"fix": "cooler",
+"market": 1.79
+},
+{
+"level": 11,
+"en": "Dog Pouch",
+"tr": "Köpek Poşeti",
+"cat_en": "Wet Food",
+"cat_tr": "Yaş Mama",
+"fix": "cooler",
+"market": 1.99
+},
+{
+"level": 12,
+"en": "Puppy Pads",
+"tr": "Yavru Pedi",
+"cat_en": "Hygiene",
+"cat_tr": "Hijyen",
+"fix": "pallet",
+"market": 19.99
+},
+{
+"level": 13,
+"en": "Cat Milk",
+"tr": "Kedi Sütü",
+"cat_en": "Wet Food",
+"cat_tr": "Yaş Mama",
+"fix": "cooler",
+"market": 4.99
+},
+{
+"level": 14,
+"en": "Silica Litter",
+"tr": "Silika Kum",
+"cat_en": "Hygiene",
+"cat_tr": "Hijyen",
+"fix": "pallet",
+"market": 19.99
+},
+{
+"level": 15,
+"en": "Senior Cat Food",
+"tr": "Yaşlı Kedi Maması",
+"cat_en": "Cat Food",
+"cat_tr": "Kedi Maması",
+"fix": "shelf_low",
+"market": 18.99
+},
+{
+"level": 16,
+"en": "Leash",
+"tr": "Tasma",
+"cat_en": "Accessories",
+"cat_tr": "Aksesuarlar",
+"fix": "pegboard",
+"market": 16.99
+},
+{
+"level": 16,
+"en": "Poop Bags",
+"tr": "Kaka Torbası",
+"cat_en": "Hygiene",
+"cat_tr": "Hijyen",
+"fix": "pegboard",
+"market": 7.99
+},
+{
+"level": 17,
+"en": "Large Breed Food",
+"tr": "Büyük Irk Maması",
+"cat_en": "Dog Food",
+"cat_tr": "Köpek Maması",
+"fix": "shelf_low",
+"market": 39.99
+},
+{
+"level": 18,
+"en": "Catnip",
+"tr": "Kedi Nanesi",
+"cat_en": "Toys",
+"cat_tr": "Oyuncaklar",
+"fix": "stand_bins",
+"market": 4.99
+},
+{
+"level": 19,
+"en": "Laser Toy",
+"tr": "Lazer Oyuncak",
+"cat_en": "Toys",
+"cat_tr": "Oyuncaklar",
+"fix": "pegboard",
+"market": 7.99
+},
+{
+"level": 20,
+"en": "Vitamins",
+"tr": "Vitaminler",
+"cat_en": "Health",
+"cat_tr": "Sağlık",
+"fix": "stand_bins",
+"market": 19.99
+},
+{
+"level": 21,
+"en": "Cat Wand",
+"tr": "Kedi Oltası",
+"cat_en": "Toys",
+"cat_tr": "Oyuncaklar",
+"fix": "stand_bins",
+"market": 5.99
+},
+{
+"level": 22,
+"en": "Bird Seed",
+"tr": "Kuş Yemi",
+"cat_en": "Birds & Small Pets",
+"cat_tr": "Kuşlar ve Küçük Dostlar",
+"fix": "shelf_low",
+"market": 7.99
+},
+{
+"level": 23,
+"en": "Kitten Pouch",
+"tr": "Yavru Kedi Poşeti",
+"cat_en": "Wet Food",
+"cat_tr": "Yaş Mama",
+"fix": "cooler",
+"market": 1.29
+},
+{
+"level": 24,
+"en": "Rope Toy",
+"tr": "İp Oyuncak",
+"cat_en": "Toys",
+"cat_tr": "Oyuncaklar",
+"fix": "stand_bins",
+"market": 6.99
+},
+{
+"level": 24,
+"en": "Hamster Food",
+"tr": "Hamster Yemi",
+"cat_en": "Birds & Small Pets",
+"cat_tr": "Kuşlar ve Küçük Dostlar",
+"fix": "shelf_low",
+"market": 5.99
+},
+{
+"level": 25,
+"en": "Chew Ring",
+"tr": "Çiğneme Halkası",
+"cat_en": "Toys",
+"cat_tr": "Oyuncaklar",
+"fix": "stand_bins",
+"market": 7.99
+},
+{
+"level": 26,
+"en": "Salmon Pouch",
+"tr": "Somon Poşeti",
+"cat_en": "Wet Food",
+"cat_tr": "Yaş Mama",
+"fix": "cooler",
+"market": 1.49
+},
+{
+"level": 27,
+"en": "Pine Litter",
+"tr": "Çam Kumu",
+"cat_en": "Hygiene",
+"cat_tr": "Hijyen",
+"fix": "pallet",
+"market": 15.99
+},
+{
+"level": 28,
+"en": "Malt Paste",
+"tr": "Malt Macunu",
+"cat_en": "Health",
+"cat_tr": "Sağlık",
+"fix": "pegboard",
+"market": 8.99
+},
+{
+"level": 29,
+"en": "Small Breed Food",
+"tr": "Küçük Irk Maması",
+"cat_en": "Dog Food",
+"cat_tr": "Köpek Maması",
+"fix": "shelf_low",
+"market": 21.99
+},
+{
+"level": 30,
+"en": "Harness",
+"tr": "Göğüslük",
+"cat_en": "Accessories",
+"cat_tr": "Aksesuarlar",
+"fix": "pegboard",
+"market": 19.99
+},
+{
+"level": 31,
+"en": "Rabbit Pellets",
+"tr": "Tavşan Yemi",
+"cat_en": "Birds & Small Pets",
+"cat_tr": "Kuşlar ve Küçük Dostlar",
+"fix": "shelf_low",
+"market": 9.99
+},
+{
+"level": 31,
+"en": "Name Tag",
+"tr": "İsim Künyesi",
+"cat_en": "Accessories",
+"cat_tr": "Aksesuarlar",
+"fix": "pegboard",
+"market": 8.99
+},
+{
+"level": 32,
+"en": "Feather Ball",
+"tr": "Tüy Top",
+"cat_en": "Toys",
+"cat_tr": "Oyuncaklar",
+"fix": "stand_bins",
+"market": 3.99
+},
+{
+"level": 33,
+"en": "Flea Drops",
+"tr": "Pire Damlası",
+"cat_en": "Health",
+"cat_tr": "Sağlık",
+"fix": "pegboard",
+"market": 34.99
+},
+{
+"level": 34,
+"en": "Nail Clipper",
+"tr": "Tırnak Makası",
+"cat_en": "Grooming",
+"cat_tr": "Bakım",
+"fix": "pegboard",
+"market": 9.99
+},
+{
+"level": 35,
+"en": "Flying Disc",
+"tr": "Uçan Disk",
+"cat_en": "Toys",
+"cat_tr": "Oyuncaklar",
+"fix": "stand_bins",
+"market": 8.99
+},
+{
+"level": 36,
+"en": "Dog Stew",
+"tr": "Köpek Güveci",
+"cat_en": "Wet Food",
+"cat_tr": "Yaş Mama",
+"fix": "cooler",
+"market": 2.99
+},
+{
+"level": 37,
+"en": "Bandana",
+"tr": "Bandana",
+"cat_en": "Accessories",
+"cat_tr": "Aksesuarlar",
+"fix": "pegboard",
+"market": 11.99
+},
+{
+"level": 38,
+"en": "Travel Bottle",
+"tr": "Seyahat Şişesi",
+"cat_en": "Accessories",
+"cat_tr": "Aksesuarlar",
+"fix": "stand_bins",
+"market": 12.99
+},
+{
+"level": 38,
+"en": "Flea Comb",
+"tr": "Pire Tarağı",
+"cat_en": "Grooming",
+"cat_tr": "Bakım",
+"fix": "pegboard",
+"market": 6.99
+},
+{
+"level": 39,
+"en": "Pet Shampoo",
+"tr": "Evcil Şampuanı",
+"cat_en": "Grooming",
+"cat_tr": "Bakım",
+"fix": "pegboard",
+"market": 11.99
+},
+{
+"level": 40,
+"en": "Grain-Free Cat Food",
+"tr": "Tahılsız Kedi Maması",
+"cat_en": "Cat Food",
+"cat_tr": "Kedi Maması",
+"fix": "shelf_low",
+"market": 22.99
+},
+{
+"level": 41,
+"en": "Goldfish Pellets",
+"tr": "Japon Balığı Yemi",
+"cat_en": "Aquarium",
+"cat_tr": "Akvaryum",
+"fix": "shelf_low",
+"market": 4.49
+},
+{
+"level": 42,
+"en": "Omega Oil",
+"tr": "Omega Yağı",
+"cat_en": "Health",
+"cat_tr": "Sağlık",
+"fix": "stand_bins",
+"market": 24.99
+},
+{
+"level": 43,
+"en": "Timothy Hay",
+"tr": "Timothy Otu",
+"cat_en": "Birds & Small Pets",
+"cat_tr": "Kuşlar ve Küçük Dostlar",
+"fix": "shelf_low",
+"market": 15.99
+},
+{
+"level": 44,
+"en": "Water Conditioner",
+"tr": "Su Düzenleyici",
+"cat_en": "Aquarium",
+"cat_tr": "Akvaryum",
+"fix": "shelf_low",
+"market": 8.99
+},
+{
+"level": 45,
+"en": "Scratching Post",
+"tr": "Tırmalama Direği",
+"cat_en": "Home",
+"cat_tr": "Ev",
+"fix": "pallet",
+"market": 24.99
+},
+{
+"level": 45,
+"en": "Cat Bed",
+"tr": "Kedi Yatağı",
+"cat_en": "Home",
+"cat_tr": "Ev",
+"fix": "pallet",
+"market": 34.99
+},
+{
+"level": 46,
+"en": "Giant Dog Food",
+"tr": "Dev Köpek Maması",
+"cat_en": "Dog Food",
+"cat_tr": "Köpek Maması",
+"fix": "pallet",
+"market": 54.99
+},
+{
+"level": 47,
+"en": "Dog Bed",
+"tr": "Köpek Yatağı",
+"cat_en": "Home",
+"cat_tr": "Ev",
+"fix": "pallet",
+"market": 49.99
+},
+{
+"level": 48,
+"en": "Goat Milk",
+"tr": "Keçi Sütü",
+"cat_en": "Wet Food",
+"cat_tr": "Yaş Mama",
+"fix": "cooler",
+"market": 7.99
+},
+{
+"level": 49,
+"en": "Frozen Yogurt",
+"tr": "Dondurulmuş Yoğurt",
+"cat_en": "Treats",
+"cat_tr": "Ödüller",
+"fix": "cooler",
+"market": 5.99
+},
+{
+"level": 50,
+"en": "Pet Carrier",
+"tr": "Taşıma Çantası",
+"cat_en": "Home",
+"cat_tr": "Ev",
+"fix": "pallet",
+"market": 44.99
+},
+{
+"level": 50,
+"en": "Cat Tree",
+"tr": "Kedi Ağacı",
+"cat_en": "Home",
+"cat_tr": "Ev",
+"fix": "pallet",
+"market": 89.99
+}
+]
+}

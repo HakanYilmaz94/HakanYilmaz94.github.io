@@ -101,7 +101,7 @@ Q: Will my shop move to a new device?
 A: Yes. The save is also kept in your own iCloud and comes back when you sign in with the same Apple Account.
 
 Q: Does it work on iPad?
-A: It is built for iPhone.
+A: It is built for iPhone. You can install the iPhone version on an iPad, where it runs at iPhone size; a version made for iPad is in the works.
 
 Q: What data does it collect?
 A: No account and no personal details. Optional ads can use Apple's tracking permission, and anonymous statistics and crash reports help us fix problems. Everything is in the privacy policy.
@@ -128,7 +128,7 @@ Q: How do prices work?
 A: You set a price for each product. Customers compare it with the market: a fair price sells well, a high price makes some of them walk away, and a low price sells faster but earns less per item.
 
 Q: Can I hire staff?
-A: Yes. You can hire cashiers, shelf stockers and porters at the information desk, paying with cash and later with gems. Staff take over the jobs you did by hand so you can focus on growing the shop.
+A: Yes. A cashier can take over the checkout from level 5. The information desk (level 7) hires shelf stockers from level 8 and porters once you have the warehouse (level 13), first for cash and the last places for gems. Staff take over the jobs you did by hand.
 
 Q: How do I expand the shop?
 A: Earn XP to level up and unlock licences and new floor tiles, then add shelves, a warehouse, a car park (more and more patient customers), an escalator and an upper floor.

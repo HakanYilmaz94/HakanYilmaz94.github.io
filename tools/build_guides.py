@@ -122,6 +122,10 @@ PRIVACY = {"birbdoku": {"en": "/birbdoku/privacy.html", "tr": "/birbdoku/privacy
 PRIVACY_LABEL = {"en": "Privacy policy", "tr": "Gizlilik politikası"}
 
 
+# Pet Shop Boss device wording (IPAD flag) lives in its landing-page builder; run_path does not write its pages.
+PSB = __import__("runpy").run_path(os.path.join(ROOT, "tools", "build_petshopboss.py"))
+
+
 def store_url(app, lang):
     country = "tr/" if lang == "tr" else ""
     return f"https://apps.apple.com/{country}app/apple-store/id{APPS[app]['id']}{PT}"
@@ -3288,7 +3292,7 @@ PS_NEW = [
                        "Checkout: scan the items, take card or cash, give the right change.",
                        "Growth: levels and licences, cashiers, shelf stockers and porters, a warehouse, a car park, an escalator and an upper floor.",
                        "Style: decorate, paint the shop, buy outfits, pets and neon signs with gems.",
-                       "Devices: iPhone, iOS 18 or later, played in portrait.",
+                       f"Devices: {PSB['DEVICES']['en']}, iOS 18 or later.",
                        "Offline: yes, no account needed. Ads, Game Center and iCloud need a connection.",
                        "Price model: free to play with optional rewarded ads, a few full-screen ads and optional purchases.",
                        "Languages: 23, following your iPhone language."]}),
@@ -3308,13 +3312,13 @@ PS_NEW = [
                         ("How do prices work?",
                          "You set a price for each product. Customers compare it with the market: a fair price sells well, a high price makes some of them walk away, and a low price sells faster but earns less per item."),
                         ("Can I hire staff?",
-                         "Yes. You can hire cashiers, shelf stockers and porters at the information desk, paying with cash and later with gems. Staff take over the jobs you did by hand so you can focus on growing the shop."),
+                         "Yes. A cashier can take over the checkout from level 5. The information desk (level 7) hires shelf stockers from level 8 and porters once you have the warehouse (level 13), first for cash and the last places for gems. Staff take over the jobs you did by hand."),
                         ("How do I expand the shop?",
                          "Earn XP to level up and unlock licences and new floor tiles, then add shelves, a warehouse, a car park (more and more patient customers), an escalator and an upper floor."),
                         ("Can I decorate it?",
                          "Yes. Place furniture, posters and planters, and paint the shop in your own colours. Gems buy outfits, pets and neon signs."),
                         ("Does it work on iPad?",
-                         "It is built for iPhone."),
+                         PSB["IPAD_FAQ"]["en"]),
                         ("Will my shop move to a new phone?",
                          "Yes. The save is also kept in your own iCloud and comes back when you sign in with the same Apple Account."),
                         ("Are there leaderboards?",
@@ -3339,7 +3343,7 @@ PS_NEW = [
                        "Kasa: ürünleri tara, kart ya da nakit al, para üstünü doğru ver.",
                        "Büyüme: seviyeler ve ruhsatlar, kasiyer, raf görevlisi ve taşıyıcı, depo, otopark, yürüyen merdiven ve üst kat.",
                        "Tarz: dekore et, dükkânı boya, elmasla kıyafet, evcil hayvan ve neon tabela al.",
-                       "Cihazlar: iPhone, iOS 18 ve sonrası, dikey oynanır.",
+                       f"Cihazlar: {PSB['DEVICES']['tr']}, iOS 18 ve sonrası.",
                        "İnternetsiz: evet, hesap gerekmez. Reklamlar, Game Center ve iCloud bağlantı ister.",
                        "Fiyat modeli: ücretsiz; isteğe bağlı ödüllü reklamlar, birkaç tam ekran reklam ve isteğe bağlı satın almalar.",
                        "Diller: 23, iPhone dilini izler."]}),
@@ -3359,13 +3363,13 @@ PS_NEW = [
                         ("Fiyatlar nasıl işliyor?",
                          "Her ürüne fiyat koyarsın. Müşteri bunu piyasayla kıyaslar: adil fiyat iyi satar, yüksek fiyat bazılarını vazgeçirir, düşük fiyat hızlı satar ama ürün başına az kazandırır."),
                         ("Eleman tutabilir miyim?",
-                         "Evet. Danışmada kasiyer, raf görevlisi ve taşıyıcı tutarsın; önce nakitle, sonra elmasla. Elemanlar elle yaptığın işleri üstlenir, sen de dükkânı büyütmeye bakarsın."),
+                         "Evet. Kasayı 5. seviyeden itibaren bir kasiyer devralabilir. Danışmada (7. seviye) 8. seviyeden itibaren raf görevlisi, depo kurulunca (13. seviye) taşıyıcı tutarsın; ilkleri nakitle, son yerler elmasla. Elemanlar elle yaptığın işleri üstlenir."),
                         ("Dükkânı nasıl genişletirim?",
                          "XP kazanıp seviye atla, ruhsat ve yeni zemin karoları aç; sonra raf, depo, otopark (daha çok ve daha sabırlı müşteri), yürüyen merdiven ve üst kat ekle."),
                         ("Dekore edebilir miyim?",
                          "Evet. Mobilya, poster ve çiçeklik yerleştir, dükkânı kendi renklerine boya. Elmaslarla kıyafet, evcil hayvan ve neon tabela alınır."),
                         ("iPad'de çalışır mı?",
-                         "iPhone için yapıldı."),
+                         PSB["IPAD_FAQ"]["tr"]),
                         ("Dükkânım yeni telefona geçer mi?",
                          "Evet. Kayıt ayrıca kendi iCloud'unda tutulur; aynı Apple Hesabı ile giriş yapınca geri gelir."),
                         ("Sıralama var mı?",
@@ -3598,6 +3602,12 @@ PS_MORE = [
          ("Zamanlayıcı var mı?", "Hayır. Dükkân yalnız sen oynarken işler.")]),
 ]
 EXTRA += PS_MORE
+
+EXTRA += __import__("runpy").run_path(os.path.join(ROOT, "tools", "petshopboss_guides.py"))["GUIDES"]
+for _t in EXTRA:
+    if _t["app"] == "petshopboss":
+        _t.setdefault("img", {"petshopboss/cashier-game-iphone": "kasa", "tips": "dukkan", "petshopboss/prices-staff-and-unlocks": "personel",
+                              "petshopboss/products-and-unlock-levels": "seviye"}.get(_t["key"], "dukkan"))
 
 PC_LANGS_TR = "İngilizce, Türkçe, Almanca, Fransızca, İspanyolca, İtalyanca, Portekizce (Brezilya), Felemenkçe, İsveççe, Danca, Norveççe, Fince, Lehçe, Rusça, Japonca, Korece, Çince (Basit ve Geleneksel), Endonezce, Tayca, Vietnamca, Arapça ve İbranice"
 PC_NEW = [
@@ -3867,7 +3877,8 @@ EXTRA_RELATED = {  # existing guides of each app, shown under the new pages
                 "tr": [("Namaz vakitleri nasıl hesaplanır?", "/besmele/namaz-vakitleri-nasil-hesaplanir/"),
                        ("Kıble yönü nasıl bulunur?", "/besmele/kible-nasil-bulunur/")]},
 }
-EXTRA_IMG = {"pyramidcraft": lambda lang, name: (f"/pyramidcraft/img/{lang}-{name}.jpg", 1200, 552),
+EXTRA_IMG = {"petshopboss": lambda lang, name: (f"/petshopboss/img/{lang}-shot-{name}.jpg", 460, 1000),
+             "pyramidcraft": lambda lang, name: (f"/pyramidcraft/img/{lang}-{name}.jpg", 1200, 552),
              "brickhaven": lambda lang, name: (f"/brickhaven/img/{lang}-{name}.jpg", 720, 480),
              "glowfly": lambda lang, name: (f"/glowfly/img/{name}.jpg", 600, 900),
              "birbdoku": lambda lang, name: (f"/birbdoku/img/shots/{lang}-{name}.jpg", 540, 1173),
