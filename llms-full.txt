@@ -15,9 +15,9 @@ A million lemons on the beach and one lemonade stand. Pick, cut, squeeze and sel
 Features:
 - A pile that really shrinks: Every lemon you take comes off the mountain. Dig in and watch the slopes slide down.
 - Work with your own hands: Carry the lemons, cut them on the board, squeeze the juice and fill the cups in first person.
-- Customers on the beach: They queue at the counter and show how many glasses they want. Do not keep them waiting too long.
-- 36 upgrades: From a sand bucket to a loader you drive: better containers, presses, trays, soda and more.
-- Let the machines run: Conveyor belts, motor presses, a harbour crane and a boat take over the heavy work.
+- Customers on the beach: People stop by the stand while you work. Fill the cups, carry them over and sell; nobody rushes you.
+- Nearly 50 upgrades: From a sand bucket to a trailer, from a hand juicer to a factory press: a new tool is always the next step.
+- Let the machines run: A bucket wheel digs, the belt carries, the presses squeeze and a tanker sells the lemonade by itself.
 - A real ending: When the last lemon is gone the beach throws a party, and you can start over to beat your time.
 - World ranking: Compare your fastest finish and the lemons you have picked on Game Center.
 - Offline, no ads: No account and no connection needed. There are no ads.
@@ -29,6 +29,15 @@ A: Million Lemons is coming soon to the App Store for iPhone and iPad (iOS 18 or
 
 Q: Does it have ads?
 A: No. The game has no ads.
+
+Q: Is there a trial?
+A: Yes. The first part of the game is the trial and has no time limit: everything you do by hand, up to your first motor. A one-time purchase unlocks the full game with all its machines. There is no subscription.
+
+Q: What is in Deluxe?
+A: The full game plus a dog and a parrot that come along, golden presses and cart paints. These extras are only for looks and give no advantage in the ranking. If you already own the full game, you can upgrade.
+
+Q: How do I restore my purchase?
+A: Open the settings, then Full Game & Restore, and choose Restore Purchases.
 
 Q: Does it work offline?
 A: Yes. Only iCloud and Game Center need a connection.

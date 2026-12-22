@@ -27,8 +27,8 @@ def live(app):
 # (builder, App Store id, name, page en, page tr, icon, screenshots folder, facts en, facts tr)
 APPS = [
     ("millionlemons", "6850410668", "Million Lemons", "/millionlemons/", "/millionlemons/tr/", "/millionlemons/img/icon.png", [],
-     "First-person lemonade stand game for iPhone and iPad: a mountain of 1,000,000 lemons on the beach. Pick, cut, squeeze and sell by hand, then build conveyors, presses, a harbour crane and a boat until the last lemon is gone. Game Center rankings, iCloud save, plays offline, no ads.",
-     "iPhone ve iPad için birinci şahıs limonata tezgâhı oyunu: kumsalda 1.000.000 limonluk bir dağ. Elle topla, kes, sık ve sat; sonra bant, pres, liman vinci ve tekneyle son limona kadar bitir. Game Center sıralamaları, iCloud kaydı, internetsiz oynanır, reklamsız."),
+     "First-person lemonade stand game for iPhone and iPad: a mountain of 1,000,000 lemons on the beach. Pick, cut, squeeze and sell by hand, then build conveyors, presses, a bucket wheel and a lemonade tanker until the last lemon is gone. Game Center rankings, iCloud save, plays offline, no ads.",
+     "iPhone ve iPad için birinci şahıs limonata tezgâhı oyunu: kumsalda 1.000.000 limonluk bir dağ. Elle topla, kes, sık ve sat; sonra bant, pres, kepçe çarkı ve tankerle son limona kadar bitir. Game Center sıralamaları, iCloud kaydı, internetsiz oynanır, reklamsız."),
     ("petshopboss", "6846612245", "Pet Shop Boss: Store Tycoon", "/petshopboss/", "/petshopboss/tr/", "/petshopboss/img/icon.png",
      ["/petshopboss/img/shot1.jpg"],
      "3D pet shop store game for iPhone: carry delivery boxes, stock shelves, set prices, scan and take card or cash at the checkout, hire staff, expand with a warehouse, car park, escalator and upper floor, decorate and paint. Game Center leaderboards, iCloud save, plays offline. Free to play with optional rewarded ads and purchases.",
