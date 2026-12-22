@@ -40,12 +40,12 @@ UNLOCKS = {
            ("1", "First checkout and first bin stand"), ("2", "First shelf"), ("3", "First cooler; shopping carts"),
            ("5", "Cashier for the first checkout; pegboard"), ("7", "Information desk; first pallet"), ("8", "Shelf stockers (hired at the desk)"),
            ("10", "First expansion: the shop grows towards the back"), ("13", "Warehouse, then porters"), ("18", "Car park"),
-           ("25", "Second expansion; second checkout and its cashier"), ("38", "Third expansion"), ("50", "Escalator and upper floor")],
+           ("25", "Second expansion; second checkout and its cashier"), ("38", "Third expansion"), ("50", "Escalator and upper floor (an empty floor for now)")],
     "tr": [("Seviye", "Ne açılır"),
            ("1", "İlk kasa ve ilk kasalı stant"), ("2", "İlk raf"), ("3", "İlk soğutucu; alışveriş arabaları"),
            ("5", "İlk kasaya kasiyer; askı panosu"), ("7", "Danışma; ilk palet"), ("8", "Raf görevlileri (danışmadan tutulur)"),
            ("10", "İlk genişleme: dükkân arkaya doğru büyür"), ("13", "Depo, ardından taşıyıcılar"), ("18", "Otopark"),
-           ("25", "İkinci genişleme; ikinci kasa ve kasiyeri"), ("38", "Üçüncü genişleme"), ("50", "Yürüyen merdiven ve üst kat")],
+           ("25", "İkinci genişleme; ikinci kasa ve kasiyeri"), ("38", "Üçüncü genişleme"), ("50", "Yürüyen merdiven ve üst kat (kat şimdilik boş)")],
 }
 
 GUIDES = [
