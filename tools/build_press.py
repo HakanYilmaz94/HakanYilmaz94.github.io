@@ -26,6 +26,10 @@ def live(app):
 
 # (builder, App Store id, name, page en, page tr, icon, screenshots folder, facts en, facts tr)
 APPS = [
+    ("antvale", "6850902170", "Antvale: Ant Colony Wars", "/antvale/", "/antvale/tr/", "/antvale/img/icon.png",
+     ["/antvale/img/nest.jpg", "/antvale/img/antlion.jpg"],
+     "Ant colony game for iPhone: grow a handful of ants into a swarm of more than 10,000, draw scent lines, dig six underground rooms and beat giants, from a stag beetle to the tribute-hungry antlion. 23 languages, plays offline, no ads. First land free, one purchase opens the rest.",
+     "iPhone için karınca kolonisi oyunu: bir avuç karıncadan 10.000'i aşan bir sürü kur, koku çizgileri çiz, yer altına altı oda kaz, geyik böceğinden haraç isteyen karınca aslanına kadar devleri yen. 23 dil, internetsiz oynanır, reklamsız. İlk bölge ücretsiz, tek satın alma kalanını açar."),
     ("millionlemons", "6850410668", "Million Lemons", "/millionlemons/", "/millionlemons/tr/", "/millionlemons/img/icon.png", [],
      "First-person lemonade stand game for iPhone and iPad: a mountain of 1,000,000 lemons on the beach. Pick, cut, squeeze and sell by hand, then build conveyors, presses, a bucket wheel and a lemonade tanker until the last lemon is gone. Game Center rankings, iCloud save, plays offline, no ads.",
      "iPhone ve iPad için birinci şahıs limonata tezgâhı oyunu: kumsalda 1.000.000 limonluk bir dağ. Elle topla, kes, sık ve sat; sonra bant, pres, kepçe çarkı ve tankerle son limona kadar bitir. Game Center sıralamaları, iCloud kaydı, internetsiz oynanır, reklamsız."),

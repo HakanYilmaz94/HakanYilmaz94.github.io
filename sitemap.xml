@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  <url><loc>https://hyapps.app/</loc><lastmod>2026-12-22</lastmod>
+  <url><loc>https://hyapps.app/</loc><lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://hyapps.app/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://hyapps.app/tr/"/></url>
-  <url><loc>https://hyapps.app/tr/</loc><lastmod>2026-12-22</lastmod>
+  <url><loc>https://hyapps.app/tr/</loc><lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://hyapps.app/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://hyapps.app/tr/"/></url>
   <url><loc>https://hyapps.app/quickwits/</loc><lastmod>2026-12-05</lastmod>
@@ -41,6 +41,13 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://hyapps.app/petshopboss/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://hyapps.app/petshopboss/tr/"/></url>
   <url><loc>https://hyapps.app/petshopboss/privacy.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://hyapps.app/antvale/</loc><lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hyapps.app/antvale/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://hyapps.app/antvale/tr/"/></url>
+  <url><loc>https://hyapps.app/antvale/tr/</loc><lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hyapps.app/antvale/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://hyapps.app/antvale/tr/"/></url>
+  <url><loc>https://hyapps.app/antvale/privacy.html</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://hyapps.app/millionlemons/</loc><lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://hyapps.app/millionlemons/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://hyapps.app/millionlemons/tr/"/></url>
@@ -62,10 +69,10 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://hyapps.app/birbdoku/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://hyapps.app/birbdoku/tr/"/></url>
   <url><loc>https://hyapps.app/birbdoku/privacy.html</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://hyapps.app/press/</loc><lastmod>2026-12-22</lastmod>
+  <url><loc>https://hyapps.app/press/</loc><lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://hyapps.app/press/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://hyapps.app/tr/press/"/></url>
-  <url><loc>https://hyapps.app/tr/press/</loc><lastmod>2026-12-22</lastmod>
+  <url><loc>https://hyapps.app/tr/press/</loc><lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://hyapps.app/press/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://hyapps.app/tr/press/"/></url>
   <url><loc>https://hyapps.app/besmele/</loc><lastmod>2026-11-30</lastmod>

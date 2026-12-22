@@ -1,8 +1,23 @@
 {
 "/": {
-"hash": "3ea8ceb229810bf8",
-"modified": "2026-12-22",
+"hash": "3a6e4f58e9b9add7",
+"modified": "2026-12-23",
 "published": "2026-10-11"
+},
+"/antvale/": {
+"hash": "bcd443d53fe849d7",
+"modified": "2026-12-23",
+"published": "2026-12-23"
+},
+"/antvale/privacy.html": {
+"hash": "bbca4219b75c13bb",
+"modified": "2026-12-23",
+"published": "2026-12-23"
+},
+"/antvale/tr/": {
+"hash": "1963c7d9789d2219",
+"modified": "2026-12-23",
+"published": "2026-12-23"
 },
 "/besmele/": {
 "hash": "6ab87df49b2ac7ac",
@@ -1625,8 +1640,8 @@
 "published": "2026-11-30"
 },
 "/press/": {
-"hash": "ef8e3d4998459a4e",
-"modified": "2026-12-22",
+"hash": "77284dd9d33ecf25",
+"modified": "2026-12-23",
 "published": "2026-11-21"
 },
 "/pyramidcraft/": {
@@ -1770,13 +1785,13 @@
 "published": "2026-10-29"
 },
 "/tr/": {
-"hash": "ac105a3a8da78b10",
-"modified": "2026-12-22",
+"hash": "de6ddfefafc4fec2",
+"modified": "2026-12-23",
 "published": "2026-10-20"
 },
 "/tr/press/": {
-"hash": "be20b10f0f3568f5",
-"modified": "2026-12-22",
+"hash": "c1ff102302f85265",
+"modified": "2026-12-23",
 "published": "2026-11-21"
 }
 }

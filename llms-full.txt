@@ -3,6 +3,67 @@
 > HY Apps is an independent studio (one developer) making calm apps and games for iPhone and iPad: full-screen ads are rare
 > and wait for a break, no tracking without permission, no accounts. Contact: hyapps@outlook.com. Short index: https://hyapps.app/llms.txt
 
+## Antvale: Ant Colony Wars
+
+- Page: https://hyapps.app/antvale/
+- Privacy policy: https://hyapps.app/antvale/privacy.html
+- Title: Antvale: Ant Colony Wars, an Ant Colony Game for iPhone
+- Platform: iOS 18 or later
+
+Grow a handful of ants into a swarm of thousands, dig a kingdom under the grass and take the valley back from giants. Offline, no ads.
+
+Features:
+- A living swarm: Every ant walks, carries, follows trails and bites on its own. More than 10,000 fit on the screen.
+- Draw the way: Draw a scent line with your finger and the swarm follows it. Drop sugar where you want a crowd.
+- Dig deeper: Six rooms under the grass, from the hatchery to the queen's chamber, each with its own upgrades.
+- Giants in the way: A stag beetle, a great toad, a centipede and a rival red nest. Their trophies open new lands.
+- The antlion is hungry: It demands tribute: food or ants. It pays in amber. One day you stop paying.
+- Rain, Fury, Rally: Earn abilities and save them for the moment that counts.
+- A real ending: A finale in three stages, then free play for as long as you like.
+- Offline, no ads: No account, no connection, no subscription.
+
+Questions and answers:
+
+Q: When does it come out?
+A: Antvale is coming soon to the App Store for iPhone (iOS 18 or later).
+
+Q: Is it free?
+A: The first land is free to play, with no time limit. One single purchase, The Whole Valley, opens the remaining three lands, the other bosses and the finale. You pay once and keep it. There is no subscription.
+
+Q: How do I restore my purchase?
+A: Open Settings in the game and choose Restore purchase. Use the same Apple Account you bought it with.
+
+Q: Does it have ads?
+A: No. The game has no ads.
+
+Q: Does it work offline?
+A: Yes. Only buying and restoring the purchase need a connection.
+
+Q: Do my ants work while I am away?
+A: Yes, at a slower pace and for up to three hours at a time. The antlion waits politely.
+
+Q: I keep losing to a boss. What now?
+A: A lost fight is not the end: grow the colony, sharpen the bites in the War Room and come back with more ants. Rally and Fury help most when saved for the fight.
+
+Q: Will my progress move to a new iPhone?
+A: The save lives on your device. It moves when you set up the new iPhone from a backup or transfer directly from the old one. Deleting the app deletes the save.
+
+Q: My iPhone gets warm. What can I do?
+A: Turn off Smooth motion (60 fps) in the game's settings.
+
+Q: How do I start over?
+A: Open Settings and choose Start over. Your purchase stays.
+
+Q: Is there an iPad version?
+A: The game is designed for iPhone.
+
+Q: Which languages does it speak?
+A: 23 languages, including English, Turkish, German, French, Spanish, Japanese, Korean and Chinese.
+
+Q: What data does it collect?
+A: Only anonymous usage statistics and crash reports; no account and no tracking. Everything is in the privacy policy.
+
+
 ## Million Lemons
 
 - Page: https://hyapps.app/millionlemons/

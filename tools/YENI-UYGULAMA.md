@@ -103,3 +103,9 @@ Oyunun kendi verisinden iki rehber (EN/TR): 70 ürünün listesi (seviye, reyon,
 (`tools/petshopboss_guides.py`, veri `tools/petshopboss_products.json`; oyun dengesi değişen sürümde yenile). Rehberlere görsel eklendi,
 sürüm 1.0.1, SSS'de kasiyer/danışma bilgisi düzeltildi. **iPad:** `build_petshopboss.py` `IPAD = False`; iPad'li sürüm yayınlanınca
 `True` + `VERSION`, sonra build_petshopboss + build_guides + build_press + build_llms, `llms.txt` elle (iPhone → iPhone and iPad), push, indexnow.
+
+### Antvale 2026-12-23
+"Yakında" ile eklendi (tanıtım EN/TR = destek sayfası, gizlilik, ana sayfa, basın, llms, OG). Görseller oyunun Snap aracından
+(`AntMill/Tools/Snap`: home, siegefar, lion). **Kalan:** mağaza ekran görüntüleri, SSS/karşılaştırma rehberleri, Bing URL Submission.
+Onay gelince `build_antvale.py` `LIVE = True` + ana sayfalar ve llms.txt'de "Coming soon/Yakında" kaldırılır. iCloud ya da Game Center
+eklenirse gizlilik politikası güncellenir.

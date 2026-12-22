@@ -9,7 +9,8 @@ import os
 import re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-APPS = [("Million Lemons", "millionlemons/index.html", "https://hyapps.app/millionlemons/", "https://hyapps.app/millionlemons/privacy.html"),
+APPS = [("Antvale: Ant Colony Wars", "antvale/index.html", "https://hyapps.app/antvale/", "https://hyapps.app/antvale/privacy.html"),
+        ("Million Lemons", "millionlemons/index.html", "https://hyapps.app/millionlemons/", "https://hyapps.app/millionlemons/privacy.html"),
         ("Pet Shop Boss: Store Tycoon", "petshopboss/index.html", "https://hyapps.app/petshopboss/", "https://hyapps.app/petshopboss/privacy.html"),
         ("Jigsaw Puzzle Art: Piecefully", "piecefully/index.html", "https://hyapps.app/piecefully/", "https://hyapps.app/piecefully/privacy.html"),
         ("Pyramid Craft: Brick Builder", "pyramidcraft/index.html", "https://hyapps.app/pyramidcraft/", "https://hyapps.app/pyramidcraft/privacy.html"),
