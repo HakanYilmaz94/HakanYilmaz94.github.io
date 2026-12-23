@@ -150,8 +150,8 @@ T = {
         faq=[
             ("When does it come out?", "Million Lemons is coming soon to the App Store for iPhone and iPad (iOS 18 or later)."),
             ("Does it have ads?", "No. The game has no ads."),
-            ("Is there a trial?", "Yes. The first part of the game is the trial and has no time limit: everything you do by hand, up to your "
-             "first motor. A one-time purchase unlocks the full game with all its machines. There is no subscription."),
+            ("Is there a trial?", "Yes. The first part of the game is the trial and has no time limit: roughly the first half "
+             "hour at the stand, all by hand. A one-time purchase unlocks the full game with all its machines. There is no subscription."),
             ("What is in Deluxe?", "The full game plus a dog and a parrot that come along, golden presses and cart paints. These extras "
              "are only for looks and give no advantage in the ranking. If you already own the full game, you can upgrade."),
             ("How do I restore my purchase?", "Open the settings, then Full Game &amp; Restore, and choose Restore Purchases."),
@@ -204,7 +204,7 @@ T = {
         faq=[
             ("Ne zaman çıkıyor?", "Million Lemons yakında iPhone ve iPad için App Store'da (iOS 18 ve sonrası)."),
             ("Reklam var mı?", "Hayır. Oyunda reklam yok."),
-            ("Deneme sürümü var mı?", "Evet. Oyunun ilk bölümü denemedir ve süre sınırı yoktur: ilk motoruna kadar elle yaptığın her şey. "
+            ("Deneme sürümü var mı?", "Evet. Oyunun ilk bölümü denemedir ve süre sınırı yoktur: tezgâhta her işi elle yaptığın ilk yarım saat kadar. "
              "Tek seferlik bir satın alma, bütün makineleriyle tam oyunu açar. Abonelik yoktur."),
             ("Deluxe'te ne var?", "Tam oyuna ek olarak seninle gelen bir köpek ve bir papağan, altın presler ve tezgâh renkleri. Bu "
              "ekstralar yalnız görünüm içindir, sıralamada avantaj sağlamaz. Tam oyunu aldıysan Deluxe'e yükseltebilirsin."),
