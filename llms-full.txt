@@ -37,13 +37,16 @@ Q: Does it have ads?
 A: No. The game has no ads.
 
 Q: Does it work offline?
-A: Yes. Only buying and restoring the purchase need a connection.
+A: Yes. Only purchases, iCloud and Game Center need a connection.
 
 Q: Do my ants work while I am away?
 A: Yes, at a slower pace and for up to three hours at a time. The antlion waits politely.
 
 Q: I keep losing to a boss. What now?
-A: A lost fight is not the end: grow the colony, sharpen the bites in the War Room and come back with more ants. Rally and Fury help most when saved for the fight.
+A: From the second boss on a lost fight costs one of three lives, and a beaten boss gives one back. The boss stays a little weaker, so grow the colony, sharpen the bites in the War Room and try again. Rally and Fury help most when saved for the fight.
+
+Q: Is there Game Center?
+A: Yes, if you want it: two leaderboards (fastest victory, food carried) and 14 achievements.
 
 Q: Will my progress move to a new iPhone?
 A: Yes, if iCloud is on for the game: the colony follows your Apple Account. If both devices have a colony, the game asks which one to keep.
@@ -62,6 +65,54 @@ A: 23 languages, including English, Turkish, German, French, Spanish, Japanese, 
 
 Q: What data does it collect?
 A: Only anonymous usage statistics and crash reports; no account and no tracking. Everything is in the privacy policy.
+
+Q: What do you do in Antvale?
+A: You plant fields, drop sugar and draw scent lines; the ants find the food and carry it home. The food buys upgrades and underground rooms, and the growing swarm takes the valley back from five bosses.
+
+Q: Do I control every ant?
+A: No. Each ant walks, carries, follows trails and bites on its own. You decide where the food is, what the colony learns and whom it attacks.
+
+Q: How long does it take to finish?
+A: About two and a half hours of play for the whole story. After the victory you can keep growing in free play.
+
+Q: Can I lose?
+A: Yes. From the second boss on, a lost fight costs one of your three lives, and so does a fallen nest. A beaten boss gives one back. With no life left the colony is over and you start again; purchases stay. After the final victory nothing can be lost.
+
+Q: What happens if I wait too long before a boss?
+A: It loses its patience and comes to you. The screen shows how much time is left, and it is generous.
+
+Q: Which bosses are there?
+A: A stag beetle, a great toad, a centipede, a rival red nest and the antlion, whose finale has three stages.
+
+Q: What does the antlion want?
+A: Tribute: food, ants or a mix. It pays in amber, which buys the queen's upgrades. You can refuse, and it will raid the nest for it.
+
+Q: Do my ants work while the app is closed?
+A: Yes, at a slower pace and for up to three hours at a time. A reminder can tell you when their shift is over, if you allow it.
+
+Q: Can I play offline?
+A: Yes. Only purchases, iCloud and Game Center need a connection.
+
+Q: What is free and what is not?
+A: The first land with the stag beetle is free to play for as long as you like. The Whole Valley opens the other three lands, the other bosses and the finale. You pay once.
+
+Q: What is in Deluxe?
+A: Everything in The Whole Valley plus colors, hats, nests and app icons. They change only the look.
+
+Q: Can I play with friends?
+A: No, it is a single-player game. You can compare your fastest victory on Game Center.
+
+Q: Can I turn off the camera shake?
+A: Yes. When Reduce Motion is on in the accessibility settings of your iPhone or iPad, the screen does not shake and the camera cuts instead of flying.
+
+Q: Is there an Android or PC version?
+A: No. Antvale is for iPhone and iPad.
+
+Q: Which languages does it support?
+A: English, Arabic, Chinese (Simplified and Traditional), Danish, Dutch, Finnish, French, German, Hebrew, Indonesian, Italian, Japanese, Korean, Norwegian, Polish, Portuguese (Brazil), Russian, Spanish, Swedish, Thai, Turkish and Vietnamese.
+
+Q: How do I contact you?
+A: Write to hyapps@outlook.com. The developer reads every message.
 
 
 ## Million Lemons
@@ -147,7 +198,7 @@ Q: Can I play offline?
 A: Yes. Only iCloud and Game Center need a connection.
 
 Q: How does the trial work?
-A: You can play the beginning, roughly the first half hour, with no time limit. A one-time purchase then opens all machines and the rest of the hill, and your progress carries on.
+A: You can play the beginning, roughly the first half hour, with no time limit. A one-time purchase then opens all the remaining upgrades, and your progress carries on.
 
 Q: Does it run on iPad?
 A: Yes, on iPhone and iPad with iOS 18 or later, in landscape.

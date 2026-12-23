@@ -40,6 +40,11 @@ PRIVACY = {
          "technical state of the game, the device model, the iOS version and a random installation identifier, so that we can fix the "
          "problem. Google processes the statistics and crash reports for us under the "
          "<a href=\"https://firebase.google.com/support/privacy\">Firebase privacy terms</a>."),
+        ("Game Center", "If you are signed in to Game Center, the game sends your fastest victory, the food your colonies carried and your achievements to "
+         "Apple's Game Center, where other players can see them next to your Game Center nickname. This is between you and Apple, under Apple's privacy "
+         "policy; we do not store it. Without Game Center the game plays the same."),
+        ("Reminders", "If you allow notifications, the game itself schedules a few reminders on your device, for example when the ants' shift is over. "
+         "Nothing is sent over the internet for this. Turn them off in the game's settings or in the Settings app."),
         ("No ads, no tracking", "The game contains no advertising, does not use the advertising identifier and does not follow you "
          "across other apps or websites. We do not sell data."),
         ("Purchases", "Purchases are handled entirely by Apple through the App Store. We never see your payment details; the game "
@@ -70,6 +75,11 @@ PRIVACY = {
         ("Çökme raporları (Firebase Crashlytics)", "Oyun çökerse App Store'dan kurulan kopya; oyunun teknik durumunu, cihaz modelini, iOS "
          "sürümünü ve rastgele bir kurulum kimliğini içeren bir rapor gönderir; sorunu böyle düzeltebiliriz. Google, istatistikleri ve çökme "
          "raporlarını bizim adımıza <a href=\"https://firebase.google.com/support/privacy\">Firebase gizlilik koşulları</a> kapsamında işler."),
+        ("Game Center", "Game Center'a giriş yaptıysan oyun en hızlı zaferini, kolonilerinin taşıdığı yiyeceği ve başarımlarını Apple'ın Game Center'ına "
+         "gönderir; başka oyuncular bunları Game Center takma adının yanında görebilir. Bu, Apple'ın gizlilik politikası kapsamında Apple ile senin aranda; "
+         "biz saklamayız. Oyun Game Center olmadan da aynıdır."),
+        ("Hatırlatmalar", "Bildirimlere izin verirsen oyun, örneğin karıncaların mesaisi bitince, cihazında birkaç hatırlatma planlar. Bunun için "
+         "internetten hiçbir şey gönderilmez. Oyunun ayarlarından ya da Ayarlar uygulamasından kapatabilirsin."),
         ("Reklam yok, izleme yok", "Oyunda reklam yoktur; oyun reklam kimliğini kullanmaz ve seni başka uygulama ya da sitelerde "
          "takip etmez. Veri satmayız."),
         ("Satın almalar", "Satın almaları tamamen Apple, App Store üzerinden yürütür. Ödeme bilgilerini hiçbir zaman görmeyiz; oyun yalnız "
@@ -150,6 +160,8 @@ T = {
                ("Dig", "Open rooms and buy upgrades with food."),
                ("Surround", "Send the swarm at whatever is too big for one ant."),
                ("Refuse", "When the colony is ready, stop paying the antlion.")],
+        guides_h="Guides",
+        guides=[("/antvale/faq/", "Antvale FAQ"), ("/antvale/beginners-guide/", "Beginner's guide: 11 tips"), ("/antvale/best-ant-colony-games-iphone/", "Best ant colony games: how to choose")],
         support_h="Support",
         contact="A bug, an idea or a question? Write to us at {mail}. Please include your device model and iOS version. We read every message.",
         faq=[
@@ -158,10 +170,11 @@ T = {
              "three lands, the other bosses and the finale. Deluxe adds colors, hats and nests for the colony; they change only the look. You pay once and keep it. There is no subscription."),
             ("How do I restore my purchase?", "Open Settings in the game and choose Restore purchase. Use the same Apple Account you bought it with."),
             ("Does it have ads?", "No. The game has no ads."),
-            ("Does it work offline?", "Yes. Only buying and restoring the purchase need a connection."),
+            ("Does it work offline?", "Yes. Only purchases, iCloud and Game Center need a connection."),
             ("Do my ants work while I am away?", "Yes, at a slower pace and for up to three hours at a time. The antlion waits politely."),
-            ("I keep losing to a boss. What now?", "A lost fight is not the end: grow the colony, sharpen the bites in the War Room and come "
-             "back with more ants. Rally and Fury help most when saved for the fight."),
+            ("I keep losing to a boss. What now?", "From the second boss on a lost fight costs one of three lives, and a beaten boss gives one back. The boss stays a little weaker, so "
+             "grow the colony, sharpen the bites in the War Room and try again. Rally and Fury help most when saved for the fight."),
+            ("Is there Game Center?", "Yes, if you want it: two leaderboards (fastest victory, food carried) and 14 achievements."),
             ("Will my progress move to a new iPhone?", "Yes, if iCloud is on for the game: the colony follows your Apple Account. If both devices have a colony, "
              "the game asks which one to keep."),
             ("My iPhone gets warm. What can I do?", "Turn off Smooth motion (60 fps) in the game's settings."),
@@ -202,6 +215,8 @@ T = {
                ("Kaz", "Oda aç, yiyecekle yükseltme al."),
                ("Kuşat", "Tek karıncaya büyük gelen her şeyin üstüne sürüyü gönder."),
                ("Reddet", "Koloni hazır olunca karınca aslanına ödemeyi kes.")],
+        guides_h="Rehberler",
+        guides=[("/antvale/tr/sss/", "Antvale SSS"), ("/antvale/tr/baslangic-rehberi/", "Başlangıç rehberi: 11 ipucu"), ("/antvale/tr/en-iyi-karinca-oyunlari/", "En iyi karınca oyunları: nasıl seçilir")],
         support_h="Destek",
         contact="Bir hata, bir fikir ya da bir soru mu var? {mail} adresine yaz. Lütfen cihaz modelini ve iOS sürümünü de ekle. Her mesajı okuyoruz.",
         faq=[
@@ -210,10 +225,11 @@ T = {
              "finali açar. Deluxe koloniye renkler, şapkalar ve yuvalar ekler; yalnız görünüşü değiştirir. Bir kez ödersin, hep senin olur. Abonelik yoktur."),
             ("Satın alımımı nasıl geri yüklerim?", "Oyunda Ayarlar'ı aç ve Satın alımı geri yükle'yi seç. Satın aldığın Apple Hesabı ile giriş yapmış olmalısın."),
             ("Reklam var mı?", "Hayır. Oyunda reklam yok."),
-            ("İnternetsiz oynanır mı?", "Evet. Yalnız satın alma ve geri yükleme bağlantı ister."),
+            ("İnternetsiz oynanır mı?", "Evet. Yalnız satın alma, iCloud ve Game Center bağlantı ister."),
             ("Ben yokken karıncalar çalışır mı?", "Evet, daha yavaş ve bir seferde en çok üç saat. Karınca aslanı kibarca bekler."),
-            ("Bir boss'a hep yeniliyorum, ne yapmalıyım?", "Kaybedilen savaş son değildir: koloniyi büyüt, Savaş Odası'nda ısırıkları keskinleştir ve daha "
-             "çok karıncayla dön. Toplan ve Öfke en çok savaşa saklandığında işe yarar."),
+            ("Bir boss'a hep yeniliyorum, ne yapmalıyım?", "İkinci boss'tan başlayarak kaybedilen savaş üç canından birini götürür, yenilen boss bir can geri verir. Boss biraz zayıf kalır; "
+             "koloniyi büyüt, Savaş Odası'nda ısırıkları keskinleştir ve yeniden dene. Toplan ve Öfke en çok savaşa saklandığında işe yarar."),
+            ("Game Center var mı?", "Evet, istersen: iki sıralama (en hızlı zafer, taşınan yiyecek) ve 14 başarım."),
             ("İlerlemem yeni iPhone'a geçer mi?", "Evet, oyun için iCloud açıksa: koloni Apple Hesabı'nla gelir. İki cihazda da koloni varsa oyun "
              "hangisinin kalacağını sorar."),
             ("iPhone'um ısınıyor, ne yapabilirim?", "Oyunun ayarlarından Akıcı görüntü (60 kare) seçeneğini kapat."),
@@ -246,6 +262,7 @@ def page(t):
                     for em, h, p in t["features"])
     steps = "".join(f"<div><b>{n}. {e(h)}</b><span>{e(d)}</span></div>" for n, (h, d) in enumerate(t["steps"], 1))
     faq = "".join(f"<details><summary>{e(q)}</summary><p>{a}</p></details>" for q, a in t["faq"])
+    guides = "".join(f'<a href="{h}">{e(n)} →</a>' for h, n in t["guides"])
     plain = lambda a: html.unescape(__import__("re").sub(r"<[^>]+>", "", a))
     canonical = f"https://hyapps.app{t['path']}"
     desc = meta_desc(t["desc"])
@@ -325,6 +342,11 @@ def page(t):
     <p class="kicker">{e(t["day_kicker"])}</p>
     <h2>{e(t["day_h"])}</h2>
     <div class="twists">{steps}</div>
+  </section>
+
+  <section class="guides-sec">
+    <h2>{e(t["guides_h"])}</h2>
+    <div class="guides-links">{guides}</div>
   </section>
 
   <section class="support" id="support">

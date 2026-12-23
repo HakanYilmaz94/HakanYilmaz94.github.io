@@ -1,0 +1,19 @@
+/* Antvale theme for the guide pages, on top of /assets/app.css: meadow green, soil brown and amber. */
+:root {
+  --bg: #f6f4e4;
+  --card: #fffdf8;
+  --ink: #2e2417;
+  --muted: #625643;
+  --line: #d8cfa8;
+  --gold: #96560c;
+  --gold-hi: #ffc83d;
+  --night: #3f6b2a;
+  --night-2: #5c8a3a;
+  --on-night: #fffbe6;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #1c1710; --card: #2a2218; --ink: #f4ecd8; --muted: #b9ab91; --line: #4a3d2b; --gold: #ffc83d; }
+}
+.bar { background: rgba(63, 107, 42, .8); }
+.foot { background: #241a10; }
+.article .shot { display: block; width: 100%; max-width: 340px; height: auto; border-radius: 18px; margin: 8px auto 24px; }

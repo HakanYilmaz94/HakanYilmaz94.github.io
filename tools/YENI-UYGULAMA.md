@@ -113,3 +113,9 @@ sürüm 1.0.1, SSS'de kasiyer/danışma bilgisi düzeltildi. **iPad:** `build_pe
 (`AntMill/Tools/Snap`: home, siegefar, lion). **Kalan:** mağaza ekran görüntüleri, SSS/karşılaştırma rehberleri, Bing URL Submission.
 Onay gelince `build_antvale.py` `LIVE = True` + ana sayfalar ve llms.txt'de "Coming soon/Yakında" kaldırılır. iCloud ya da Game Center
 eklenirse gizlilik politikası güncellenir.
+
+### Antvale 2026-12-23
+Rehberler `tools/antvale_guides.py`: SSS, "en iyi karınca oyunları" karşılaştırması, başlangıç rehberi (EN + TR, 6 sayfa); gizlilik politikasına Game Center ve
+hatırlatmalar; llms.txt satırı ve rehberleri. IndexNow gönderildi; **Bing URL Submission yapılmadı** (Hakan'ın Chrome'u gerekir). Onay gelince: `build_antvale.py`
+`LIVE = True` → antvale + press + guides + llms; llms.txt ve ana sayfalardaki "Coming soon/Yakında" elle kaldırılır. Denge değişirse süre (2,5 saat), can (3)
+ve başarım sayısı (14) SSS, rehber, tanıtım ve llms.txt'te güncellenir.
