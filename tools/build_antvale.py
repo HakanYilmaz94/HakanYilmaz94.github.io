@@ -172,7 +172,7 @@ T = {
             ("Does it have ads?", "No. The game has no ads."),
             ("Does it work offline?", "Yes. Only purchases, iCloud and Game Center need a connection."),
             ("Do my ants work while I am away?", "Yes, at a slower pace and for up to three hours at a time. The antlion waits politely."),
-            ("I keep losing to a boss. What now?", "The boss stays a little weaker after each lost fight. From the second boss on a bad defeat can end the colony, so check the forecast first, "
+            ("I keep losing to a boss. What now?", "Only the first boss comes back weaker. From the second boss on the colony ends if the nest is torn down, so check the forecast first, "
              "grow the colony, sharpen the bites in the War Room and try again. Rally and Fury help most when saved for the fight."),
             ("Is there Game Center?", "Yes, if you want it: two leaderboards (fastest victory, food carried) and 14 achievements."),
             ("Will my progress move to a new iPhone?", "Yes, if iCloud is on for the game: the colony follows your Apple Account. If both devices have a colony, "
@@ -227,7 +227,7 @@ T = {
             ("Reklam var mı?", "Hayır. Oyunda reklam yok."),
             ("İnternetsiz oynanır mı?", "Evet. Yalnız satın alma, iCloud ve Game Center bağlantı ister."),
             ("Ben yokken karıncalar çalışır mı?", "Evet, daha yavaş ve bir seferde en çok üç saat. Karınca aslanı kibarca bekler."),
-            ("Bir boss'a hep yeniliyorum, ne yapmalıyım?", "Kaybedilen her savaş boss'u biraz zayıf bırakır. İkinci boss'tan başlayarak ağır bir yenilgi koloniyi bitirebilir; önce tahmine bak, "
+            ("Bir boss'a hep yeniliyorum, ne yapmalıyım?", "Yalnız ilk boss zayıflayıp geri gelir. İkinci boss'tan başlayarak yuva yıkılırsa koloni biter; önce tahmine bak, "
              "koloniyi büyüt, Savaş Odası'nda ısırıkları keskinleştir ve yeniden dene. Toplan ve Öfke en çok savaşa saklandığında işe yarar."),
             ("Game Center var mı?", "Evet, istersen: iki sıralama (en hızlı zafer, taşınan yiyecek) ve 14 başarım."),
             ("İlerlemem yeni iPhone'a geçer mi?", "Evet, oyun için iCloud açıksa: koloni Apple Hesabı'nla gelir. İki cihazda da koloni varsa oyun "
