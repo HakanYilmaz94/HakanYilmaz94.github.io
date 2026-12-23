@@ -95,7 +95,7 @@ Bing 2026-12-22: 7 adres URL Submission + 9 IndexNow. **Durum:** `/pyramidcraft/
 değil, dış bağlantı: Bing'de asıl engel bu görünüyor. AI Performance ekranı ilerlemeyi ölçmek için.
 
 ### Million Lemons 2026-12-22, 2026-12-23
-"Yakında" ile eklendi. 2026-12-23: gerçek ikon ve oyundan 9 görsel (`Store/raw` karelerinden), 23 dil, 52 yükseltme, altın limon; beş rehber EN/TR
+"Yakında" ile eklendi. 2026-12-23: gerçek ikon ve oyundan 9 görsel (`Store/raw` karelerinden), 23 dil, 52 yükseltme (altın limon oyundan ve siteden kaldırıldı, 2026-12-23); beş rehber EN/TR
 (`tools/millionlemons_guides.py`): SSS, "Too Many Lemons benzeri oyunlar" karşılaştırması, en iyi incremental oyunlar, başlangıç rehberi, 52 yükseltmenin
 listesi (`tools/export_millionlemons.py` oyunun verisinden üretir; denge değişen sürümde yeniden çalıştır). llms.txt, basın, OG, sitemap, IndexNow tamam.
 Too Many Lemons bilgileri patch.gg sayfasından (Aralık 2026); **o oyunun iPhone/iPad sürümü çıkarsa** `similar` + SSS + llms.txt güncellenir. Bu ad yalnız sitede, mağaza alanlarında asla.

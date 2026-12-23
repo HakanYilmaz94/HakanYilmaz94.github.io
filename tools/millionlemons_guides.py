@@ -44,7 +44,6 @@ GUIDES = [
                 ("How long does it take to finish?", "Most runs take two to three hours. A quick player who knows the upgrades can finish in about two."),
                 ("Does the game end?", "Yes. When the last lemon is gone the beach celebrates and you see your time and statistics. You can keep walking around or start over to beat your best time."),
                 ("Is it an idle game?", "Partly. You start with your own hands, and later the belts, presses and the tanker work on their own while the game is open. It does not count lemons while the app is closed."),
-                ("What is a golden lemon?", "Once you own your first conveyor belt, a golden lemon lands on the beach now and then. Reach it in time and every machine works faster for twenty seconds. Catch several in a row and the rush gets stronger."),
                 ("Can I play offline?", "Yes. Only iCloud and Game Center need a connection."),
                 ("Does it have ads?", "No, there are no ads at all."),
                 ("How does the trial work?", "You can play the beginning, roughly the first half hour, with no time limit. A one-time purchase then opens all machines and the rest of the hill, and your progress carries on."),
@@ -77,7 +76,6 @@ GUIDES = [
                 ("Oyun ne kadar sürer?", "Çoğu oyuncuda iki üç saat. Yükseltmeleri bilen hızlı bir oyuncu yaklaşık iki saatte bitirebilir."),
                 ("Oyunun sonu var mı?", "Evet. Son limon bitince kumsal kutlar; süreni ve istatistiklerini görürsün. Gezmeye devam edebilir ya da süreni geçmek için baştan başlayabilirsin."),
                 ("Bu bir idle oyun mu?", "Kısmen. Kendi ellerinle başlarsın; sonra bantlar, presler ve tanker oyun açıkken kendi başına çalışır. Uygulama kapalıyken limon sayılmaz."),
-                ("Altın limon nedir?", "İlk bandı aldıktan sonra arada bir kumsala altın limon düşer. Zamanında yetişirsen bütün makineler yirmi saniye daha hızlı çalışır. Art arda yakalarsan etkisi büyür."),
                 ("İnternetsiz oynanır mı?", "Evet. Yalnız iCloud ve Game Center bağlantı ister."),
                 ("Reklam var mı?", "Hayır, hiç reklam yok."),
                 ("Deneme nasıl çalışıyor?", "Oyunun başını, yaklaşık ilk yarım saati, süre sınırı olmadan oynarsın. Tek seferlik satın alma bütün makineleri ve yığının geri kalanını açar; ilerlemen devam eder."),
@@ -107,7 +105,7 @@ GUIDES = [
                 ["Setting", "Your street, blocked by lemons", "A sunny beach with a boardwalk and customers"],
                 ["The pile", "One billion lemons", "One million lemons, counted one by one"],
                 ["Growing", "Bigger cart, faster press, conveyor and more", f"{N} upgrades: hand tools, presses, three belts, pipes, a tanker"],
-                ["Extras", "Friends in the same street", "Golden lemons that set off a rush, 13 milestones, a finale with your time"],
+                ["Extras", "Friends in the same street", "13 milestones with fireworks and a bonus, a finale with your time"],
                 ["Offline", "Needs a browser", "Yes, with no account"],
                 ["Price model", "Free in the browser", "Start right away; one-time purchase for the full game, no ads"]]}),
                 ("Pick Too Many Lemons if", {"list": [
@@ -138,7 +136,7 @@ GUIDES = [
                 ["Mekân", "Limonla kapanmış sokağın", "Müşterileri olan güneşli bir kumsal"],
                 ["Yığın", "Bir milyar limon", "Tek tek sayılan bir milyon limon"],
                 ["Büyüme", "Daha büyük araba, daha hızlı pres, bant ve fazlası", f"{N} yükseltme: el aletleri, presler, üç bant, borular, tanker"],
-                ["Ekstralar", "Arkadaşların aynı sokakta", "Makineleri coşturan altın limonlar, 13 hedef, süreni gösteren bir final"],
+                ["Ekstralar", "Arkadaşların aynı sokakta", "Havai fişekli ve ödüllü 13 hedef, süreni gösteren bir final"],
                 ["İnternetsiz", "Tarayıcı ister", "Evet, hesapsız"],
                 ["Fiyat modeli", "Tarayıcıda ücretsiz", "Hemen başlanır; tam oyun tek seferlik satın alma, reklam yok"]]}),
                 ("Too Many Lemons'ı seç", {"list": ["Bilgisayar başındaysan ve bir tarayıcı sekmesinde başlamak istiyorsan.", "Yığını arkadaşlarınla birlikte temizlemek istiyorsan."]}),
@@ -215,7 +213,7 @@ GUIDES = [
     dict(app="millionlemons", key="tips", img="scoop", langs={
         "en": dict(path="/millionlemons/beginners-guide/", alt="Filling a sand bucket at the lemon hill in Million Lemons",
             title="Million Lemons Beginner's Guide: 10 Tips for a Faster Finish",
-            desc="Ten tips for Million Lemons: what to buy first, how to keep hands, presses and customers in balance, when machines pay off and how to use golden lemons.",
+            desc="Ten tips for Million Lemons: what to buy first, how to keep hands, presses and customers in balance, when machines pay off and how to use the milestones.",
             intro=["You can finish Million Lemons without any plan. If you want to be quick, or just feel stuck, these ten tips help."],
             sections=[("The first half hour", {"list": [
                 "Buy the first press at once. It costs $2 of game money and nothing else saves as much time for its price.",
@@ -228,14 +226,14 @@ GUIDES = [
                     "Pipes and the big tank replace the tray. Once they stand, one turn at the tap sells everything in the tank.",
                     "Read the numbers on the cards: a belt upgrade does nothing if the presses are already behind."]}),
                 ("The last third", {"list": [
-                    "Catch the golden lemons. Each one speeds up every machine for twenty seconds, and catches in a row make the next rush stronger. A missed one resets the row.",
+                    "Watch the next milestone. Each one pays a bonus worth about a minute of sales; if you are just short of an upgrade, it may close the gap.",
                     "Keep buying. The late upgrades are strong and pay off until about ten minutes before the end."]})],
             faq=[("What should I buy first in Million Lemons?", "The first press, then the Sand Bucket and the Cup Tray."),
                  ("What is the fastest time?", "Our test player finishes in about two hours. Your own best time is kept and can go on the Game Center leaderboard."),
                  ("Do the machines work while the app is closed?", "No. They work while the game is open; your beach waits for you exactly as you left it.")]),
         "tr": dict(path="/millionlemons/tr/baslangic-rehberi/", alt="Million Lemons'ta limon yığınında kum kovasını doldurmak",
             title="Million Lemons Başlangıç Rehberi: Daha Hızlı Bitirmek İçin 10 İpucu",
-            desc="Million Lemons için on ipucu: önce ne alınır, toplama, sıkma ve satış nasıl dengede tutulur, makineler ne zaman değer, altın limon nasıl kullanılır.",
+            desc="Million Lemons için on ipucu: önce ne alınır, toplama, sıkma ve satış nasıl dengede tutulur, makineler ne zaman değer, hedef ödülleri nasıl kullanılır.",
             intro=["Million Lemons plansız da biter. Hızlı olmak istiyorsan ya da takıldığını hissediyorsan bu on ipucu işine yarar."],
             sections=[("İlk yarım saat", {"list": [
                 "İlk presi hemen al. Oyun parasıyla iki dolardır ve harcadığın paraya göre en çok zamanı o kazandırır.",
@@ -248,7 +246,7 @@ GUIDES = [
                     "Borular ve büyük depo tepsinin yerini alır. Kurulunca musluğu bir kez açmak depodaki her şeyi satar.",
                     "Kartlardaki sayılara bak: presler zaten geride kalıyorsa bant yükseltmesi işe yaramaz."]}),
                 ("Son üçte bir", {"list": [
-                    "Altın limonları yakala. Her biri bütün makineleri yirmi saniye hızlandırır; art arda yakalamak sonrakini güçlendirir. Kaçırmak seriyi sıfırlar.",
+                    "Sıradaki hedefi izle. Her hedef yaklaşık bir dakikalık satış kadar ödül verir; bir yükseltmeye az kaldıysa farkı kapatabilir.",
                     "Almaya devam et. Son yükseltmeler güçlüdür ve bitişe yaklaşık on dakika kalana kadar değer."]})],
             faq=[("Million Lemons'ta önce ne almalıyım?", "Önce ilk presi, sonra kum kovasını ve bardak tepsisini."),
                  ("En hızlı bitiriş ne kadar?", "Deneme oyuncumuz yaklaşık iki saatte bitiriyor. Kendi en iyi süren saklanır ve Game Center sıralamasına girebilir."),

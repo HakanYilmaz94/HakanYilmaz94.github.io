@@ -79,7 +79,6 @@ Features:
 - Customers on the beach: People stop by the stand while you work. Fill the cups, carry them over and sell; nobody rushes you.
 - 52 upgrades: From a sand bucket to a scoop wagon, from a twist squeezer to a factory press: a new tool is always the next step.
 - Let the machines run: Scoop wheels dig, up to three belts carry, the presses squeeze and a tanker takes the lemonade away.
-- Golden lemons: One lands on the beach now and then. Reach it in time and every machine goes into a lemon rush.
 - 13 milestones: Fireworks and a bonus on the way from the first thousand lemons to the last one.
 - A real ending: When the last lemon is gone the beach throws a party, and you can start over to beat your time.
 - World ranking: Compare your fastest finish and the lemons you have picked on Game Center.
@@ -143,9 +142,6 @@ A: Yes. When the last lemon is gone the beach celebrates and you see your time a
 
 Q: Is it an idle game?
 A: Partly. You start with your own hands, and later the belts, presses and the tanker work on their own while the game is open. It does not count lemons while the app is closed.
-
-Q: What is a golden lemon?
-A: Once you own your first conveyor belt, a golden lemon lands on the beach now and then. Reach it in time and every machine works faster for twenty seconds. Catch several in a row and the rush gets stronger.
 
 Q: Can I play offline?
 A: Yes. Only iCloud and Game Center need a connection.
