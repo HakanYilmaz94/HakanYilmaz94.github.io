@@ -2,7 +2,7 @@
  {
   "id": "bucket",
   "tab": "collect",
-  "cost": 6,
+  "cost": 7,
   "en": [
    "Sand Bucket",
    "A bright beach bucket with a wire handle."
@@ -15,7 +15,7 @@
  {
   "id": "basket",
   "tab": "collect",
-  "cost": 42,
+  "cost": 50,
   "en": [
    "Wicker Basket",
    "Wide, light and woven by hand."
@@ -28,7 +28,7 @@
  {
   "id": "beachCart",
   "tab": "collect",
-  "cost": 240,
+  "cost": 280,
   "en": [
    "Beach Trolley",
    "Balloon wheels roll over soft sand."
@@ -41,7 +41,7 @@
  {
   "id": "trailer",
   "tab": "collect",
-  "cost": 1300,
+  "cost": 1500,
   "en": [
    "Scoop Wagon",
    "Fifty lemons a shovelful, hundreds a trip."
@@ -54,7 +54,7 @@
  {
   "id": "quickHands",
   "tab": "collect",
-  "cost": 58,
+  "cost": 68,
   "en": [
    "Quick Hands",
    "Pick lemons faster."
@@ -67,7 +67,7 @@
  {
   "id": "quickHands2",
   "tab": "collect",
-  "cost": 200,
+  "cost": 240,
   "en": [
    "Quick Hands 2",
    "Pick lemons faster."
@@ -80,7 +80,7 @@
  {
   "id": "deepBasket",
   "tab": "collect",
-  "cost": 1600,
+  "cost": 1900,
   "en": [
    "Deeper Weave",
    "Every container holds more."
@@ -93,7 +93,7 @@
  {
   "id": "highSides",
   "tab": "collect",
-  "cost": 47500,
+  "cost": 51000,
   "en": [
    "Higher Sides",
    "Two more boards round the trailer."
@@ -119,7 +119,7 @@
  {
   "id": "leverJuicer",
   "tab": "squeeze",
-  "cost": 35,
+  "cost": 41,
   "en": [
    "Squash Arm",
    "Whole lemons on the plate, one pull of the arm."
@@ -132,7 +132,7 @@
  {
   "id": "choppingLever",
   "tab": "squeeze",
-  "cost": 120,
+  "cost": 140,
   "en": [
    "Row Slicer",
    "Halves a row of lemons; the halves slide down to the press."
@@ -145,7 +145,7 @@
  {
   "id": "crankMill",
   "tab": "squeeze",
-  "cost": 600,
+  "cost": 710,
   "en": [
    "Wheel Grinder",
    "Fill the hopper and turn the big wheel."
@@ -158,7 +158,7 @@
  {
   "id": "electricPress",
   "tab": "squeeze",
-  "cost": 20500,
+  "cost": 22000,
   "en": [
    "Stamp Press",
    "A motor drives the big piston: one push flattens a whole heap."
@@ -171,7 +171,7 @@
  {
   "id": "hydraulicPress",
   "tab": "squeeze",
-  "cost": 44000,
+  "cost": 48000,
   "en": [
    "Hydraulic Press",
    "Two rams, one after the other, on a bed as wide as a door."
@@ -184,7 +184,7 @@
  {
   "id": "rollerCrusher",
   "tab": "squeeze",
-  "cost": 210000,
+  "cost": 230000,
   "en": [
    "Roller Crusher",
    "Two giant rollers swallow a whole trailer."
@@ -197,7 +197,7 @@
  {
   "id": "factoryPress",
   "tab": "squeeze",
-  "cost": 483000,
+  "cost": 520000,
   "en": [
    "Factory Press",
    "The last word in squeezing."
@@ -210,7 +210,7 @@
  {
   "id": "bearing",
   "tab": "squeeze",
-  "cost": 270,
+  "cost": 320,
   "en": [
    "Smooth Bearings",
    "Every press turns faster."
@@ -223,7 +223,7 @@
  {
   "id": "bearing2",
   "tab": "squeeze",
-  "cost": 1750,
+  "cost": 2100,
   "en": [
    "Smooth Bearings 2",
    "Every press turns faster."
@@ -236,7 +236,7 @@
  {
   "id": "bearing3",
   "tab": "squeeze",
-  "cost": 164000,
+  "cost": 180000,
   "en": [
    "Smooth Bearings 3",
    "Every press turns faster."
@@ -249,7 +249,7 @@
  {
   "id": "cupTray",
   "tab": "sell",
-  "cost": 10,
+  "cost": 12,
   "en": [
    "Cup Tray",
    "Pour a whole row and serve several people at once."
@@ -262,7 +262,7 @@
  {
   "id": "bigPitcher",
   "tab": "sell",
-  "cost": 130,
+  "cost": 150,
   "en": [
    "Big Pitcher",
    "Fill and carry far more cups a round."
@@ -275,7 +275,7 @@
  {
   "id": "iceCart",
   "tab": "sell",
-  "cost": 700,
+  "cost": 830,
   "en": [
    "Rolling Cooler",
    "A glass drum of lemonade: two hundred cups a round."
@@ -288,7 +288,7 @@
  {
   "id": "barDeal",
   "tab": "sell",
-  "cost": 46500,
+  "cost": 50000,
   "en": [
    "Beach Bar Deal",
    "The bars along the beach pay extra for every cup."
@@ -301,7 +301,7 @@
  {
   "id": "barDeal2",
   "tab": "sell",
-  "cost": 306000,
+  "cost": 330000,
   "en": [
    "Beach Bar Deal 2",
    "The bars along the beach pay extra for every cup."
@@ -314,7 +314,7 @@
  {
   "id": "fastTap",
   "tab": "sell",
-  "cost": 145,
+  "cost": 170,
   "en": [
    "Quick Pour",
    "Serve faster."
@@ -327,7 +327,7 @@
  {
   "id": "fastTap2",
   "tab": "sell",
-  "cost": 1450,
+  "cost": 1700,
   "en": [
    "Quick Pour 2",
    "Serve faster."
@@ -340,7 +340,7 @@
  {
   "id": "signUmbrella",
   "tab": "sell",
-  "cost": 48,
+  "cost": 57,
   "en": [
    "Sign & Umbrella",
    "The stand looks the part: every cup brings more."
@@ -353,20 +353,20 @@
  {
   "id": "jukebox",
   "tab": "sell",
-  "cost": 2100,
+  "cost": 2500,
   "en": [
-   "Beach Radio",
-   "Happy tunes, happy tips."
+   "Party Speakers",
+   "The radio, only bigger. Happy tunes, happy tips."
   ],
   "tr": [
-   "Plaj Radyosu",
-   "Neşeli müzik, bol bahşiş."
+   "Parti Hoparlörleri",
+   "Radyonun büyüğü. Neşeli müzik, bol bahşiş."
   ]
  },
  {
   "id": "mint",
   "tab": "sell",
-  "cost": 5400,
+  "cost": 6400,
   "en": [
    "Fresh Mint",
    "A sprig in every cup. People gladly pay for it."
@@ -379,7 +379,7 @@
  {
   "id": "sodaSiphon",
   "tab": "soda",
-  "cost": 165,
+  "cost": 190,
   "en": [
    "Soda Siphon",
    "Unlocks lemon soda. Half of every sale is soda."
@@ -392,7 +392,7 @@
  {
   "id": "carbonator",
   "tab": "soda",
-  "cost": 22400,
+  "cost": 24000,
   "en": [
    "Soda Machine",
    "Mixes the soda for you."
@@ -405,7 +405,7 @@
  {
   "id": "iceMaker",
   "tab": "soda",
-  "cost": 23000,
+  "cost": 25000,
   "en": [
    "Ice Machine",
    "Ice-cold soda sells for more."
@@ -418,7 +418,7 @@
  {
   "id": "gravityPipe",
   "tab": "auto",
-  "cost": 4800,
+  "cost": 5700,
   "en": [
    "Juice Line",
    "Juice flows to a tank at the stand. No more carrying: just open the tap."
@@ -431,7 +431,7 @@
  {
   "id": "pipeTank",
   "tab": "auto",
-  "cost": 21800,
+  "cost": 24000,
   "en": [
    "Big Tank",
    "A taller tank at the stand: open the tap less often."
@@ -444,7 +444,7 @@
  {
   "id": "conveyor",
   "tab": "auto",
-  "cost": 21500,
+  "cost": 23000,
   "en": [
    "Conveyor Belt",
    "Lemons ride from the pile to the press by themselves."
@@ -457,7 +457,7 @@
  {
   "id": "conveyor2",
   "tab": "auto",
-  "cost": 78000,
+  "cost": 84000,
   "en": [
    "Second Belt",
    "Another belt beside the first, with its own hopper and bin."
@@ -470,7 +470,7 @@
  {
   "id": "conveyor3",
   "tab": "auto",
-  "cost": 248000,
+  "cost": 270000,
   "en": [
    "Third Belt",
    "Three belts side by side: the hill has no chance."
@@ -483,7 +483,7 @@
  {
   "id": "pressMotor",
   "tab": "auto",
-  "cost": 46000,
+  "cost": 50000,
   "en": [
    "Auto Press",
    "As long as there are lemons, the press runs by itself."
@@ -496,7 +496,7 @@
  {
   "id": "pressMotor2",
   "tab": "auto",
-  "cost": 79000,
+  "cost": 85000,
   "en": [
    "Auto Press 2",
    "As long as there are lemons, the press runs by itself."
@@ -509,7 +509,7 @@
  {
   "id": "pressMotor3",
   "tab": "auto",
-  "cost": 342000,
+  "cost": 370000,
   "en": [
    "Auto Press 3",
    "As long as there are lemons, the press runs by itself."
@@ -522,7 +522,7 @@
  {
   "id": "hopper",
   "tab": "auto",
-  "cost": 22100,
+  "cost": 24000,
   "en": [
    "Wide Hopper",
    "Every belt carries more."
@@ -535,7 +535,7 @@
  {
   "id": "hopper2",
   "tab": "auto",
-  "cost": 47000,
+  "cost": 51000,
   "en": [
    "Wide Hopper 2",
    "Every belt carries more."
@@ -548,7 +548,7 @@
  {
   "id": "beltMotor",
   "tab": "auto",
-  "cost": 22700,
+  "cost": 25000,
   "en": [
    "Fast Rollers",
    "Every belt runs faster."
@@ -561,7 +561,7 @@
  {
   "id": "beltMotor2",
   "tab": "auto",
-  "cost": 150000,
+  "cost": 160000,
   "en": [
    "Fast Rollers 2",
    "Every belt runs faster."
@@ -574,7 +574,7 @@
  {
   "id": "digger",
   "tab": "auto",
-  "cost": 179000,
+  "cost": 190000,
   "en": [
    "Scoop Wheel",
    "A big wheel of scoops at every belt. It follows the hill as it shrinks."
@@ -587,7 +587,7 @@
  {
   "id": "digger2",
   "tab": "auto",
-  "cost": 380000,
+  "cost": 410000,
   "en": [
    "Scoop Wheel 2",
    "A big wheel of scoops at every belt. It follows the hill as it shrinks."
@@ -600,7 +600,7 @@
  {
   "id": "tanker",
   "tab": "auto",
-  "cost": 136000,
+  "cost": 150000,
   "en": [
    "Lemonade Tanker",
    "Hooked to the tank, it buys everything by itself. The tap can rest."
@@ -613,7 +613,7 @@
  {
   "id": "tanker2",
   "tab": "auto",
-  "cost": 272000,
+  "cost": 290000,
   "en": [
    "Lemonade Tanker 2",
    "Hooked to the tank, it buys everything by itself. The tap can rest."
@@ -626,7 +626,7 @@
  {
   "id": "tanker3",
   "tab": "auto",
-  "cost": 528000,
+  "cost": 570000,
   "en": [
    "Lemonade Tanker 3",
    "Hooked to the tank, it buys everything by itself. The tap can rest."
@@ -639,7 +639,7 @@
  {
   "id": "flipFlops",
   "tab": "player",
-  "cost": 38,
+  "cost": 45,
   "en": [
    "Flip-flops",
    "No more hot sand: walk faster."
@@ -652,7 +652,7 @@
  {
   "id": "runningShoes",
   "tab": "player",
-  "cost": 185,
+  "cost": 220,
   "en": [
    "Running Shoes",
    "Walk faster still."
@@ -665,7 +665,7 @@
  {
   "id": "gripGloves",
   "tab": "player",
-  "cost": 1900,
+  "cost": 2200,
   "en": [
    "Grip Gloves",
    "Faster while carrying."
