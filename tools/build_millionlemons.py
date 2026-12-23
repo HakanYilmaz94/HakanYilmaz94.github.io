@@ -19,7 +19,7 @@ LIVE = False
 APP_ID = "6850410668"
 
 PRIVACY = {
-    "en": dict(h="Privacy Policy", date=f"{NAME} · Effective December 22, 2026", sections=[
+    "en": dict(h="Privacy Policy", date=f"{NAME} · Effective December 23, 2026", sections=[
         (None, "Million Lemons is a first-person lemonade stand game for iPhone and iPad. It needs no account, shows no ads and does "
                "not track you. This page explains in plain words what the game stores, what leaves your device, and why."),
         ("No account", "You do not need an account to play. We never ask for your name, e-mail address, contacts or location."),
@@ -30,6 +30,8 @@ PRIVACY = {
         ("Game Center", "Game Center is optional. If you are signed in, the game sends your fastest finish and the number of lemons "
          "you have picked to Game Center leaderboards, which Apple runs, and shows your place in the world. Other players can see "
          "your Game Center nickname there. You can manage this in the iOS Settings app."),
+        ("Evening reminder", "If you allow notifications, your device itself schedules a reminder for the evenings after you last played. "
+         "Nothing is sent to us or anyone else for this. You can turn it off in the game's settings or in the iOS Settings app."),
         ("Anonymous usage statistics (Firebase)", "Copies installed from the App Store send anonymous events to Google Analytics for "
          "Firebase, for example the first lemonade sold, an upgrade bought with game money, how many lemons are gone, or a setting "
          "changed. They carry a random app-instance identifier and basic device information (model, iOS version), and Google "
@@ -49,7 +51,7 @@ PRIVACY = {
         ("Changes and contact", "If a future version changes any of this, this page will say so, with a new date. "
          "Questions: " + MAIL + "."),
     ]),
-    "tr": dict(h="Gizlilik Politikası", date=f"{NAME} · Yürürlük: 22 Aralık 2026", sections=[
+    "tr": dict(h="Gizlilik Politikası", date=f"{NAME} · Yürürlük: 23 Aralık 2026", sections=[
         (None, "Million Lemons, iPhone ve iPad için birinci şahıs bir limonata tezgâhı oyunudur. Hesap gerektirmez, reklam göstermez ve "
                "seni izlemez. Bu sayfa oyunun neyi sakladığını, cihazından neyin çıktığını ve nedenini sade bir dille anlatır."),
         ("Hesap yok", "Oynamak için hesap gerekmez. Adını, e-posta adresini, kişilerini ya da konumunu hiçbir zaman istemeyiz."),
@@ -60,6 +62,8 @@ PRIVACY = {
         ("Game Center", "Game Center isteğe bağlıdır. Giriş yaptıysan oyun en hızlı bitirişini ve topladığın limon sayısını Apple'ın "
          "işlettiği Game Center sıralamalarına gönderir ve dünyadaki yerini gösterir. Diğer oyuncular orada Game Center takma adını "
          "görebilir. Bunu iOS Ayarlar uygulamasından yönetebilirsin."),
+        ("Akşam hatırlatması", "Bildirimlere izin verirsen, son oynadığın günden sonraki akşamlar için hatırlatmayı cihazının kendisi "
+         "kurar. Bunun için bize ya da başkasına hiçbir şey gönderilmez. Oyunun ayarlarından ya da iOS Ayarlar uygulamasından kapatabilirsin."),
         ("Anonim kullanım istatistikleri (Firebase)", "App Store'dan kurulan kopyalar Google Analytics for Firebase'e anonim olaylar "
          "gönderir; örneğin satılan ilk limonata, oyun parasıyla alınan bir yükseltme, kaç limonun bittiği ya da değişen bir ayar. "
          "Bunlar rastgele bir uygulama örneği kimliği ve temel cihaz bilgisi (model, iOS sürümü) taşır; Google, IP adresinden ülke ya "
