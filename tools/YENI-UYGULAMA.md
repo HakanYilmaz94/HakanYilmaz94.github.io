@@ -99,7 +99,7 @@ değil, dış bağlantı: Bing'de asıl engel bu görünüyor. AI Performance ek
 (`tools/millionlemons_guides.py`): SSS, "Too Many Lemons benzeri oyunlar" karşılaştırması, en iyi incremental oyunlar, başlangıç rehberi, 52 yükseltmenin
 listesi (`tools/export_millionlemons.py` oyunun verisinden üretir; denge değişen sürümde yeniden çalıştır). llms.txt, basın, OG, sitemap, IndexNow tamam.
 Too Many Lemons bilgileri patch.gg sayfasından (Aralık 2026); **o oyunun iPhone/iPad sürümü çıkarsa** `similar` + SSS + llms.txt güncellenir. Bu ad yalnız sitede, mağaza alanlarında asla.
-**Kalan:** Bing URL Submission (Hakan'ın Chrome'u). Onay gelince `build_millionlemons.py` `LIVE = True` → build_millionlemons + build_press + build_guides + build_llms;
+Bing URL Submission 2026-12-23: 13 adres. Onay gelince `build_millionlemons.py` `LIVE = True` → build_millionlemons + build_press + build_guides + build_llms;
 `llms.txt` ve ana sayfalardaki "Coming soon/Yakında" elle kaldırılır; push + indexnow.
 
 ### Pet Shop Boss 2026-12-22
