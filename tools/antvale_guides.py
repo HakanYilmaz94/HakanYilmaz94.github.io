@@ -1,6 +1,6 @@
 """Antvale guides (EN + TR), used by build_guides.py: FAQ, how to choose an ant colony game, beginner's guide.
 
-Must match the game: AntMill/Packages/ColonyCore (goals, lives, waiting bosses, time away) and App/. Facts about other games are from
+Must match the game: AntMill/Packages/ColonyCore (goals, defeat, waiting bosses, time away) and App/. Facts about other games are from
 their App Store pages, read on 2026-12-23. Their names are for the site only, never for App Store fields. No prices here.
 """
 LANGS = ("English, Arabic, Chinese (Simplified and Traditional), Danish, Dutch, Finnish, French, German, Hebrew, Indonesian, Italian, Japanese, Korean, "
@@ -11,8 +11,8 @@ LANGS_TR = ("Türkçe, İngilizce, Almanca, Arapça, Çince (Basitleştirilmiş 
 GUIDES = [
     dict(app="antvale", key="faq", img="nest", langs={
         "en": dict(path="/antvale/faq/", alt="An ant nest in a green meadow with trails of ants in Antvale",
-            title="Antvale FAQ: Length, Offline Play, Lives, iPad and Purchases",
-            desc="Short answers about Antvale, the ant colony game for iPhone and iPad: how long it is, offline play, lives, bosses, Game Center, Deluxe and languages.",
+            title="Antvale FAQ: Length, Offline Play, Bosses, iPad and Purchases",
+            desc="Short answers about Antvale, the ant colony game for iPhone and iPad: how long it is, offline play, bosses, losing, Game Center, Deluxe and languages.",
             intro=["Everything people ask about Antvale: Ant Colony Wars, in one place."],
             sections=[("At a glance", {"list": [
                 "What it is: a single-player ant colony strategy game with a real ending.",
@@ -29,7 +29,7 @@ GUIDES = [
                 ("What do you do in Antvale?", "You plant fields, drop sugar and draw scent lines; the ants find the food and carry it home. The food buys upgrades and underground rooms, and the growing swarm takes the valley back from five bosses."),
                 ("Do I control every ant?", "No. Each ant walks, carries, follows trails and bites on its own. You decide where the food is, what the colony learns and whom it attacks."),
                 ("How long does it take to finish?", "About two and a half hours of play for the whole story. After the victory you can keep growing in free play."),
-                ("Can I lose?", "Yes. From the second boss on, a lost fight costs one of your three lives, and so does a fallen nest. A beaten boss gives one back. With no life left the colony is over and you start again; purchases stay. After the final victory nothing can be lost."),
+                ("Can I lose?", "Yes. The first boss only teaches. After it, meeting a boss badly prepared or letting the nest fall can end the colony, and you start again; purchases stay. After the final victory nothing can be lost."),
                 ("What happens if I wait too long before a boss?", "It loses its patience and comes to you. The screen shows how much time is left, and it is generous."),
                 ("Which bosses are there?", "A stag beetle, a great toad, a centipede, a rival red nest and the antlion, whose finale has three stages."),
                 ("What does the antlion want?", "Tribute: food, ants or a mix. It pays in amber, which buys the queen's upgrades. You can refuse, and it will raid the nest for it."),
@@ -45,8 +45,8 @@ GUIDES = [
                 ("Which languages does it support?", LANGS + "."),
                 ("How do I contact you?", "Write to hyapps@outlook.com. The developer reads every message.")]),
         "tr": dict(path="/antvale/tr/sss/", alt="Antvale'de yeşil bir çayırda karınca yuvası ve karınca yolları",
-            title="Antvale SSS: Süre, İnternetsiz Oyun, Can, iPad ve Satın Alma",
-            desc="iPhone ve iPad için karınca kolonisi oyunu Antvale hakkında kısa cevaplar: kaç saat sürer, internetsiz mi, can sistemi, boss'lar, Game Center, Deluxe.",
+            title="Antvale SSS: Süre, İnternetsiz Oyun, Boss'lar, iPad ve Satın Alma",
+            desc="iPhone ve iPad için karınca kolonisi oyunu Antvale hakkında kısa cevaplar: kaç saat sürer, internetsiz mi, boss'lar, kaybetmek, Game Center, Deluxe.",
             intro=["Antvale: Ant Colony Wars hakkında en çok sorulanlar tek sayfada."],
             sections=[("Bir bakışta", {"list": [
                 "Ne: gerçek bir sonu olan, tek kişilik bir karınca kolonisi strateji oyunu.",
@@ -63,7 +63,7 @@ GUIDES = [
                 ("Antvale'de ne yapılır?", "Tarla eker, şeker bırakır, koku çizgisi çizersin; karıncalar yiyeceği bulup yuvaya taşır. Yiyecekle yükseltme ve yer altı odası alır, büyüyen sürüyle vadiyi beş boss'tan geri alırsın."),
                 ("Her karıncayı ben mi yönetiyorum?", "Hayır. Her karınca kendi başına yürür, taşır, iz sürer ve ısırır. Yiyeceğin nerede olacağına, koloninin ne öğreneceğine ve kime saldıracağına sen karar verirsin."),
                 ("Oyun ne kadar sürer?", "Bütün hikâye yaklaşık iki buçuk saat. Zaferden sonra serbest oyunda büyümeye devam edebilirsin."),
-                ("Kaybedebilir miyim?", "Evet. İkinci boss'tan başlayarak kaybedilen her savaş üç canından birini götürür; çöken yuva da öyle. Yenilen boss bir can geri verir. Can kalmazsa koloni biter ve baştan başlarsın; satın aldıkların durur. Son zaferden sonra artık bir şey kaybedilmez."),
+                ("Kaybedebilir miyim?", "Evet. İlk boss yalnız öğretir. Ondan sonra bir boss'a hazırlıksız yakalanmak ya da yuvanın çökmesi koloniyi bitirebilir; o zaman baştan başlarsın, satın aldıkların durur. Son zaferden sonra artık bir şey kaybedilmez."),
                 ("Bir boss'u çok bekletirsem ne olur?", "Sabrı taşar ve kendisi gelir. Ekranda ne kadar süre kaldığı yazar; süre bol."),
                 ("Hangi boss'lar var?", "Geyik böceği, Koca Kurbağa, kırkayak, rakip Kızıl Yuva ve finali üç aşamalı olan karınca aslanı."),
                 ("Karınca aslanı ne istiyor?", "Haraç: yiyecek, karınca ya da ikisinden biraz. Kehribarla öder; kehribar kraliçenin yükseltmelerini alır. Reddedebilirsin, o zaman yuvayı basar."),
@@ -150,7 +150,7 @@ GUIDES = [
     dict(app="antvale", key="tips", img="antlion", langs={
         "en": dict(path="/antvale/beginners-guide/", alt="The antlion waiting in its sand pit in Antvale",
             title="Antvale Beginner's Guide: 11 Tips for a Stronger Colony",
-            desc="Eleven tips for Antvale: where to plant, which rooms to dig first, how to get ready for bosses, when to use Rain, Fury and Rally, and how to keep your lives.",
+            desc="Eleven tips for Antvale: where to plant, which rooms to dig first, how to get ready for bosses, when to use Rain, Fury and Rally, and how not to lose the colony.",
             intro=["The ants know how to be ants. What they need from you is a plan. These eleven tips help with the first hour and with every boss after it."],
             sections=[("The first meadow", {"list": [
                 "Plant the three fields close to the nest, on the glowing rings. A short trail brings more food than a big field far away.",
@@ -161,9 +161,9 @@ GUIDES = [
                     "Buy one level of every upgrade in a room before you go deep: then the ability in the middle of the room is for sale.",
                     "Keep the abilities for the right moment: Rain from the Granary, Fury from the War Room and Rally from the Carpenters' Room.",
                     "Pin the upgrades you buy most to the bar at the bottom, so you do not have to go underground for them."]}),
-                ("Bosses and lives", {"list": [
+                ("Bosses and defeat", {"list": [
                     "Tap a boss to see the forecast before you attack. If it says the colony will run, sharpen the bites in the War Room first.",
-                    "You have three lives, and a lost fight costs one from the second boss on. Retreating in time is better than losing, but a boss that came by itself does not let you go.",
+                    "From the second boss on a bad defeat can end the colony. Retreat early if the fight goes wrong; a boss that came by itself does not let you go.",
                     "Do not wait forever: after a while the next boss comes on its own. The clock on the screen tells you when.",
                     "Pay the antlion while you are weak. Ants earn more amber than food, and the Queen's Chamber runs on amber."]})],
             faq=[("What should I upgrade first in Antvale?", "Hatching speed until the nest is busy, then the scouts' legs and loads, then the fields. Before each boss, the bites."),
@@ -183,9 +183,9 @@ GUIDES = [
                     "Bir yükseltmede derinleşmeden önce odadaki her birinden bir seviye al: odanın ortasındaki yeteneği ancak o zaman alabilirsin.",
                     "Yetenekleri doğru ana sakla: Ambar'dan Yağmur, Savaş Odası'ndan Öfke, Marangoz Odası'ndan Toplan.",
                     "En çok aldığın yükseltmeleri alt çubuğa sabitle; her seferinde yer altına inmen gerekmez."]}),
-                ("Boss'lar ve canlar", {"list": [
+                ("Boss'lar ve yenilgi", {"list": [
                     "Saldırmadan önce boss'a dokunup tahmine bak. Koloni kaçar diyorsa önce Savaş Odası'nda ısırıkları keskinleştir.",
-                    "Üç canın var; ikinci boss'tan başlayarak kaybedilen savaş bir can götürür. Vaktinde geri çekilmek yenilmekten iyidir, ama kendi gelen boss seni bırakmaz.",
+                    "İkinci boss'tan başlayarak ağır bir yenilgi koloniyi bitirebilir. Savaş kötü gidiyorsa erkenden geri çekil; kendi gelen boss seni bırakmaz.",
                     "Sonsuza kadar bekleme: bir süre sonra sıradaki boss kendisi gelir. Ne zaman geleceğini ekrandaki sayaç söyler.",
                     "Zayıfken karınca aslanına öde. Karınca, yiyecekten çok kehribar getirir; Kraliçe Odası kehribarla çalışır."]})],
             faq=[("Antvale'de önce neyi geliştirmeliyim?", "Yuva kalabalıklaşana kadar kuluçka hızını, sonra izcilerin bacaklarını ve yükünü, sonra tarlaları. Her boss'tan önce ısırıkları."),

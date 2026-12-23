@@ -117,5 +117,5 @@ eklenirse gizlilik politikası güncellenir.
 ### Antvale 2026-12-23
 Rehberler `tools/antvale_guides.py`: SSS, "en iyi karınca oyunları" karşılaştırması, başlangıç rehberi (EN + TR, 6 sayfa); gizlilik politikasına Game Center ve
 hatırlatmalar; llms.txt satırı ve rehberleri. IndexNow gönderildi; **Bing URL Submission yapılmadı** (Hakan'ın Chrome'u gerekir). Onay gelince: `build_antvale.py`
-`LIVE = True` → antvale + press + guides + llms; llms.txt ve ana sayfalardaki "Coming soon/Yakında" elle kaldırılır. Denge değişirse süre (2,5 saat), can (3)
+`LIVE = True` → antvale + press + guides + llms; llms.txt ve ana sayfalardaki "Coming soon/Yakında" elle kaldırılır. Denge değişirse süre (2,5 saat), yenilgi kuralı
 ve başarım sayısı (14) SSS, rehber, tanıtım ve llms.txt'te güncellenir.

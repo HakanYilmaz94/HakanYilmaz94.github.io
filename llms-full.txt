@@ -43,7 +43,7 @@ Q: Do my ants work while I am away?
 A: Yes, at a slower pace and for up to three hours at a time. The antlion waits politely.
 
 Q: I keep losing to a boss. What now?
-A: From the second boss on a lost fight costs one of three lives, and a beaten boss gives one back. The boss stays a little weaker, so grow the colony, sharpen the bites in the War Room and try again. Rally and Fury help most when saved for the fight.
+A: The boss stays a little weaker after each lost fight. From the second boss on a bad defeat can end the colony, so check the forecast first, grow the colony, sharpen the bites in the War Room and try again. Rally and Fury help most when saved for the fight.
 
 Q: Is there Game Center?
 A: Yes, if you want it: two leaderboards (fastest victory, food carried) and 14 achievements.
@@ -76,7 +76,7 @@ Q: How long does it take to finish?
 A: About two and a half hours of play for the whole story. After the victory you can keep growing in free play.
 
 Q: Can I lose?
-A: Yes. From the second boss on, a lost fight costs one of your three lives, and so does a fallen nest. A beaten boss gives one back. With no life left the colony is over and you start again; purchases stay. After the final victory nothing can be lost.
+A: Yes. The first boss only teaches. After it, meeting a boss badly prepared or letting the nest fall can end the colony, and you start again; purchases stay. After the final victory nothing can be lost.
 
 Q: What happens if I wait too long before a boss?
 A: It loses its patience and comes to you. The screen shows how much time is left, and it is generous.
