@@ -1,0 +1,19 @@
+/* Million Lemons theme for the guide pages, on top of /assets/app.css: pale sky, sand, lemon yellow and sea blue. */
+:root {
+  --bg: #fffbe6;
+  --card: #fffdf8;
+  --ink: #1d3142;
+  --muted: #52646f;
+  --line: #ecdc9a;
+  --gold: #a86f00;
+  --gold-hi: #ffd21f;
+  --night: #1f6fa3;
+  --night-2: #2b8ccb;
+  --on-night: #fffbe6;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #12202b; --card: #1a2c3a; --ink: #f2efdd; --muted: #a9bac4; --line: #2f4454; --gold: #ffd21f; }
+}
+.bar { background: rgba(31, 111, 163, .74); }
+.foot { background: #0f2433; }
+.article .shot { width: 100%; height: auto; border-radius: 18px; margin: 8px 0 24px; }

@@ -94,9 +94,13 @@ Bing 2026-12-22: 7 adres URL Submission + 9 IndexNow. **Durum:** `/pyramidcraft/
 `site:hyapps.app/pyramidcraft` 0 sonuç, Backlinks boş; AI Performance (Copilot alıntıları) 28 Kas – 19 Ara toplam 1. Yani eksik olan içerik
 değil, dış bağlantı: Bing'de asıl engel bu görünüyor. AI Performance ekranı ilerlemeyi ölçmek için.
 
-### Million Lemons 2026-12-22
-"Yakında" ile eklendi (tanıtım EN/TR, gizlilik, ana sayfa, basın, llms, OG). Görseller geçici (splash render'ı). **Kalan:** mağaza ekran
-görüntüleri + gerçek ikon, SSS/karşılaştırma rehberleri, tam oyun satın alması (sayfa ve SSS'de), Bing URL Submission. Onay gelince `LIVE = True`.
+### Million Lemons 2026-12-22, 2026-12-23
+"Yakında" ile eklendi. 2026-12-23: gerçek ikon ve oyundan 9 görsel (`Store/raw` karelerinden), 23 dil, 52 yükseltme, altın limon; beş rehber EN/TR
+(`tools/millionlemons_guides.py`): SSS, "Too Many Lemons benzeri oyunlar" karşılaştırması, en iyi incremental oyunlar, başlangıç rehberi, 52 yükseltmenin
+listesi (`tools/export_millionlemons.py` oyunun verisinden üretir; denge değişen sürümde yeniden çalıştır). llms.txt, basın, OG, sitemap, IndexNow tamam.
+Too Many Lemons bilgileri patch.gg sayfasından (Aralık 2026); **o oyunun iPhone/iPad sürümü çıkarsa** `similar` + SSS + llms.txt güncellenir. Bu ad yalnız sitede, mağaza alanlarında asla.
+**Kalan:** Bing URL Submission (Hakan'ın Chrome'u). Onay gelince `build_millionlemons.py` `LIVE = True` → build_millionlemons + build_press + build_guides + build_llms;
+`llms.txt` ve ana sayfalardaki "Coming soon/Yakında" elle kaldırılır; push + indexnow.
 
 ### Pet Shop Boss 2026-12-22
 Oyunun kendi verisinden iki rehber (EN/TR): 70 ürünün listesi (seviye, reyon, piyasa fiyatı) ve fiyat/eleman/seviye sayıları

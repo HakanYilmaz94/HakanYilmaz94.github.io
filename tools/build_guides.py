@@ -66,6 +66,12 @@ APPS = {
                          cta_h={"en": "Raise the pyramids of Egypt, brick by brick", "tr": "Mısır piramitlerini tuğla tuğla yükselt"},
                          cta_p={"en": "Pyramid Craft: an offline pyramid building game for iPhone. Dig Nile mud, dry bricks in the sun and raise three monuments.",
                                 "tr": "Pyramid Craft: iPhone için internetsiz bir piramit inşa oyunu. Nil'den çamur çıkar, tuğlaları güneşte kurut, üç anıt yükselt."}),
+    "millionlemons": dict(id="6850410668", css=["/millionlemons/guide.css"], theme="#fffbe6", icon="/millionlemons/img/icon.png",
+                          name={"en": "Million Lemons", "tr": "Million Lemons"}, home={"en": "/millionlemons/", "tr": "/millionlemons/tr/"},
+                          og={"en": "/assets/og/millionlemons-en.jpg", "tr": "/assets/og/millionlemons-tr.jpg"},
+                          cta_h={"en": "One stand. A million lemons.", "tr": "Tek tezgâh. Bir milyon limon."},
+                          cta_p={"en": "Million Lemons: a first-person lemonade stand game for iPhone and iPad. Squeeze by hand, build machines, clear the beach. Plays offline, no ads.",
+                                 "tr": "Million Lemons: iPhone ve iPad için birinci şahıs limonata tezgâhı oyunu. Elinle sık, makine kur, kumsalı temizle. İnternetsiz, reklamsız."}),
     "petshopboss": dict(id="6846612245", css=[], theme="#fff3df", icon="/petshopboss/img/icon.png",
                         name={"en": "Pet Shop Boss", "tr": "Pet Shop Boss"}, home={"en": "/petshopboss/", "tr": "/petshopboss/tr/"},
                         og={"en": "/assets/og/petshopboss-en.jpg", "tr": "/assets/og/petshopboss-tr.jpg"},
@@ -118,6 +124,7 @@ PRIVACY = {"birbdoku": {"en": "/birbdoku/privacy.html", "tr": "/birbdoku/privacy
            "glowfly": {"en": "/glowfly/privacy.html", "tr": "/glowfly/privacy.html#tr"},
            "pyramidcraft": {"en": "/pyramidcraft/privacy.html", "tr": "/pyramidcraft/privacy.html#tr"},
            "piecefully": {"en": "/piecefully/privacy.html", "tr": "/piecefully/privacy.html#tr"},
+           "millionlemons": {"en": "/millionlemons/privacy.html", "tr": "/millionlemons/privacy.html#tr"},
            "petshopboss": {"en": "/petshopboss/privacy.html", "tr": "/petshopboss/privacy.html#tr"}}
 PRIVACY_LABEL = {"en": "Privacy policy", "tr": "Gizlilik politikası"}
 
@@ -3860,6 +3867,7 @@ PC_NEW += [  # people who look for the PC game on a phone (2026-12-21); facts fr
     }),
 ]
 EXTRA += PC_NEW
+EXTRA += __import__("runpy").run_path(os.path.join(ROOT, "tools", "millionlemons_guides.py"))["GUIDES"]
 
 EXTRA_RELATED = {  # existing guides of each app, shown under the new pages
     "brickhaven": {lang: [(BG[lang][k][1].split(":")[0], BG[lang][k][0]) for k in ("cozy", "tips", "buildings", "design")] for lang in ("en", "tr")},
@@ -3869,6 +3877,7 @@ EXTRA_RELATED = {  # existing guides of each app, shown under the new pages
                             ("How were the pyramids built?", "/pyramidcraft/how-were-the-pyramids-built/")],
                      "tr": [("iPhone için internetsiz piramit yapma oyunu", "/pyramidcraft/tr/piramit-yapma-oyunu/"), ("Pyramid Craft başlangıç rehberi", "/pyramidcraft/tr/baslangic-rehberi/"),
                             ("Piramitler nasıl yapıldı?", "/pyramidcraft/tr/piramitler-nasil-yapildi/")]},
+    "millionlemons": {"en": [("Million Lemons home", "/millionlemons/")], "tr": [("Million Lemons ana sayfa", "/millionlemons/tr/")]},
     "petshopboss": {"en": [("Pet Shop Boss home", "/petshopboss/")], "tr": [("Pet Shop Boss ana sayfa", "/petshopboss/tr/")]},
     "piecefully": {"en": [("Piecefully home", "/piecefully/")], "tr": [("Piecefully ana sayfa", "/piecefully/tr/")]},
     "quickwits": {lang: [(QG[lang][k][1].split(":")[0], QG[lang][k][0]) for k in ("phone", "reaction", "group")] for lang in ("en", "tr")},
@@ -3877,7 +3886,8 @@ EXTRA_RELATED = {  # existing guides of each app, shown under the new pages
                 "tr": [("Namaz vakitleri nasıl hesaplanır?", "/besmele/namaz-vakitleri-nasil-hesaplanir/"),
                        ("Kıble yönü nasıl bulunur?", "/besmele/kible-nasil-bulunur/")]},
 }
-EXTRA_IMG = {"petshopboss": lambda lang, name: (f"/petshopboss/img/{lang}-shot-{name}.jpg", 460, 1000),
+EXTRA_IMG = {"millionlemons": lambda lang, name: (f"/millionlemons/img/{name}.jpg", 1200, 552),
+             "petshopboss": lambda lang, name: (f"/petshopboss/img/{lang}-shot-{name}.jpg", 460, 1000),
              "pyramidcraft": lambda lang, name: (f"/pyramidcraft/img/{lang}-{name}.jpg", 1200, 552),
              "brickhaven": lambda lang, name: (f"/brickhaven/img/{lang}-{name}.jpg", 720, 480),
              "glowfly": lambda lang, name: (f"/glowfly/img/{name}.jpg", 600, 900),

@@ -108,3 +108,9 @@ details p { margin: 8px 0 0; color: var(--muted); }
 .shots-grid { grid-template-columns: repeat(2, 1fr); }
 @media (min-width: 760px) { .shots-grid { grid-template-columns: repeat(3, 1fr); } }
 .shots-grid img { aspect-ratio: 46 / 100; object-fit: contain; }
+
+.shots.wide { grid-auto-columns: min(86%, 560px); }
+.shots figcaption { padding: 8px 4px 0; font-size: 14px; color: var(--muted); }
+.guides-sec { padding: 24px 0 40px; }
+.guides-links { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; }
+.guides-links a { display: block; background: var(--card); border: 2px solid var(--ink); border-radius: 14px; padding: 13px 16px; font-weight: 700; text-decoration: none; color: var(--ink); }

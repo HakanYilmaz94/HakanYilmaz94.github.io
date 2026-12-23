@@ -1,21 +1,21 @@
 {
 "/": {
-"hash": "3a6e4f58e9b9add7",
+"hash": "fbe4b49fb35c253b",
 "modified": "2026-12-23",
 "published": "2026-10-11"
 },
 "/antvale/": {
-"hash": "cc60c07c2860ce59",
+"hash": "996983f3ac1a5e5c",
 "modified": "2026-12-23",
 "published": "2026-12-23"
 },
 "/antvale/privacy.html": {
-"hash": "bbca4219b75c13bb",
+"hash": "a0dcaca842c443ca",
 "modified": "2026-12-23",
 "published": "2026-12-23"
 },
 "/antvale/tr/": {
-"hash": "b62372c5c5a5be9d",
+"hash": "70ab1c71988a421e",
 "modified": "2026-12-23",
 "published": "2026-12-23"
 },
@@ -1465,19 +1465,69 @@
 "published": "2026-11-21"
 },
 "/millionlemons/": {
-"hash": "4db39ec0e6c1890d",
+"hash": "0ba30756fce1f777",
 "modified": "2026-12-23",
 "published": "2026-12-22"
 },
+"/millionlemons/all-upgrades/": {
+"hash": "bdb6e1eb5296ebcf",
+"modified": "2026-12-23",
+"published": "2026-12-23"
+},
+"/millionlemons/beginners-guide/": {
+"hash": "8ba97e6c2c6a9f5d",
+"modified": "2026-12-23",
+"published": "2026-12-23"
+},
+"/millionlemons/best-incremental-games-iphone/": {
+"hash": "81b51567469c3426",
+"modified": "2026-12-23",
+"published": "2026-12-23"
+},
+"/millionlemons/faq/": {
+"hash": "28b7c6549e21db48",
+"modified": "2026-12-23",
+"published": "2026-12-23"
+},
+"/millionlemons/games-like-too-many-lemons/": {
+"hash": "f121ecfe806c6b1f",
+"modified": "2026-12-23",
+"published": "2026-12-23"
+},
 "/millionlemons/privacy.html": {
-"hash": "fc5605feb0f8f8a9",
-"modified": "2026-12-22",
+"hash": "682423060c9989ce",
+"modified": "2026-12-23",
 "published": "2026-12-22"
 },
 "/millionlemons/tr/": {
-"hash": "c8d149c96a5876f3",
+"hash": "7ec266bc38e5c660",
 "modified": "2026-12-23",
 "published": "2026-12-22"
+},
+"/millionlemons/tr/baslangic-rehberi/": {
+"hash": "238438589a8b7110",
+"modified": "2026-12-23",
+"published": "2026-12-23"
+},
+"/millionlemons/tr/en-iyi-incremental-oyunlar/": {
+"hash": "f364374fa2e714c6",
+"modified": "2026-12-23",
+"published": "2026-12-23"
+},
+"/millionlemons/tr/sss/": {
+"hash": "093eac1045677a8c",
+"modified": "2026-12-23",
+"published": "2026-12-23"
+},
+"/millionlemons/tr/too-many-lemons-benzeri-oyunlar/": {
+"hash": "0c076be62433087c",
+"modified": "2026-12-23",
+"published": "2026-12-23"
+},
+"/millionlemons/tr/tum-yukseltmeler/": {
+"hash": "d06f7123cca1233c",
+"modified": "2026-12-23",
+"published": "2026-12-23"
 },
 "/petshopboss/": {
 "hash": "fd3c63d1d3c03508",
@@ -1640,7 +1690,7 @@
 "published": "2026-11-30"
 },
 "/press/": {
-"hash": "77284dd9d33ecf25",
+"hash": "405e8fd98062696e",
 "modified": "2026-12-23",
 "published": "2026-11-21"
 },
@@ -1785,12 +1835,12 @@
 "published": "2026-10-29"
 },
 "/tr/": {
-"hash": "de6ddfefafc4fec2",
+"hash": "887a5141750929c8",
 "modified": "2026-12-23",
 "published": "2026-10-20"
 },
 "/tr/press/": {
-"hash": "c1ff102302f85265",
+"hash": "6df90f2ea29b8eee",
 "modified": "2026-12-23",
 "published": "2026-11-21"
 }

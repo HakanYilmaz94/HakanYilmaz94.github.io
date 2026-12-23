@@ -71,14 +71,16 @@ A: Only anonymous usage statistics and crash reports; no account and no tracking
 - Title: Million Lemons: a First-Person Lemonade Stand Game for iPhone and iPad
 - Platform: iOS 18 or later
 
-A million lemons on the beach and one lemonade stand. Pick, cut, squeeze and sell, then build the machines that clear the whole pile.
+A hill of 1,000,000 lemons and one lemonade stand. Squeeze and sell by hand, then build the machines that clear the beach. Offline, no ads, with a real ending.
 
 Features:
 - A pile that really shrinks: Every lemon you take comes off the mountain. Dig in and watch the slopes slide down.
 - Work with your own hands: Carry the lemons, cut them on the board, squeeze the juice and fill the cups in first person.
 - Customers on the beach: People stop by the stand while you work. Fill the cups, carry them over and sell; nobody rushes you.
-- Nearly 50 upgrades: From a sand bucket to a trailer, from a hand juicer to a factory press: a new tool is always the next step.
-- Let the machines run: A bucket wheel digs, the belt carries, the presses squeeze and a tanker sells the lemonade by itself.
+- 52 upgrades: From a sand bucket to a scoop wagon, from a twist squeezer to a factory press: a new tool is always the next step.
+- Let the machines run: Scoop wheels dig, up to three belts carry, the presses squeeze and a tanker takes the lemonade away.
+- Golden lemons: One lands on the beach now and then. Reach it in time and every machine goes into a lemon rush.
+- 13 milestones: Fireworks and a bonus on the way from the first thousand lemons to the last one.
 - A real ending: When the last lemon is gone the beach throws a party, and you can start over to beat your time.
 - World ranking: Compare your fastest finish and the lemons you have picked on Game Center.
 - Offline, no ads: No account and no connection needed. There are no ads.
@@ -103,6 +105,9 @@ A: Open the settings, then Full Game & Restore, and choose Restore Purchases.
 Q: Does it work offline?
 A: Yes. Only iCloud and Game Center need a connection.
 
+Q: How long is it?
+A: About two to three hours for one full run. Your best time is kept.
+
 Q: Does the game have an end?
 A: Yes. It ends when all 1,000,000 lemons are gone. After that you can keep strolling on the beach or start over and try to be faster.
 
@@ -119,10 +124,55 @@ Q: I cannot see my place in the ranking.
 A: Sign in to Game Center in the iOS Settings app and open the game again. The fastest finish appears after you clear the beach once.
 
 Q: Which languages does it speak?
-A: English and Turkish.
+A: 23, among them English, Spanish, German, French, Japanese, Korean, Chinese, Arabic and Turkish. The FAQ page has the full list.
 
 Q: What data does it collect?
 A: Only anonymous usage statistics; no account and no tracking. Everything is in the privacy policy.
+
+Q: What do you do in Million Lemons?
+A: You carry lemons from the hill to your presses, squeeze them, pour lemonade and serve the people on the beach. The money buys better tools, then machines that dig, press and sell on their own.
+
+Q: Are there really a million lemons?
+A: Yes. The counter starts at 1,000,000, every lemon you take is one less, and the hill gets smaller as you dig into it.
+
+Q: How long does it take to finish?
+A: Most runs take two to three hours. A quick player who knows the upgrades can finish in about two.
+
+Q: Does the game end?
+A: Yes. When the last lemon is gone the beach celebrates and you see your time and statistics. You can keep walking around or start over to beat your best time.
+
+Q: Is it an idle game?
+A: Partly. You start with your own hands, and later the belts, presses and the tanker work on their own while the game is open. It does not count lemons while the app is closed.
+
+Q: What is a golden lemon?
+A: Once you own your first conveyor belt, a golden lemon lands on the beach now and then. Reach it in time and every machine works faster for twenty seconds. Catch several in a row and the rush gets stronger.
+
+Q: Can I play offline?
+A: Yes. Only iCloud and Game Center need a connection.
+
+Q: How does the trial work?
+A: You can play the beginning, roughly the first half hour, with no time limit. A one-time purchase then opens all machines and the rest of the hill, and your progress carries on.
+
+Q: Does it run on iPad?
+A: Yes, on iPhone and iPad with iOS 18 or later, in landscape.
+
+Q: Is there an Android or PC version?
+A: No. Million Lemons is for iPhone and iPad.
+
+Q: Can I play with friends?
+A: No, it is a single-player game. You can compare your fastest finish and your lemons on Game Center.
+
+Q: Which languages does it support?
+A: English, Arabic, Chinese (Simplified and Traditional), Danish, Dutch, Finnish, French, German, Hebrew, Indonesian, Italian, Japanese, Korean, Norwegian, Polish, Portuguese (Brazil), Russian, Spanish, Swedish, Thai, Turkish and Vietnamese.
+
+Q: My phone gets warm. What can I do?
+A: Turn on Power Saving Mode in the game's settings. It limits the game to 30 frames a second.
+
+Q: Is there a game like Too Many Lemons for iPhone?
+A: Million Lemons is a game in the same spirit for iPhone and iPad: first person, one huge pile of lemons, hand work that turns into automation. Too Many Lemons is a separate browser game by another creator, with co-op for up to four; the two are not connected.
+
+Q: How do I contact you?
+A: Write to hyapps@outlook.com. The developer reads every message.
 
 
 ## Pet Shop Boss: Store Tycoon

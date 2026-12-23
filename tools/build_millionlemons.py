@@ -4,7 +4,7 @@
 Run: python3 -I tools/build_millionlemons.py   (then build_press.py, build_guides.py and build_llms.py)
 Until the app is on the App Store, LIVE is False: a "coming soon" badge instead of the store button, no Smart App Banner.
 When Apple approves it: LIVE = True, rerun this and the others, update llms.txt + the studio home pages (remove "Coming soon/Yakında").
-Pictures (temporary, until the store screenshots exist): img/beach.jpg and img/icon.png, cut from the game's splash render.
+Pictures: frames of the game (Store/raw in the game's folder, made by its Tools/store/raw_shots.sh), scaled to 1200 px; img/hero.jpg is the first one.
 No prices here. The privacy policy must match App/Usage.swift, App/Leaderboards.swift and App/SaveStore.swift.
 """
 import html, json, os
@@ -12,7 +12,7 @@ import html, json, os
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ANALYTICS = ("<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' "
              "data-cf-beacon='{\"token\": \"89e9ceae59114244a972f60af4a20851\"}'></script><!-- End Cloudflare Web Analytics -->")
-NAME = "Million Lemons"
+NAME = "Million Lemons: Lemonade Stand"
 SHORT = "Million Lemons"
 MAIL = '<a href="mailto:hyapps@outlook.com?subject=Million%20Lemons">hyapps@outlook.com</a>'
 LIVE = False
@@ -120,7 +120,7 @@ T = {
         lang="en", path="/millionlemons/", img="img/", other_href="tr/", other_label="Türkçe", privacy_href="privacy.html",
         store=f"https://apps.apple.com/app/apple-store/id{APP_ID}?pt=129592179&ct=web&mt=8",
         title="Million Lemons: a First-Person Lemonade Stand Game for iPhone and iPad",
-        desc="A million lemons on the beach and one lemonade stand. Pick, cut, squeeze and sell, then build the machines that clear the whole pile.",
+        desc="A hill of 1,000,000 lemons and one lemonade stand. Squeeze and sell by hand, then build the machines that clear the beach. Offline, no ads, with a real ending.",
         eyebrow="A first-person lemonade stand game",
         h1="One stand. <em>A million lemons.</em>",
         lead="Someone left a mountain of lemons on the beach. Squeeze them by hand, sell the lemonade, buy better gear and keep going "
@@ -128,18 +128,25 @@ T = {
         soon="Coming soon to the App Store", cta="Download on the App Store",
         note="iPhone and iPad · landscape · plays offline",
         nav_features="Features", nav_support="Support",
-        pic_alt="A mountain of lemons on a sunny beach behind a wooden counter with lemons and a glass of iced lemonade",
-        pic_cap="Made with the game's own lemons",
+        pic_alt="A hill of one million lemons between trees and mountains, with a board that counts the lemons left",
+        pic_cap="The hill at the start of the game: 1,000,000 lemons",
         features=[
             ("🍋", "A pile that really shrinks", "Every lemon you take comes off the mountain. Dig in and watch the slopes slide down."),
             ("🔪", "Work with your own hands", "Carry the lemons, cut them on the board, squeeze the juice and fill the cups in first person."),
             ("🏖️", "Customers on the beach", "People stop by the stand while you work. Fill the cups, carry them over and sell; nobody rushes you."),
-            ("🧺", "Nearly 50 upgrades", "From a sand bucket to a trailer, from a hand juicer to a factory press: a new tool is always the next step."),
-            ("⚙️", "Let the machines run", "A bucket wheel digs, the belt carries, the presses squeeze and a tanker sells the lemonade by itself."),
+            ("🧺", "52 upgrades", "From a sand bucket to a scoop wagon, from a twist squeezer to a factory press: a new tool is always the next step."),
+            ("⚙️", "Let the machines run", "Scoop wheels dig, up to three belts carry, the presses squeeze and a tanker takes the lemonade away."),
+            ("✨", "Golden lemons", "One lands on the beach now and then. Reach it in time and every machine goes into a lemon rush."),
+            ("🎆", "13 milestones", "Fireworks and a bonus on the way from the first thousand lemons to the last one."),
             ("🏁", "A real ending", "When the last lemon is gone the beach throws a party, and you can start over to beat your time."),
             ("🏆", "World ranking", "Compare your fastest finish and the lemons you have picked on Game Center."),
             ("📴", "Offline, no ads", "No account and no connection needed. There are no ads."),
         ],
+        gallery_h="Pictures from the game", guides_h="Guides",
+        guides=[("/millionlemons/faq/", "Million Lemons FAQ"), ("/millionlemons/beginners-guide/", "Beginner's guide: 10 tips"), ("/millionlemons/all-upgrades/", "All 52 upgrades"),
+                ("/millionlemons/games-like-too-many-lemons/", "Games like Too Many Lemons for iPhone"), ("/millionlemons/best-incremental-games-iphone/", "Best incremental games for iPhone")],
+        gallery=[("scoop", "Scoop lemons into a bucket"), ("press", "Squeeze them by hand"), ("serve", "Serve cold lemonade"), ("machines", "A row of presses on the boardwalk"),
+                 ("belts", "Three belts dig into the hill"), ("golden", "A golden lemon has landed"), ("en-shop", "The upgrade shop"), ("tanker", "The tanker takes the lemonade")],
         day_kicker="How it plays", day_h="From two lemons to a lemonade factory.",
         steps=[("Pick", "Walk to the pile and take as many lemons as you can carry."),
                ("Squeeze", "Cut them on the board and press the juice into the pitcher."),
@@ -156,6 +163,7 @@ T = {
              "are only for looks and give no advantage in the ranking. If you already own the full game, you can upgrade."),
             ("How do I restore my purchase?", "Open the settings, then Full Game &amp; Restore, and choose Restore Purchases."),
             ("Does it work offline?", "Yes. Only iCloud and Game Center need a connection."),
+            ("How long is it?", "About two to three hours for one full run. Your best time is kept."),
             ("Does the game have an end?", "Yes. It ends when all 1,000,000 lemons are gone. After that you can keep strolling on the beach "
              "or start over and try to be faster."),
             ("Will my progress move to a new device?", "Yes, through your own iCloud, when you sign in with the same Apple Account."),
@@ -164,7 +172,7 @@ T = {
             ("How do I start over?", "Open the settings with the gear button and choose Start Over. Your best time is kept."),
             ("I cannot see my place in the ranking.", "Sign in to Game Center in the iOS Settings app and open the game again. The fastest "
              "finish appears after you clear the beach once."),
-            ("Which languages does it speak?", "English and Turkish."),
+            ("Which languages does it speak?", "23, among them English, Spanish, German, French, Japanese, Korean, Chinese, Arabic and Turkish. The <a href=\"/millionlemons/faq/\">FAQ page</a> has the full list."),
             ("What data does it collect?", "Only anonymous usage statistics; no account and no tracking. Everything is in the "
              "<a href=\"privacy.html\">privacy policy</a>."),
         ],
@@ -174,7 +182,7 @@ T = {
         lang="tr", path="/millionlemons/tr/", img="../img/", other_href="../", other_label="English", privacy_href="../privacy.html#tr",
         store=f"https://apps.apple.com/tr/app/apple-store/id{APP_ID}?pt=129592179&ct=web&mt=8",
         title="Million Lemons: iPhone ve iPad için Birinci Şahıs Limonata Tezgâhı Oyunu",
-        desc="Kumsalda bir milyon limon ve tek bir limonata tezgâhı. Topla, kes, sık, sat; sonra bütün yığını bitirecek makineleri kur.",
+        desc="1.000.000 limonluk bir yığın ve tek bir limonata tezgâhı. Elinle sık ve sat, sonra kumsalı temizleyecek makineleri kur. İnternetsiz, reklamsız, sonu olan bir oyun.",
         eyebrow="Birinci şahıs limonata tezgâhı oyunu",
         h1="Tek tezgâh. <em>Bir milyon limon.</em>",
         lead="Biri kumsala bir limon dağı bırakmış. Limonları elinle sık, limonatayı sat, daha iyi ekipman al ve son limon bitene kadar "
@@ -182,18 +190,25 @@ T = {
         soon="Yakında App Store'da", cta="App Store'dan indir",
         note="iPhone ve iPad · yatay · internetsiz oynanır",
         nav_features="Özellikler", nav_support="Destek",
-        pic_alt="Güneşli bir kumsalda limon dağı; önünde limonlar ve buzlu limonata duran ahşap bir tezgâh",
-        pic_cap="Oyunun kendi limonlarıyla hazırlandı",
+        pic_alt="Ağaçların ve dağların önünde bir milyon limonluk yığın ve kalan limonu sayan tabela",
+        pic_cap="Oyunun başında yığın: 1.000.000 limon",
         features=[
             ("🍋", "Gerçekten eriyen bir yığın", "Aldığın her limon dağdan eksilir. Kazdıkça yamaçların kaydığını görürsün."),
             ("🔪", "Kendi ellerinle çalış", "Limonları taşı, tahtada kes, suyunu sık ve bardakları birinci şahıs gözünden doldur."),
             ("🏖️", "Kumsaldaki müşteriler", "Sen çalışırken insanlar tezgâha uğrar. Bardakları doldur, taşı ve sat; kimse acele ettirmez."),
-            ("🧺", "50'ye yakın yükseltme", "Kum kovasından römorka, el sıkacağından fabrika presine: sırada hep yeni bir alet var."),
-            ("⚙️", "İşi makinelere bırak", "Kepçe çarkı kazar, bant taşır, presler sıkar, tanker limonatayı kendiliğinden satar."),
+            ("🧺", "52 yükseltme", "Kum kovasından kürekli römorka, el sıkacağından fabrika presine: sırada hep yeni bir alet var."),
+            ("⚙️", "İşi makinelere bırak", "Kepçe çarkları kazar, üç banda kadar taşır, presler sıkar, tanker limonatayı götürür."),
+            ("✨", "Altın limonlar", "Arada bir kumsala bir tane düşer. Zamanında yetişirsen bütün makineler coşar."),
+            ("🎆", "13 hedef", "İlk bin limondan son limona kadar havai fişek ve ödül."),
             ("🏁", "Gerçek bir son", "Son limon bitince kumsalda kutlama başlar; istersen baştan başlayıp süreni geçmeye çalışırsın."),
             ("🏆", "Dünya sıralaması", "En hızlı bitirişini ve topladığın limonları Game Center'da karşılaştır."),
             ("📴", "İnternetsiz, reklamsız", "Hesap ya da bağlantı gerekmez. Oyunda reklam yok."),
         ],
+        gallery_h="Oyundan görüntüler", guides_h="Rehberler",
+        guides=[("/millionlemons/tr/sss/", "Million Lemons SSS"), ("/millionlemons/tr/baslangic-rehberi/", "Başlangıç rehberi: 10 ipucu"), ("/millionlemons/tr/tum-yukseltmeler/", "52 yükseltmenin tamamı"),
+                ("/millionlemons/tr/too-many-lemons-benzeri-oyunlar/", "iPhone için Too Many Lemons benzeri oyunlar"), ("/millionlemons/tr/en-iyi-incremental-oyunlar/", "iPhone için en iyi incremental oyunlar")],
+        gallery=[("scoop", "Limonları kovaya doldur"), ("press", "Elinle sık"), ("serve", "Buz gibi limonata sat"), ("machines", "Yürüyüş yolunda sıra sıra pres"),
+                 ("belts", "Üç bant yığını kazıyor"), ("golden", "Altın limon düştü"), ("tr-shop", "Yükseltme mağazası"), ("tanker", "Tanker limonatayı götürüyor")],
         day_kicker="Nasıl oynanır", day_h="İki limondan limonata fabrikasına.",
         steps=[("Topla", "Yığına yürü, taşıyabildiğin kadar limon al."),
                ("Sık", "Tahtada kes, suyunu sürahiye sık."),
@@ -210,6 +225,7 @@ T = {
              "ekstralar yalnız görünüm içindir, sıralamada avantaj sağlamaz. Tam oyunu aldıysan Deluxe'e yükseltebilirsin."),
             ("Satın alımımı nasıl geri yüklerim?", "Ayarları aç, Tam Oyun ve Geri Yükle'ye gir, Satın Alımları Geri Yükle'yi seç."),
             ("İnternetsiz oynanır mı?", "Evet. Yalnız iCloud ve Game Center bağlantı ister."),
+            ("Ne kadar sürer?", "Baştan sona yaklaşık iki üç saat. En iyi süren saklanır."),
             ("Oyunun sonu var mı?", "Evet. 1.000.000 limonun hepsi bitince oyun biter. Sonra kumsalda gezmeye devam edebilir ya da baştan "
              "başlayıp daha hızlı bitirmeyi deneyebilirsin."),
             ("İlerlemem yeni cihaza geçer mi?", "Evet, aynı Apple Hesabı ile giriş yapınca kendi iCloud'un üzerinden geçer."),
@@ -218,7 +234,7 @@ T = {
             ("Baştan nasıl başlarım?", "Dişli düğmesiyle ayarları aç ve Baştan Başla'yı seç. En iyi süren saklanır."),
             ("Sıralamadaki yerimi göremiyorum.", "iOS Ayarlar uygulamasından Game Center'a giriş yapıp oyunu yeniden aç. En hızlı bitiriş, "
              "kumsalı bir kez temizledikten sonra görünür."),
-            ("Hangi dilleri destekliyor?", "Türkçe ve İngilizce."),
+            ("Hangi dilleri destekliyor?", "23 dil; aralarında Türkçe, İngilizce, Almanca, Fransızca, İspanyolca, Japonca, Korece, Çince ve Arapça var. Tam liste <a href=\"/millionlemons/tr/sss/\">SSS sayfasında</a>."),
             ("Hangi verileri topluyor?", "Yalnız anonim kullanım istatistikleri; hesap ve izleme yok. Hepsi "
              "<a href=\"../privacy.html#tr\">gizlilik politikasında</a>."),
         ],
@@ -243,18 +259,21 @@ def page(t):
                     for em, h, p in t["features"])
     steps = "".join(f"<div><b>{n}. {e(h)}</b><span>{e(d)}</span></div>" for n, (h, d) in enumerate(t["steps"], 1))
     faq = "".join(f"<details><summary>{e(q)}</summary><p>{a}</p></details>" for q, a in t["faq"])
+    shots = "".join(f'<figure><img src="{i}{n}.jpg" alt="{e(c)}" width="1200" height="552" loading="lazy"><figcaption>{e(c)}</figcaption></figure>' for n, c in t["gallery"])
+    guides = "".join(f'<a href="{h}">{e(n)} →</a>' for h, n in t["guides"])
     plain = lambda a: html.unescape(__import__("re").sub(r"<[^>]+>", "", a))
     canonical = f"https://hyapps.app{t['path']}"
     desc = meta_desc(t["desc"])
     app_ld = {
         "@context": "https://schema.org", "@type": ["VideoGame", "MobileApplication"], "name": NAME,
-        "alternateName": [SHORT], "operatingSystem": "iOS 18 or later",
-        "applicationCategory": "GameApplication", "applicationSubCategory": "Simulation", "genre": ["Simulation", "Casual"],
-        "description": t["desc"], "url": canonical, "inLanguage": lang, "availableLanguage": ["en", "tr"],
+        "alternateName": [SHORT, "Million Lemons game", "1 Million Lemons"], "operatingSystem": "iOS 18 or later",
+        "applicationCategory": "GameApplication", "applicationSubCategory": "Simulation", "genre": ["Incremental", "Simulation", "Casual"], "softwareVersion": "1.0", "contentRating": "4+",
+        "screenshot": [f"https://hyapps.app/millionlemons/img/{n}.jpg" for n, _ in t["gallery"]],
+        "description": t["desc"], "url": canonical, "inLanguage": lang, "availableLanguage": ["en", "ar", "zh-Hans", "zh-Hant", "da", "nl", "fi", "fr", "de", "he", "id", "it", "ja", "ko", "nb", "pl", "pt-BR", "ru", "es", "sv", "th", "tr", "vi"],
         "image": "https://hyapps.app/millionlemons/img/icon.png",
         "gamePlatform": ["iPhone", "iPad"], "playMode": "SinglePlayer", "numberOfPlayers": {"@type": "QuantitativeValue", "value": 1},
-        "keywords": ("lemonade stand game, first-person simulator, incremental game, automation, offline game"
-                     if lang == "en" else "limonata tezgâhı oyunu, birinci şahıs simülasyon, artımlı oyun, otomasyon, internetsiz oyun"),
+        "keywords": ("lemonade stand game, lemon game, first-person incremental game, satisfying game, automation, factory, offline game, no ads"
+                     if lang == "en" else "limonata oyunu, limon oyunu, birinci şahıs incremental oyun, rahatlatıcı oyun, otomasyon, fabrika, internetsiz oyun, reklamsız"),
         "featureList": [f"{f[1]}: {f[2]}" for f in t["features"]],
         "author": {"@type": "Organization", "name": "HY Apps", "url": "https://hyapps.app/"},
         "publisher": {"@type": "Organization", "name": "HY Apps", "url": "https://hyapps.app/", "email": "hyapps@outlook.com"},
@@ -312,7 +331,7 @@ def page(t):
   <p class="lead">{e(t["lead"])}</p>
   {store_button(t)}
   <p class="note">{e(t["note"])}</p>
-  <figure class="hero-pic"><img class="beach" src="{i}beach.jpg" alt="{e(t["pic_alt"])}" width="1600" height="900"><figcaption>{e(t["pic_cap"])}</figcaption></figure>
+  <figure class="hero-pic"><img class="beach" src="{i}hero.jpg" alt="{e(t["pic_alt"])}" width="1800" height="828"><figcaption>{e(t["pic_cap"])}</figcaption></figure>
 </section>
 
 <main>
@@ -322,6 +341,16 @@ def page(t):
     <p class="kicker">{e(t["day_kicker"])}</p>
     <h2>{e(t["day_h"])}</h2>
     <div class="twists">{steps}</div>
+  </section>
+
+  <section class="shots-sec">
+    <h2>{e(t["gallery_h"])}</h2>
+    <div class="shots wide">{shots}</div>
+  </section>
+
+  <section class="guides-sec">
+    <h2>{e(t["guides_h"])}</h2>
+    <div class="guides-links">{guides}</div>
   </section>
 
   <section class="support" id="support">

@@ -1,0 +1,678 @@
+[
+ {
+  "id": "bucket",
+  "tab": "collect",
+  "cost": 6,
+  "en": [
+   "Sand Bucket",
+   "A bright beach bucket with a wire handle."
+  ],
+  "tr": [
+   "Kum Kovası",
+   "Telli saplı, capcanlı bir plaj kovası."
+  ]
+ },
+ {
+  "id": "basket",
+  "tab": "collect",
+  "cost": 42,
+  "en": [
+   "Wicker Basket",
+   "Wide, light and woven by hand."
+  ],
+  "tr": [
+   "Hasır Sepet",
+   "Geniş, hafif, elde örülmüş."
+  ]
+ },
+ {
+  "id": "beachCart",
+  "tab": "collect",
+  "cost": 240,
+  "en": [
+   "Beach Trolley",
+   "Balloon wheels roll over soft sand."
+  ],
+  "tr": [
+   "Plaj Arabası",
+   "Balon tekerlekler yumuşak kumda kayar gider."
+  ]
+ },
+ {
+  "id": "trailer",
+  "tab": "collect",
+  "cost": 1300,
+  "en": [
+   "Scoop Wagon",
+   "Fifty lemons a shovelful, hundreds a trip."
+  ],
+  "tr": [
+   "Kürekli Römork",
+   "Bir kürekte elli limon, bir seferde yüzlercesi."
+  ]
+ },
+ {
+  "id": "quickHands",
+  "tab": "collect",
+  "cost": 58,
+  "en": [
+   "Quick Hands",
+   "Pick lemons faster."
+  ],
+  "tr": [
+   "Çevik Eller",
+   "Limonları daha hızlı topla."
+  ]
+ },
+ {
+  "id": "quickHands2",
+  "tab": "collect",
+  "cost": 200,
+  "en": [
+   "Quick Hands 2",
+   "Pick lemons faster."
+  ],
+  "tr": [
+   "Çevik Eller 2",
+   "Limonları daha hızlı topla."
+  ]
+ },
+ {
+  "id": "deepBasket",
+  "tab": "collect",
+  "cost": 1600,
+  "en": [
+   "Deeper Weave",
+   "Every container holds more."
+  ],
+  "tr": [
+   "Derin Örgü",
+   "Her kap daha çok alır."
+  ]
+ },
+ {
+  "id": "highSides",
+  "tab": "collect",
+  "cost": 47500,
+  "en": [
+   "Higher Sides",
+   "Two more boards round the trailer."
+  ],
+  "tr": [
+   "Yüksek Kasa",
+   "Römorkun çevresine iki sıra tahta daha."
+  ]
+ },
+ {
+  "id": "handJuicer",
+  "tab": "squeeze",
+  "cost": 2,
+  "en": [
+   "Twist Squeezer",
+   "Push half a lemon on the cone and twist. No more cutting board."
+  ],
+  "tr": [
+   "Çevirmeli Sıkacak",
+   "Yarım limonu koniye bastır ve çevir. Kesme tahtasına gerek kalmaz."
+  ]
+ },
+ {
+  "id": "leverJuicer",
+  "tab": "squeeze",
+  "cost": 35,
+  "en": [
+   "Squash Arm",
+   "Whole lemons on the plate, one pull of the arm."
+  ],
+  "tr": [
+   "Ezme Kolu",
+   "Bütün limonlar tablaya, kolu bir kez indir."
+  ]
+ },
+ {
+  "id": "choppingLever",
+  "tab": "squeeze",
+  "cost": 120,
+  "en": [
+   "Row Slicer",
+   "Halves a row of lemons; the halves slide down to the press."
+  ],
+  "tr": [
+   "Sıra Dilimleyici",
+   "Bir sıra limonu ikiye böler; yarımlar prese kayar."
+  ]
+ },
+ {
+  "id": "crankMill",
+  "tab": "squeeze",
+  "cost": 600,
+  "en": [
+   "Wheel Grinder",
+   "Fill the hopper and turn the big wheel."
+  ],
+  "tr": [
+   "Çarklı Öğütücü",
+   "Huniyi doldur, büyük çarkı çevir."
+  ]
+ },
+ {
+  "id": "electricPress",
+  "tab": "squeeze",
+  "cost": 20500,
+  "en": [
+   "Stamp Press",
+   "A motor drives the big piston: one push flattens a whole heap."
+  ],
+  "tr": [
+   "Tokmaklı Pres",
+   "Motor koca tokmağı indirir: tek düğmeyle bütün yığın ezilir."
+  ]
+ },
+ {
+  "id": "hydraulicPress",
+  "tab": "squeeze",
+  "cost": 44000,
+  "en": [
+   "Hydraulic Press",
+   "Two rams, one after the other, on a bed as wide as a door."
+  ],
+  "tr": [
+   "Hidrolik Pres",
+   "Kapı genişliğinde tablada art arda inen iki piston."
+  ]
+ },
+ {
+  "id": "rollerCrusher",
+  "tab": "squeeze",
+  "cost": 210000,
+  "en": [
+   "Roller Crusher",
+   "Two giant rollers swallow a whole trailer."
+  ],
+  "tr": [
+   "Silindirli Ezici",
+   "İki dev merdane bütün römorku yutar."
+  ]
+ },
+ {
+  "id": "factoryPress",
+  "tab": "squeeze",
+  "cost": 483000,
+  "en": [
+   "Factory Press",
+   "The last word in squeezing."
+  ],
+  "tr": [
+   "Fabrika Presi",
+   "Sıkmanın son noktası."
+  ]
+ },
+ {
+  "id": "bearing",
+  "tab": "squeeze",
+  "cost": 270,
+  "en": [
+   "Smooth Bearings",
+   "Every press turns faster."
+  ],
+  "tr": [
+   "Akıcı Rulmanlar",
+   "Her pres daha hızlı döner."
+  ]
+ },
+ {
+  "id": "bearing2",
+  "tab": "squeeze",
+  "cost": 1750,
+  "en": [
+   "Smooth Bearings 2",
+   "Every press turns faster."
+  ],
+  "tr": [
+   "Akıcı Rulmanlar 2",
+   "Her pres daha hızlı döner."
+  ]
+ },
+ {
+  "id": "bearing3",
+  "tab": "squeeze",
+  "cost": 164000,
+  "en": [
+   "Smooth Bearings 3",
+   "Every press turns faster."
+  ],
+  "tr": [
+   "Akıcı Rulmanlar 3",
+   "Her pres daha hızlı döner."
+  ]
+ },
+ {
+  "id": "cupTray",
+  "tab": "sell",
+  "cost": 10,
+  "en": [
+   "Cup Tray",
+   "Pour a whole row and serve several people at once."
+  ],
+  "tr": [
+   "Bardak Tepsisi",
+   "Bir sıra doldur, birkaç kişiye birden servis et."
+  ]
+ },
+ {
+  "id": "bigPitcher",
+  "tab": "sell",
+  "cost": 130,
+  "en": [
+   "Big Pitcher",
+   "Fill and carry far more cups a round."
+  ],
+  "tr": [
+   "Büyük Sürahi",
+   "Tek seferde çok daha fazla bardak doldurup taşı."
+  ]
+ },
+ {
+  "id": "iceCart",
+  "tab": "sell",
+  "cost": 700,
+  "en": [
+   "Rolling Cooler",
+   "A glass drum of lemonade: two hundred cups a round."
+  ],
+  "tr": [
+   "Tekerlekli Soğutucu",
+   "Cam fıçıda limonata: her turda iki yüz bardak."
+  ]
+ },
+ {
+  "id": "barDeal",
+  "tab": "sell",
+  "cost": 46500,
+  "en": [
+   "Beach Bar Deal",
+   "The bars along the beach pay extra for every cup."
+  ],
+  "tr": [
+   "Plaj Barı Anlaşması",
+   "Sahildeki barlar her bardağa fazlasını öder."
+  ]
+ },
+ {
+  "id": "barDeal2",
+  "tab": "sell",
+  "cost": 306000,
+  "en": [
+   "Beach Bar Deal 2",
+   "The bars along the beach pay extra for every cup."
+  ],
+  "tr": [
+   "Plaj Barı Anlaşması 2",
+   "Sahildeki barlar her bardağa fazlasını öder."
+  ]
+ },
+ {
+  "id": "fastTap",
+  "tab": "sell",
+  "cost": 145,
+  "en": [
+   "Quick Pour",
+   "Serve faster."
+  ],
+  "tr": [
+   "Hızlı Dökme",
+   "Daha hızlı servis yap."
+  ]
+ },
+ {
+  "id": "fastTap2",
+  "tab": "sell",
+  "cost": 1450,
+  "en": [
+   "Quick Pour 2",
+   "Serve faster."
+  ],
+  "tr": [
+   "Hızlı Dökme 2",
+   "Daha hızlı servis yap."
+  ]
+ },
+ {
+  "id": "signUmbrella",
+  "tab": "sell",
+  "cost": 48,
+  "en": [
+   "Sign & Umbrella",
+   "The stand looks the part: every cup brings more."
+  ],
+  "tr": [
+   "Tabela ve Şemsiye",
+   "Tezgâh göz alıyor: her bardak daha çok kazandırır."
+  ]
+ },
+ {
+  "id": "jukebox",
+  "tab": "sell",
+  "cost": 2100,
+  "en": [
+   "Beach Radio",
+   "Happy tunes, happy tips."
+  ],
+  "tr": [
+   "Plaj Radyosu",
+   "Neşeli müzik, bol bahşiş."
+  ]
+ },
+ {
+  "id": "mint",
+  "tab": "sell",
+  "cost": 5400,
+  "en": [
+   "Fresh Mint",
+   "A sprig in every cup. People gladly pay for it."
+  ],
+  "tr": [
+   "Taze Nane",
+   "Her bardağa bir dal nane. Herkes seve seve öder."
+  ]
+ },
+ {
+  "id": "sodaSiphon",
+  "tab": "soda",
+  "cost": 165,
+  "en": [
+   "Soda Siphon",
+   "Unlocks lemon soda. Half of every sale is soda."
+  ],
+  "tr": [
+   "Gazoz Sifonu",
+   "Limonlu sodayı açar. Her satışın yarısı soda olur."
+  ]
+ },
+ {
+  "id": "carbonator",
+  "tab": "soda",
+  "cost": 22400,
+  "en": [
+   "Soda Machine",
+   "Mixes the soda for you."
+  ],
+  "tr": [
+   "Gazoz Makinesi",
+   "Gazozu senin yerine karıştırır."
+  ]
+ },
+ {
+  "id": "iceMaker",
+  "tab": "soda",
+  "cost": 23000,
+  "en": [
+   "Ice Machine",
+   "Ice-cold soda sells for more."
+  ],
+  "tr": [
+   "Buz Makinesi",
+   "Buz gibi gazoz daha pahalıya satılır."
+  ]
+ },
+ {
+  "id": "gravityPipe",
+  "tab": "auto",
+  "cost": 4800,
+  "en": [
+   "Juice Line",
+   "Juice flows to a tank at the stand. No more carrying: just open the tap."
+  ],
+  "tr": [
+   "Limonata Hattı",
+   "Limonata tezgâhtaki depoya akar. Taşımak yok, yalnız musluğu aç."
+  ]
+ },
+ {
+  "id": "pipeTank",
+  "tab": "auto",
+  "cost": 21800,
+  "en": [
+   "Big Tank",
+   "A taller tank at the stand: open the tap less often."
+  ],
+  "tr": [
+   "Büyük Depo",
+   "Tezgâhta daha büyük depo: musluğu daha seyrek açarsın."
+  ]
+ },
+ {
+  "id": "conveyor",
+  "tab": "auto",
+  "cost": 21500,
+  "en": [
+   "Conveyor Belt",
+   "Lemons ride from the pile to the press by themselves."
+  ],
+  "tr": [
+   "Taşıma Bandı",
+   "Limonlar yığından prese kendi gelir."
+  ]
+ },
+ {
+  "id": "conveyor2",
+  "tab": "auto",
+  "cost": 78000,
+  "en": [
+   "Second Belt",
+   "Another belt beside the first, with its own hopper and bin."
+  ],
+  "tr": [
+   "İkinci Bant",
+   "İlkinin yanında bir bant daha; hunisi ve haznesi kendine ait."
+  ]
+ },
+ {
+  "id": "conveyor3",
+  "tab": "auto",
+  "cost": 248000,
+  "en": [
+   "Third Belt",
+   "Three belts side by side: the hill has no chance."
+  ],
+  "tr": [
+   "Üçüncü Bant",
+   "Yan yana üç bant: tepenin hiç şansı yok."
+  ]
+ },
+ {
+  "id": "pressMotor",
+  "tab": "auto",
+  "cost": 46000,
+  "en": [
+   "Auto Press",
+   "As long as there are lemons, the press runs by itself."
+  ],
+  "tr": [
+   "Otomatik Baskı",
+   "Limon oldukça pres kendi çalışır."
+  ]
+ },
+ {
+  "id": "pressMotor2",
+  "tab": "auto",
+  "cost": 79000,
+  "en": [
+   "Auto Press 2",
+   "As long as there are lemons, the press runs by itself."
+  ],
+  "tr": [
+   "Otomatik Baskı 2",
+   "Limon oldukça pres kendi çalışır."
+  ]
+ },
+ {
+  "id": "pressMotor3",
+  "tab": "auto",
+  "cost": 342000,
+  "en": [
+   "Auto Press 3",
+   "As long as there are lemons, the press runs by itself."
+  ],
+  "tr": [
+   "Otomatik Baskı 3",
+   "Limon oldukça pres kendi çalışır."
+  ]
+ },
+ {
+  "id": "hopper",
+  "tab": "auto",
+  "cost": 22100,
+  "en": [
+   "Wide Hopper",
+   "Every belt carries more."
+  ],
+  "tr": [
+   "Geniş Huni",
+   "Bütün bantlar daha çok taşır."
+  ]
+ },
+ {
+  "id": "hopper2",
+  "tab": "auto",
+  "cost": 47000,
+  "en": [
+   "Wide Hopper 2",
+   "Every belt carries more."
+  ],
+  "tr": [
+   "Geniş Huni 2",
+   "Bütün bantlar daha çok taşır."
+  ]
+ },
+ {
+  "id": "beltMotor",
+  "tab": "auto",
+  "cost": 22700,
+  "en": [
+   "Fast Rollers",
+   "Every belt runs faster."
+  ],
+  "tr": [
+   "Hızlı Makaralar",
+   "Bütün bantlar daha hızlı döner."
+  ]
+ },
+ {
+  "id": "beltMotor2",
+  "tab": "auto",
+  "cost": 150000,
+  "en": [
+   "Fast Rollers 2",
+   "Every belt runs faster."
+  ],
+  "tr": [
+   "Hızlı Makaralar 2",
+   "Bütün bantlar daha hızlı döner."
+  ]
+ },
+ {
+  "id": "digger",
+  "tab": "auto",
+  "cost": 179000,
+  "en": [
+   "Scoop Wheel",
+   "A big wheel of scoops at every belt. It follows the hill as it shrinks."
+  ],
+  "tr": [
+   "Kepçeli Çark",
+   "Her bandın başında kepçeli dev bir çark. Tepe küçüldükçe peşinden gider."
+  ]
+ },
+ {
+  "id": "digger2",
+  "tab": "auto",
+  "cost": 380000,
+  "en": [
+   "Scoop Wheel 2",
+   "A big wheel of scoops at every belt. It follows the hill as it shrinks."
+  ],
+  "tr": [
+   "Kepçeli Çark 2",
+   "Her bandın başında kepçeli dev bir çark. Tepe küçüldükçe peşinden gider."
+  ]
+ },
+ {
+  "id": "tanker",
+  "tab": "auto",
+  "cost": 136000,
+  "en": [
+   "Lemonade Tanker",
+   "Hooked to the tank, it buys everything by itself. The tap can rest."
+  ],
+  "tr": [
+   "Limonata Tankeri",
+   "Depoya bağlanır, her şeyi kendiliğinden satın alır. Musluk dinlenebilir."
+  ]
+ },
+ {
+  "id": "tanker2",
+  "tab": "auto",
+  "cost": 272000,
+  "en": [
+   "Lemonade Tanker 2",
+   "Hooked to the tank, it buys everything by itself. The tap can rest."
+  ],
+  "tr": [
+   "Limonata Tankeri 2",
+   "Depoya bağlanır, her şeyi kendiliğinden satın alır. Musluk dinlenebilir."
+  ]
+ },
+ {
+  "id": "tanker3",
+  "tab": "auto",
+  "cost": 528000,
+  "en": [
+   "Lemonade Tanker 3",
+   "Hooked to the tank, it buys everything by itself. The tap can rest."
+  ],
+  "tr": [
+   "Limonata Tankeri 3",
+   "Depoya bağlanır, her şeyi kendiliğinden satın alır. Musluk dinlenebilir."
+  ]
+ },
+ {
+  "id": "flipFlops",
+  "tab": "player",
+  "cost": 38,
+  "en": [
+   "Flip-flops",
+   "No more hot sand: walk faster."
+  ],
+  "tr": [
+   "Terlik",
+   "Sıcak kum yok artık: daha hızlı yürü."
+  ]
+ },
+ {
+  "id": "runningShoes",
+  "tab": "player",
+  "cost": 185,
+  "en": [
+   "Running Shoes",
+   "Walk faster still."
+  ],
+  "tr": [
+   "Koşu Ayakkabısı",
+   "Daha da hızlı yürü."
+  ]
+ },
+ {
+  "id": "gripGloves",
+  "tab": "player",
+  "cost": 1900,
+  "en": [
+   "Grip Gloves",
+   "Faster while carrying."
+  ],
+  "tr": [
+   "Tutuş Eldiveni",
+   "Taşırken daha hızlı."
+  ]
+ }
+]
