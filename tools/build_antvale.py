@@ -21,11 +21,14 @@ LANGS = ["en", "tr", "de", "fr", "es", "it", "pt-BR", "nl", "sv", "da", "nb", "f
 
 PRIVACY = {
     "en": dict(h="Privacy Policy", date=f"{NAME} · Effective December 23, 2026", sections=[
-        (None, "Antvale is an ant colony game for iPhone. It needs no account, shows no ads and does not track you. This page explains "
+        (None, "Antvale is an ant colony game for iPhone and iPad. It needs no account, shows no ads and does not track you. This page explains "
                "in plain words what the game stores, what leaves your device, and why."),
         ("No account", "You do not need an account to play. We never ask for your name, e-mail address, contacts or location."),
         ("Stored on your device", "Your colony, progress and settings are stored on your device. We do not receive a copy. Deleting the app "
-         "deletes them from the device. If you back up your iPhone with iCloud or a computer, Apple's backup can include the game's save; "
+         "deletes them from the device."),
+        ("iCloud", "If iCloud is on, a copy of your colony and its look is also kept in your own iCloud account, so that you can carry on "
+         "with another iPhone or iPad. It is between you and Apple; we cannot see it. To keep the game out of iCloud, turn it off in the "
+         "iCloud section of your device's Settings. If you back up your iPhone with iCloud or a computer, Apple's backup can include the game's save; "
          "we cannot see it."),
         ("Anonymous usage statistics (Google Analytics for Firebase)", "Copies installed from the App Store send anonymous events, for "
          "example a finished goal, an upgrade bought with food, the result of a boss fight, how long a session lasted, whether the "
@@ -40,22 +43,25 @@ PRIVACY = {
         ("No ads, no tracking", "The game contains no advertising, does not use the advertising identifier and does not follow you "
          "across other apps or websites. We do not sell data."),
         ("Purchases", "Purchases are handled entirely by Apple through the App Store. We never see your payment details; the game "
-         "only learns whether The Whole Valley is active. A completed purchase is also counted in the anonymous statistics above "
+         "only learns which of its purchases (The Whole Valley, Deluxe) are active. A completed purchase is also counted in the anonymous statistics above "
          "(which product, its price and currency), without anything that identifies you."),
         ("If you write to us", "When you send us an e-mail, we use your address and message only to answer you."),
         ("This website", "hyapps.app uses Cloudflare Web Analytics, which counts visits without cookies and without identifying you."),
         ("Children", "The game has no chat and no way to share personal information with other players. Purchases follow Apple's Ask "
          "to Buy and Screen Time limits."),
-        ("Your choices", "You can start over from the game's settings, and delete the data on your device by deleting the app."),
+        ("Your choices", "You can start over from the game's settings, which also replaces the iCloud copy as you play on, and delete the data on your device by deleting the app."),
         ("Changes and contact", "If a future version changes any of this, this page will say so, with a new date. "
          "Questions: " + MAIL + "."),
     ]),
     "tr": dict(h="Gizlilik Politikası", date=f"{NAME} · Yürürlük: 23 Aralık 2026", sections=[
-        (None, "Antvale, iPhone için bir karınca kolonisi oyunudur. Hesap gerektirmez, reklam göstermez ve seni izlemez. Bu sayfa oyunun "
+        (None, "Antvale, iPhone ve iPad için bir karınca kolonisi oyunudur. Hesap gerektirmez, reklam göstermez ve seni izlemez. Bu sayfa oyunun "
                "neyi sakladığını, cihazından neyin çıktığını ve nedenini sade bir dille anlatır."),
         ("Hesap yok", "Oynamak için hesap gerekmez. Adını, e-posta adresini, kişilerini ya da konumunu hiçbir zaman istemeyiz."),
         ("Cihazında saklananlar", "Kolonin, ilerlemen ve ayarların cihazında saklanır. Bize bir kopyası gelmez. Uygulamayı silmek onları "
-         "cihazdan siler. iPhone'unu iCloud ya da bilgisayarla yedekliyorsan Apple'ın yedeği oyunun kaydını içerebilir; onu biz göremeyiz."),
+         "cihazdan siler."),
+        ("iCloud", "iCloud açıksa koloninin ve görünümünün bir kopyası kendi iCloud hesabında da durur; böylece başka bir iPhone ya da "
+         "iPad'de kaldığın yerden sürdürürsün. Bu, Apple ile senin aranda; biz göremeyiz. İstemezsen cihazının Ayarlar'ındaki iCloud "
+         "bölümünden oyunu kapatabilirsin. iPhone'unu iCloud ya da bilgisayarla yedekliyorsan Apple'ın yedeği oyunun kaydını içerebilir; onu biz göremeyiz."),
         ("Anonim kullanım istatistikleri (Google Analytics for Firebase)", "App Store'dan kurulan kopyalar anonim olaylar gönderir; örneğin "
          "tamamlanan bir hedef, yiyecekle alınan bir yükseltme, bir boss savaşının sonucu, oturumun ne kadar sürdüğü, satın alma ekranının "
          "açılıp açılmadığı ve oyunun ne kadar akıcı çalıştığı. Bunlar rastgele bir uygulama örneği kimliği ve temel cihaz bilgisi (model, iOS "
@@ -67,13 +73,13 @@ PRIVACY = {
         ("Reklam yok, izleme yok", "Oyunda reklam yoktur; oyun reklam kimliğini kullanmaz ve seni başka uygulama ya da sitelerde "
          "takip etmez. Veri satmayız."),
         ("Satın almalar", "Satın almaları tamamen Apple, App Store üzerinden yürütür. Ödeme bilgilerini hiçbir zaman görmeyiz; oyun yalnız "
-         "Tüm Vadi'nin açık olup olmadığını öğrenir. Tamamlanan bir satın alma, seni tanıtan hiçbir bilgi olmadan yukarıdaki anonim "
+         "hangi satın almaların (Tüm Vadi, Deluxe) açık olduğunu öğrenir. Tamamlanan bir satın alma, seni tanıtan hiçbir bilgi olmadan yukarıdaki anonim "
          "istatistiklerde de sayılır (hangi ürün, fiyatı ve para birimi)."),
         ("Bize yazarsan", "Bize e-posta gönderdiğinde adresini ve mesajını yalnız sana cevap vermek için kullanırız."),
         ("Bu web sitesi", "hyapps.app, ziyaretleri çerezsiz ve seni tanımadan sayan Cloudflare Web Analytics kullanır."),
         ("Çocuklar", "Oyunda sohbet ya da diğer oyuncularla kişisel bilgi paylaşma yolu yoktur. Satın almalar Apple'ın Satın Alma İzni "
          "ve Ekran Süresi sınırlarına tabidir."),
-        ("Seçimlerin", "Oyunun ayarlarından baştan başlayabilir, cihazındaki verileri uygulamayı silerek silebilirsin."),
+        ("Seçimlerin", "Oyunun ayarlarından baştan başlayabilir (oynadıkça iCloud'daki kopya da yenilenir), cihazındaki verileri uygulamayı silerek silebilirsin."),
         ("Değişiklikler ve iletişim", "İleriki bir sürüm bunlardan birini değiştirirse bu sayfa bunu yeni tarihle yazar. "
          "Sorular için: " + MAIL + "."),
     ]),
@@ -118,13 +124,13 @@ T = {
     "en": dict(
         lang="en", path="/antvale/", img="img/", other_href="tr/", other_label="Türkçe", privacy_href="privacy.html",
         store=f"https://apps.apple.com/app/apple-store/id{APP_ID}?pt=129592179&ct=web&mt=8",
-        title="Antvale: Ant Colony Wars, an Ant Colony Game for iPhone",
+        title="Antvale: Ant Colony Wars, an Ant Colony Game for iPhone and iPad",
         desc="Grow a handful of ants into a swarm of thousands, dig a kingdom under the grass and take the valley back from giants. Offline, no ads.",
         eyebrow="An ant colony game",
         h1="Tiny ants. <em>Big plans.</em>",
         lead="It starts with a handful of ants and a crumb. It ends with thousands of them marching on a monster.",
         soon="Coming soon to the App Store", cta="Download on the App Store",
-        note="iPhone · portrait · plays offline",
+        note="iPhone and iPad · plays offline",
         nav_features="Features", nav_support="Support",
         shots=[("nest", "An ant nest in a green meadow with trails of ants running to fields and food"),
                ("antlion", "The antlion, a giant with huge jaws, waiting in its sand pit"),
@@ -147,20 +153,20 @@ T = {
         support_h="Support",
         contact="A bug, an idea or a question? Write to us at {mail}. Please include your device model and iOS version. We read every message.",
         faq=[
-            ("When does it come out?", "Antvale is coming soon to the App Store for iPhone (iOS 18 or later)."),
-            ("Is it free?", "The first land is free to play, with no time limit. One single purchase, The Whole Valley, opens the remaining "
-             "three lands, the other bosses and the finale. You pay once and keep it. There is no subscription."),
+            ("When does it come out?", "Antvale is coming soon to the App Store for iPhone and iPad (iOS 18 or later)."),
+            ("Is it free?", "The first land is free to play, with no time limit. One purchase, The Whole Valley, opens the remaining "
+             "three lands, the other bosses and the finale. Deluxe adds colors, hats and nests for the colony; they change only the look. You pay once and keep it. There is no subscription."),
             ("How do I restore my purchase?", "Open Settings in the game and choose Restore purchase. Use the same Apple Account you bought it with."),
             ("Does it have ads?", "No. The game has no ads."),
             ("Does it work offline?", "Yes. Only buying and restoring the purchase need a connection."),
             ("Do my ants work while I am away?", "Yes, at a slower pace and for up to three hours at a time. The antlion waits politely."),
             ("I keep losing to a boss. What now?", "A lost fight is not the end: grow the colony, sharpen the bites in the War Room and come "
              "back with more ants. Rally and Fury help most when saved for the fight."),
-            ("Will my progress move to a new iPhone?", "The save lives on your device. It moves when you set up the new iPhone from a backup or "
-             "transfer directly from the old one. Deleting the app deletes the save."),
+            ("Will my progress move to a new iPhone?", "Yes, if iCloud is on for the game: the colony follows your Apple Account. If both devices have a colony, "
+             "the game asks which one to keep."),
             ("My iPhone gets warm. What can I do?", "Turn off Smooth motion (60 fps) in the game's settings."),
             ("How do I start over?", "Open Settings and choose Start over. Your purchase stays."),
-            ("Is there an iPad version?", "The game is designed for iPhone."),
+            ("Is there an iPad version?", "Yes. It plays in every direction and in a window."),
             ("Which languages does it speak?", "23 languages, including English, Turkish, German, French, Spanish, Japanese, Korean and Chinese."),
             ("What data does it collect?", "Only anonymous usage statistics and crash reports; no account and no tracking. Everything is in the "
              "<a href=\"privacy.html\">privacy policy</a>."),
@@ -170,13 +176,13 @@ T = {
     "tr": dict(
         lang="tr", path="/antvale/tr/", img="../img/", other_href="../", other_label="English", privacy_href="../privacy.html#tr",
         store=f"https://apps.apple.com/tr/app/apple-store/id{APP_ID}?pt=129592179&ct=web&mt=8",
-        title="Antvale: Ant Colony Wars, iPhone için Karınca Kolonisi Oyunu",
+        title="Antvale: Ant Colony Wars, iPhone ve iPad için Karınca Kolonisi Oyunu",
         desc="Bir avuç karıncadan binlerce kişilik bir sürü kur, çimlerin altına bir krallık kaz, vadiyi devlerden geri al. İnternetsiz, reklamsız.",
         eyebrow="Bir karınca kolonisi oyunu",
         h1="Minik karıncalar. <em>Büyük planlar.</em>",
         lead="Bir avuç karınca ve bir kırıntıyla başlıyor. Binlercesinin bir canavarın üstüne yürümesiyle bitiyor.",
         soon="Yakında App Store'da", cta="App Store'dan indir",
-        note="iPhone · dikey · internetsiz oynanır",
+        note="iPhone ve iPad · internetsiz oynanır",
         nav_features="Özellikler", nav_support="Destek",
         shots=[("nest", "Yeşil bir çayırda karınca yuvası; tarlalara ve yiyeceklere uzanan karınca yolları"),
                ("antlion", "Kum çukurunda bekleyen, koca çeneli dev karınca aslanı"),
@@ -199,20 +205,20 @@ T = {
         support_h="Destek",
         contact="Bir hata, bir fikir ya da bir soru mu var? {mail} adresine yaz. Lütfen cihaz modelini ve iOS sürümünü de ekle. Her mesajı okuyoruz.",
         faq=[
-            ("Ne zaman çıkıyor?", "Antvale yakında iPhone için App Store'da (iOS 18 ve sonrası)."),
-            ("Ücretsiz mi?", "İlk bölge ücretsiz oynanır ve süre sınırı yoktur. Tek bir satın alma, Tüm Vadi, kalan üç bölgeyi, öteki boss'ları ve "
-             "finali açar. Bir kez ödersin, hep senin olur. Abonelik yoktur."),
+            ("Ne zaman çıkıyor?", "Antvale yakında iPhone ve iPad için App Store'da (iOS 18 ve sonrası)."),
+            ("Ücretsiz mi?", "İlk bölge ücretsiz oynanır ve süre sınırı yoktur. Bir satın alma, Tüm Vadi, kalan üç bölgeyi, öteki boss'ları ve "
+             "finali açar. Deluxe koloniye renkler, şapkalar ve yuvalar ekler; yalnız görünüşü değiştirir. Bir kez ödersin, hep senin olur. Abonelik yoktur."),
             ("Satın alımımı nasıl geri yüklerim?", "Oyunda Ayarlar'ı aç ve Satın alımı geri yükle'yi seç. Satın aldığın Apple Hesabı ile giriş yapmış olmalısın."),
             ("Reklam var mı?", "Hayır. Oyunda reklam yok."),
             ("İnternetsiz oynanır mı?", "Evet. Yalnız satın alma ve geri yükleme bağlantı ister."),
             ("Ben yokken karıncalar çalışır mı?", "Evet, daha yavaş ve bir seferde en çok üç saat. Karınca aslanı kibarca bekler."),
             ("Bir boss'a hep yeniliyorum, ne yapmalıyım?", "Kaybedilen savaş son değildir: koloniyi büyüt, Savaş Odası'nda ısırıkları keskinleştir ve daha "
              "çok karıncayla dön. Toplan ve Öfke en çok savaşa saklandığında işe yarar."),
-            ("İlerlemem yeni iPhone'a geçer mi?", "Kayıt cihazındadır. Yeni iPhone'u yedekten kurarsan ya da eskisinden doğrudan aktarırsan "
-             "geçer. Uygulamayı silmek kaydı da siler."),
+            ("İlerlemem yeni iPhone'a geçer mi?", "Evet, oyun için iCloud açıksa: koloni Apple Hesabı'nla gelir. İki cihazda da koloni varsa oyun "
+             "hangisinin kalacağını sorar."),
             ("iPhone'um ısınıyor, ne yapabilirim?", "Oyunun ayarlarından Akıcı görüntü (60 kare) seçeneğini kapat."),
             ("Baştan nasıl başlarım?", "Ayarlar'ı aç ve Baştan başla'yı seç. Satın alımın durur."),
-            ("iPad sürümü var mı?", "Oyun iPhone için tasarlandı."),
+            ("iPad sürümü var mı?", "Evet. Her yönde ve pencerede oynanır."),
             ("Hangi dilleri destekliyor?", "Türkçe, İngilizce, Almanca, Fransızca, İspanyolca, Japonca, Korece ve Çince dahil 23 dil."),
             ("Hangi verileri topluyor?", "Yalnız anonim kullanım istatistikleri ve çökme raporları; hesap ve izleme yok. Hepsi "
              "<a href=\"../privacy.html#tr\">gizlilik politikasında</a>."),
@@ -249,7 +255,7 @@ def page(t):
         "applicationCategory": "GameApplication", "applicationSubCategory": "Strategy", "genre": ["Strategy", "Simulation"],
         "description": t["desc"], "url": canonical, "inLanguage": lang, "availableLanguage": LANGS,
         "image": "https://hyapps.app/antvale/img/icon.png",
-        "gamePlatform": ["iPhone"], "playMode": "SinglePlayer", "numberOfPlayers": {"@type": "QuantitativeValue", "value": 1},
+        "gamePlatform": ["iPhone", "iPad"], "playMode": "SinglePlayer", "numberOfPlayers": {"@type": "QuantitativeValue", "value": 1},
         "keywords": ("ant colony game, ant game, colony simulator, incremental strategy, offline game"
                      if lang == "en" else "karınca oyunu, karınca kolonisi oyunu, koloni simülasyonu, strateji, internetsiz oyun"),
         "featureList": [f"{f[1]}: {f[2]}" for f in t["features"]],

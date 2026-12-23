@@ -7,7 +7,7 @@
 
 - Page: https://hyapps.app/antvale/
 - Privacy policy: https://hyapps.app/antvale/privacy.html
-- Title: Antvale: Ant Colony Wars, an Ant Colony Game for iPhone
+- Title: Antvale: Ant Colony Wars, an Ant Colony Game for iPhone and iPad
 - Platform: iOS 18 or later
 
 Grow a handful of ants into a swarm of thousands, dig a kingdom under the grass and take the valley back from giants. Offline, no ads.
@@ -25,10 +25,10 @@ Features:
 Questions and answers:
 
 Q: When does it come out?
-A: Antvale is coming soon to the App Store for iPhone (iOS 18 or later).
+A: Antvale is coming soon to the App Store for iPhone and iPad (iOS 18 or later).
 
 Q: Is it free?
-A: The first land is free to play, with no time limit. One single purchase, The Whole Valley, opens the remaining three lands, the other bosses and the finale. You pay once and keep it. There is no subscription.
+A: The first land is free to play, with no time limit. One purchase, The Whole Valley, opens the remaining three lands, the other bosses and the finale. Deluxe adds colors, hats and nests for the colony; they change only the look. You pay once and keep it. There is no subscription.
 
 Q: How do I restore my purchase?
 A: Open Settings in the game and choose Restore purchase. Use the same Apple Account you bought it with.
@@ -46,7 +46,7 @@ Q: I keep losing to a boss. What now?
 A: A lost fight is not the end: grow the colony, sharpen the bites in the War Room and come back with more ants. Rally and Fury help most when saved for the fight.
 
 Q: Will my progress move to a new iPhone?
-A: The save lives on your device. It moves when you set up the new iPhone from a backup or transfer directly from the old one. Deleting the app deletes the save.
+A: Yes, if iCloud is on for the game: the colony follows your Apple Account. If both devices have a colony, the game asks which one to keep.
 
 Q: My iPhone gets warm. What can I do?
 A: Turn off Smooth motion (60 fps) in the game's settings.
@@ -55,7 +55,7 @@ Q: How do I start over?
 A: Open Settings and choose Start over. Your purchase stays.
 
 Q: Is there an iPad version?
-A: The game is designed for iPhone.
+A: Yes. It plays in every direction and in a window.
 
 Q: Which languages does it speak?
 A: 23 languages, including English, Turkish, German, French, Spanish, Japanese, Korean and Chinese.
