@@ -133,4 +133,4 @@ ve başarım sayısı (14) SSS, rehber, tanıtım ve llms.txt'te güncellenir.
 ### Quick Wits: "Stuck On Me" araması 2026-12-25
 Stuck On Me, Flintfeather'ın Steam'deki (yalnız Windows, 10 Aralık 2026) alın kartı oyunu. `/quickwits/games-like-stuck-on-me/` +
 `/quickwits/tr/stuck-on-me-benzeri-oyunlar/` (karşılaştırma, `quickwits_guides.py` "stuckonme"), SSS'ye birer soru, llms.txt. Bilgiler
-Steam sayfasından; telefona/Mac'e çıkarsa "yalnız Windows" cümlelerini güncelle. Bing URL Submission henüz yapılmadı.
+Steam sayfasından; telefona/Mac'e çıkarsa "yalnız Windows" cümlelerini güncelle. Bing URL Submission 2026-12-25: bu iki adres gönderildi.
