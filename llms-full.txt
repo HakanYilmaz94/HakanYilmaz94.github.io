@@ -43,7 +43,7 @@ Q: Do my ants work while I am away?
 A: Yes, at a slower pace and for up to three hours at a time. The antlion waits politely.
 
 Q: I keep losing to a boss. What now?
-A: The boss stays a little weaker after each lost fight. From the second boss on a bad defeat can end the colony, so check the forecast first, grow the colony, sharpen the bites in the War Room and try again. Rally and Fury help most when saved for the fight.
+A: Only the first boss comes back weaker. From the second boss on the colony ends if the nest is torn down, so check the forecast first, grow the colony, sharpen the bites in the War Room and try again. Rally and Fury help most when saved for the fight.
 
 Q: Is there Game Center?
 A: Yes, if you want it: two leaderboards (fastest victory, food carried) and 14 achievements.
@@ -76,7 +76,7 @@ Q: How long does it take to finish?
 A: About two and a half hours of play for the whole story. After the victory you can keep growing in free play.
 
 Q: Can I lose?
-A: Yes. The first boss only teaches. After it, meeting a boss badly prepared or letting the nest fall can end the colony, and you start again; purchases stay. After the final victory nothing can be lost.
+A: Yes. The first boss only teaches. After it, the colony ends when the nest is torn down, and you start again; purchases stay. If too many ants fall in a boss fight, the boss marches on the nest. After the final victory nothing can be lost.
 
 Q: What happens if I wait too long before a boss?
 A: It loses its patience and comes to you. The screen shows how much time is left, and it is generous.
@@ -689,6 +689,7 @@ Features:
 - Solo: beat your own best score, any time.
 - Pass the phone: one iPhone, taking turns. Up to 4 players free, up to 8 with the Party Pack.
 - Online room: everyone joins with a 4-letter code or an invite link and plays at once. Up to 4 free, up to 12 with the Party Pack.
+- Card on My Head: Everyone knows what you are. Except you. Everyone in the room gets a card on their forehead; you see all of them but yours. Ask one yes or no question a turn, fold the cards that don't fit and guess before the others. 15 packs, 900 cards, 2 to 8 players, side by side or on a call. Practise alone against the computer. It arrives with version 1.2, which is in App Review now.
 - 87 mini games: Quick to learn. Hard to master. Reflex duels, colour traps, optical illusions, estimates, a world map, billiards and tower physics, memory tests, rhythm and sound games, little detective cases, and games that use the phone itself: tilt it, blow into it, count the buzzes. Each round takes seconds.
 - Group games: Read the room. Some games are scored against the whole table: pick what most people pick, find the lowest number nobody else chose, or land on the group's wavelength.
 - Daily challenge: Five games. Same for everyone. Every day. A new five-game challenge every day, one try each. Build a streak and compare your score on the Game Center leaderboard.
@@ -697,6 +698,9 @@ Questions and answers:
 
 Q: How many players can play?
 A: Solo, or up to 4 players for free, passing one phone or in an online room. With the Party Pack: up to 8 on one phone and up to 12 in an online room. Group games (Crowd Mind, Lowest Unique, Two Thirds, Same Wavelength) need at least 3 players.
+
+Q: What is Card on My Head?
+A: A forehead card game, like Who Am I?, that everyone plays on their own iPhone or iPad. You see every card but yours, ask yes or no questions and fold cards on your board until you can guess. Playing apart? Write your question and the others tap Yes or No. 2 to 8 players, 15 packs, 900 cards; 5 packs are free for up to 4 players and the Party Pack opens the rest. It arrives with version 1.2, which is in App Review now.
 
 Q: Is it free?
 A: Solo play is free with all 87 games, and so are the daily challenge and statistics. With friends, 25 games are free each week (12 favourites plus 13 that change every Monday), for up to 4 players and as many matches as you like. No ads, no subscription. The Party Pack is a one-time purchase that opens all 87 games to groups, up to 8 players on one phone and 12 in an online room. In a room the host's pack is enough. Family Sharing is on.
@@ -737,6 +741,12 @@ A: Yes. Reaction times are measured on each player's own phone, and every phone 
 Q: What kinds of games are there?
 A: Reflex duels (Quick Draw, Balloon Pop, Colour Trap), visual games (Dot Flash, Odd Shade), predictions (Will It Fall?, Billiards, What Year?, Map Pin), memory (Chimp Test, Where Was It?), rhythm and sound (Keep the Beat, Blow!), little cases (Detective, Code Breaker) and group games where your score depends on the others.
 
+Q: Which card packs are free?
+A: Animals, Food, Jobs, At home and Countries are free for up to 4 players, and so is practice against the computer. The Party Pack opens all 15 packs and up to 8 players; in a room the host's pack is enough.
+
+Q: Can we play when we are not in the same place?
+A: Yes. Open an online room and send the link, during a FaceTime or other call if you like. In Card on My Head you can also write your question and the others tap Yes or No, so it works without a call.
+
 Q: What is the daily challenge?
 A: The same five games for everyone, one try each, renewed every day at 07:00 UTC. Keep a streak, compare on the Game Center leaderboard and add the home screen widget if you like.
 
@@ -744,10 +754,10 @@ Q: Does it work on iPad?
 A: Yes. Quick Wits runs on iPhone and iPad with iOS 17 or later, in portrait and landscape on iPad. An iPad makes a great shared screen for pass the phone.
 
 Q: Which languages does it support?
-A: English and Turkish. You can switch the language in Settings.
+A: English and Turkish now; version 1.2, in App Review, brings 25 languages: English, Turkish, Arabic, Chinese (Simplified and Traditional), Danish, Dutch, Finnish, French, German, Hebrew, Hindi, Indonesian, Italian, Japanese, Korean, Norwegian, Polish, Portuguese (Brazil), Russian, Spanish, Swedish, Thai, Ukrainian and Vietnamese.
 
 Q: Is it suitable for children?
-A: It is rated 9+ on the App Store. Rounds are short and there is no chat: in online rooms players only see names and scores. Younger children may need help with reading the rules.
+A: It is rated 9+ on the App Store. Rounds are short, rooms are private (code or link only) and there is no matching with strangers. There is no open chat; the only text players can send is a short written question in Card on My Head, which can be hidden or reported. Younger children may need help with reading the rules.
 
 Q: Do I need an account?
 A: No. Just type a name. Game Center is optional and only used for the daily leaderboard.
@@ -756,7 +766,7 @@ Q: What happens if my phone drops out of an online room?
 A: Open the app and join with the same code: you get your seat back and continue from the current round. The host can also choose not to wait.
 
 Q: What data does it use?
-A: Online rooms send your chosen name, a random player ID and your scores to the room server for the match. Crash reports help fix bugs. There is no tracking and no advertising data. Details: https://hyapps.app/quickwits/privacy.html
+A: Online rooms send your chosen name, a player ID, your answers and scores, and any question you write in Card on My Head to the room server for the match; the room is deleted 6 hours after its last use. Anonymous usage statistics show which games are played. Crash reports help fix bugs. There is no tracking and no advertising data. Details: https://hyapps.app/quickwits/privacy.html
 
 Q: How do I contact the developer?
 A: Write to hyapps@outlook.com with a bug, a game idea or a question.

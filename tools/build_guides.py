@@ -22,6 +22,7 @@ import json
 import os
 import re
 import subprocess
+import sys
 import unicodedata
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -3073,6 +3074,20 @@ PF_NEW = [
 ]
 EXTRA += PF_NEW
 
+# Party game guides (2026-12-24) and the version 1.2 switch: tools/quickwits_guides.py, tools/quickwits_release.json.
+sys.path.insert(0, os.path.join(ROOT, "tools"))
+import quickwits_guides as QWG  # noqa: E402
+import quickwits_langs as QWL  # noqa: E402
+
+QW_SOON = QWG.SOON
+QW_LANGS_EN = ("25 languages: " + "English, Turkish, Arabic, Chinese (Simplified and Traditional), Danish, Dutch, Finnish, French, German, Hebrew, Hindi, Indonesian, Italian, "
+               "Japanese, Korean, Norwegian, Polish, Portuguese (Brazil), Russian, Spanish, Swedish, Thai, Ukrainian and Vietnamese.")
+QW_LANGS_TR = ("25 dil: Türkçe, İngilizce, Almanca, Arapça, Çince (Basitleştirilmiş ve Geleneksel), Danca, Endonezce, Felemenkçe, Fince, Fransızca, Hintçe, İbranice, İspanyolca, "
+               "İsveççe, İtalyanca, Japonca, Korece, Lehçe, Norveççe, Portekizce (Brezilya), Rusça, Tayca, Ukraynaca ve Vietnamca.")
+if not QWG.V12:
+    QW_LANGS_EN = "English and Turkish now; version 1.2, in App Review, brings " + QW_LANGS_EN
+    QW_LANGS_TR = "Şimdi Türkçe ve İngilizce; App Store incelemesindeki 1.2 sürümüyle " + QW_LANGS_TR
+
 QW_NEW = [
     dict(app="quickwits", key="faq", img="home", langs={
         "en": dict(path="/quickwits/faq/",
@@ -3085,12 +3100,13 @@ QW_NEW = [
                        ("Quick Wits at a glance", {"list": [
                            "Genre: party game of quick skill rounds (reflex, visual, prediction, memory, rhythm and sound, little cases, group games).",
                            "Content: 87 mini games, 1,000 points a round, plus a five-game daily challenge.",
+                           "Card on My Head: a separate forehead card game, 15 packs and 900 cards, 2 to 8 players, each on their own phone." + QW_SOON["en"],
                            "Ways to play: solo, pass the phone (one device, taking turns) or an online room (everyone on their own phone).",
                            "Players: 1 to 4 for free; up to 8 on one phone and up to 12 in an online room with the Party Pack.",
                            "Devices: iPhone and iPad, iOS 17 or later.",
                            "Offline: solo, pass the phone and the daily challenge (Map Pin needs the internet). Online rooms need a connection.",
                            "Price model: free to download; solo play is complete; the Party Pack is a one-time purchase for groups. No ads, no subscription.",
-                           "Languages: English and Turkish.",
+                           "Languages: " + QW_LANGS_EN,
                            "Age rating: 9+ on the App Store."]}),
                    ],
                    faq=[("Is Quick Wits free?",
@@ -3113,20 +3129,26 @@ QW_NEW = [
                          "Yes. Reaction times are measured on each player's own phone, and every phone builds exactly the same round from a shared seed, so nobody gets an easier question and lag does not cost points."),
                         ("What kinds of games are there?",
                          "Reflex duels (Quick Draw, Balloon Pop, Colour Trap), visual games (Dot Flash, Odd Shade), predictions (Will It Fall?, Billiards, What Year?, Map Pin), memory (Chimp Test, Where Was It?), rhythm and sound (Keep the Beat, Blow!), little cases (Detective, Code Breaker) and group games where your score depends on the others."),
+                        ("What is Card on My Head?",
+                         "A forehead card game in the style of Who Am I?. Each player joins a room from their own iPhone or iPad, gets a secret card and sees everyone else's. Ask one yes or no question a turn, out loud or in writing, fold the cards that don't fit on a board of 12 to 24, and guess first. A right guess in the first lap is worth 1,000 points; a wrong one puts you out until the next cards, unless the host turns that off." + QW_SOON["en"]),
+                        ("Which card packs are free?",
+                         "Animals, Food, Jobs, At home and Countries are free for up to 4 players, and so is practice against the computer. The Party Pack opens all 15 packs and up to 8 players; in a room the host's pack is enough."),
+                        ("Can we play when we are not in the same place?",
+                         "Yes. Open an online room and send the link, during a FaceTime or other call if you like. In Card on My Head you can also write your question and the others tap Yes or No, so it works without a call."),
                         ("What is the daily challenge?",
                          "The same five games for everyone, one try each, renewed every day at 07:00 UTC. Keep a streak, compare on the Game Center leaderboard and add the home screen widget if you like."),
                         ("Does it work on iPad?",
                          "Yes. Quick Wits runs on iPhone and iPad with iOS 17 or later, in portrait and landscape on iPad. An iPad makes a great shared screen for pass the phone."),
                         ("Which languages does it support?",
-                         "English and Turkish. You can switch the language in Settings."),
+                         QW_LANGS_EN),
                         ("Is it suitable for children?",
-                         "It is rated 9+ on the App Store. Rounds are short and there is no chat: in online rooms players only see names and scores. Younger children may need help with reading the rules."),
+                         "It is rated 9+ on the App Store. Rounds are short, rooms are private (code or link only) and there is no matching with strangers. There is no open chat; the only text players can send is a short written question in Card on My Head, which can be hidden or reported. Younger children may need help with reading the rules."),
                         ("Do I need an account?",
                          "No. Just type a name. Game Center is optional and only used for the daily leaderboard."),
                         ("What happens if my phone drops out of an online room?",
                          "Open the app and join with the same code: you get your seat back and continue from the current round. The host can also choose not to wait."),
                         ("What data does it use?",
-                         "Online rooms send your chosen name, a random player ID and your scores to the room server for the match. Crash reports help fix bugs. There is no tracking and no advertising data. Details: https://hyapps.app/quickwits/privacy.html"),
+                         "Online rooms send your chosen name, a player ID, your answers and scores, and any question you write in Card on My Head to the room server for the match; the room is deleted 6 hours after its last use. Anonymous usage statistics show which games are played. Crash reports help fix bugs. There is no tracking and no advertising data. Details: https://hyapps.app/quickwits/privacy.html"),
                         ("How do I contact the developer?",
                          "Write to hyapps@outlook.com with a bug, a game idea or a question.")]),
         "tr": dict(path="/quickwits/tr/sss/",
@@ -3139,12 +3161,13 @@ QW_NEW = [
                        ("Bir bakışta Kıvrak Zeka", {"list": [
                            "Tür: kısa yetenek turlarından oluşan parti oyunu (refleks, görsel, tahmin, hafıza, ritim ve ses, küçük vakalar, grup oyunları).",
                            "İçerik: 87 mini oyun, tur başına 1.000 puan ve beş oyunluk günlük meydan okuma.",
+                           "Alnımda Ne Var?: ayrı bir alın kartı oyunu, 15 paket ve 900 kart, 2–8 oyuncu, herkes kendi telefonunda." + QW_SOON["tr"],
                            "Oyun şekilleri: tek başına, telefonu pasla (tek cihaz, sırayla) ya da online oda (herkes kendi telefonunda).",
                            "Oyuncu: ücretsiz 1–4 kişi; Parti Paketi ile tek telefonda 8, online odada 12 kişiye kadar.",
                            "Cihaz: iPhone ve iPad, iOS 17 ve üstü.",
                            "İnternetsiz: tek başına, telefonu pasla ve günlük meydan okuma (Haritada Bul internet ister). Online oda bağlantı ister.",
                            "Fiyat modeli: indirmesi ücretsiz; tek başına oyun eksiksiz; Parti Paketi gruplar için tek seferlik satın alma. Reklam ve abonelik yok.",
-                           "Diller: Türkçe ve İngilizce.",
+                           "Diller: " + QW_LANGS_TR,
                            "Yaş sınırı: App Store'da 9+."]}),
                    ],
                    faq=[("Kıvrak Zeka ücretsiz mi?",
@@ -3167,20 +3190,26 @@ QW_NEW = [
                          "Hayır. Tepki süresi her oyuncunun kendi telefonunda ölçülür ve her telefon aynı turu ortak bir tohumdan birebir aynı üretir; kimseye daha kolay soru düşmez, gecikme puan kaybettirmez."),
                         ("Hangi tür oyunlar var?",
                          "Refleks düelloları (Silahşor, Balon Patlat, Renk Tuzağı), görsel oyunlar (Nokta Şimşeği, Farklı Ton), tahmin (Devrilir mi?, Bilardo, Hangi Yıl?, Haritada Bul), hafıza (Şempanze Testi, Neredeydi?), ritim ve ses (Ritmi Tut, Üfle!), küçük vakalar (Dedektif, Şifre Kırıcı) ve puanının diğerlerine bağlı olduğu grup oyunları."),
+                        ("Alnımda Ne Var? nedir?",
+                         "Ben Kimim tarzı bir alın kartı oyunu. Her oyuncu odaya kendi iPhone ya da iPad'inden katılır, gizli bir kart alır ve diğerlerinin kartını görür. Turda bir evet/hayır sorusu sorarsın (sesli ya da yazılı), 12–24 kartlık tahtada uymayanları kapatırsın, ilk sen bilmeye çalışırsın. İlk turda doğru tahmin 1.000 puan; yanlış tahmin, ev sahibi kapatmadıysa, sonraki kartlara kadar oyun dışı bırakır." + QW_SOON["tr"]),
+                        ("Hangi kart paketleri ücretsiz?",
+                         "Hayvanlar, Yiyecekler, Meslekler, Evdekiler ve Ülkeler 4 kişiye kadar ücretsiz; bilgisayara karşı alıştırma da. Parti Paketi 15 paketin hepsini ve 8 oyuncuyu açar; odada ev sahibinin paketi yeter."),
+                        ("Aynı yerde değilken oynayabilir miyiz?",
+                         "Evet. Online oda aç, bağlantıyı gönder; istersen görüntülü konuşurken oynayın. Alnımda Ne Var? modunda sorunu yazabilirsin, diğerleri Evet ya da Hayır'a basar; görüşme olmadan da oynanır."),
                         ("Günlük meydan okuma nedir?",
                          "Herkese aynı beş oyun, her birinde tek hak; her gün 07:00 UTC'de (Türkiye saatiyle 10:00) yenilenir. Serini sürdür, Game Center sıralamasında karşılaştır, istersen ana ekran widget'ını ekle."),
                         ("iPad'de çalışır mı?",
                          "Evet. Kıvrak Zeka iOS 17 ve üstü iPhone ve iPad'de çalışır; iPad'de dik ve yatay. Telefonu pasla için iPad masada harika bir ortak ekran olur."),
                         ("Hangi dilleri destekliyor?",
-                         "Türkçe ve İngilizce. Dili Ayarlar'dan değiştirebilirsin."),
+                         QW_LANGS_TR),
                         ("Çocuklar için uygun mu?",
-                         "App Store'da 9+. Turlar kısa ve sohbet yok: online odada oyuncular yalnız adları ve puanları görür. Küçük çocuklar kuralları okumak için yardım isteyebilir."),
+                         "App Store'da 9+. Turlar kısa, odalar özel (yalnız kod ya da bağlantıyla), yabancılarla eşleşme yok. Açık sohbet yok; oyuncuların gönderebildiği tek metin Alnımda Ne Var? modundaki kısa yazılı sorudur, o da gizlenebilir ya da bildirilebilir. Küçük çocuklar kuralları okumak için yardım isteyebilir."),
                         ("Hesap açmak gerekiyor mu?",
                          "Hayır. Bir ad yazman yeter. Game Center isteğe bağlı, yalnız günlük sıralama için."),
                         ("Online odada telefonum düşerse ne olur?",
                          "Uygulamayı açıp aynı kodla katıl: yerin geri gelir ve kaldığın turdan devam edersin. Ev sahibi beklemeden devam etmeyi de seçebilir."),
                         ("Hangi verileri kullanıyor?",
-                         "Online oda, maç için seçtiğin adı, rastgele bir oyuncu kimliğini ve puanlarını oda sunucusuna gönderir. Çökme raporları hataları düzeltmeye yarar. İzleme ve reklam verisi yok. Ayrıntı: https://hyapps.app/quickwits/privacy.html#tr"),
+                         "Online oda, maç için seçtiğin adı, bir oyuncu kimliğini, cevaplarını ve puanlarını, bir de Alnımda Ne Var? modunda yazdığın soruları oda sunucusuna gönderir; oda son kullanımdan 6 saat sonra silinir. Anonim kullanım istatistikleri hangi oyunların oynandığını gösterir. Çökme raporları hataları düzeltmeye yarar. İzleme ve reklam verisi yok. Ayrıntı: https://hyapps.app/quickwits/privacy.html#tr"),
                         ("Geliştiriciye nasıl ulaşırım?",
                          "Hata, oyun fikri ya da soru için hyapps@outlook.com adresine yaz.")]),
     }),
@@ -3205,7 +3234,7 @@ QW_NEW = [
                            "games scored against the whole table. Play solo, pass one phone (up to 8 players) or open an online room (up to 12). "
                            "Free with solo play complete and 25 group games a week for up to 4; a one-time Party Pack opens everything, and in a "
                            "room the host's pack is enough. No ads. Pass the phone works offline. Best if you want short, fair skill rounds that "
-                           "need little reading."]),
+                           "need little reading. It also has Card on My Head, a forehead card game with 900 cards for 2 to 8 players, each on their own phone." + QW_SOON["en"]]),
                        ("2. Heads Up!: guess the word on your forehead", [
                            "The well-known charades game: one player holds the phone to their forehead and guesses the word while the others "
                            "give clues; tilt to pass or score. One phone, any group size, extra decks as purchases. Best for loud, acting-out fun."]),
@@ -3256,7 +3285,7 @@ QW_NEW = [
                            "tüm masaya göre puanlanan grup oyunları. Tek başına, tek telefonu dolaştırarak (8 kişiye kadar) ya da online odada "
                            "(12 kişiye kadar). Ücretsiz: tek başına eksiksiz, arkadaşlarla haftada 25 oyun 4 kişiye kadar; tek seferlik Parti "
                            "Paketi her şeyi açar, odada ev sahibinin paketi yeter. Reklam yok, Türkçe. Telefonu pasla internetsiz çalışır. "
-                           "Az okuma isteyen kısa, adil turlar istiyorsan."]),
+                           "Az okuma isteyen kısa, adil turlar istiyorsan. Bir de alın kartı oyunu var: Alnımda Ne Var?, 900 kart, 2–8 kişi, herkes kendi telefonunda." + QW_SOON["tr"]]),
                        ("2. Heads Up!: alnındaki kelimeyi bil", [
                            "Bilinen anlatma oyunu: bir oyuncu telefonu alnına tutar, diğerleri ipucu verirken kelimeyi tahmin eder; telefonu "
                            "eğerek geçer ya da puan alır. Tek telefon, her grup büyüklüğü, ek desteler satın alınır. Gürültülü, anlatmalı eğlence için."]),
@@ -3289,7 +3318,7 @@ QW_NEW = [
                          "Kıvrak Zeka'da hiç reklam yok; gruplar her şeyi tek seferlik Parti Paketi ile açar.")]),
     }),
 ]
-EXTRA += QW_NEW
+EXTRA += QW_NEW + QWG.QW_GUIDES
 
 PS_LANGS = "English, Turkish, German, French, Spanish, Italian, Portuguese (Brazil), Dutch, Swedish, Danish, Norwegian, Finnish, Polish, Russian, Japanese, Korean, Chinese (Simplified and Traditional), Indonesian, Thai, Vietnamese, Arabic and Hebrew"
 PS_NEW = [
@@ -4135,7 +4164,7 @@ def build_crownly_redirects():
 # ---------------------------------------------------------------- sitemap
 
 STATIC = [("/", {"en": "/", "tr": "/tr/"}), ("/tr/", {"en": "/", "tr": "/tr/"}),
-          ("/quickwits/", {"en": "/quickwits/", "tr": "/quickwits/tr/"}), ("/quickwits/tr/", {"en": "/quickwits/", "tr": "/quickwits/tr/"}),
+          *[(p, QWL.PATHS) for p in QWL.PATHS.values()],
           ("/quickwits/privacy.html", {}),
           ("/brickhaven/", {"en": "/brickhaven/", "tr": "/brickhaven/tr/"}), ("/brickhaven/tr/", {"en": "/brickhaven/", "tr": "/brickhaven/tr/"}),
           ("/brickhaven/privacy.html", {}),

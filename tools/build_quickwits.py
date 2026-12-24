@@ -8,12 +8,21 @@ LIVE = True since 2026-12-05 (1.1 on the App Store); with False the store button
 import html
 import json
 import os
+import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 APP_ID = "6826451513"
 LIVE = True
-VERSION = "1.1"
+V12 = json.load(open(os.path.join(ROOT, "tools", "quickwits_release.json")))["v12_live"]  # flipped by tools/quickwits_release.py
+VERSION = "1.2" if V12 else "1.1"
 RELEASED = "2026-12-05"
+
+
+sys.path.insert(0, os.path.join(ROOT, "tools"))
+import quickwits_langs as langs  # noqa: E402
+
+SOON_EN = "" if V12 else " It arrives with version 1.2, which is in App Review now."
+SOON_TR = "" if V12 else " 1.2 sürümüyle geliyor; sürüm şu an App Store incelemesinde."
 
 
 def meta_desc(text, limit=160):
@@ -42,7 +51,7 @@ T = {
         lead="87 short skill games, 1,000 points a round. Out-draw your friends, count flashing dots, keep the beat, find cities on the map and guess what the group will pick.",
         cta="Download on the App Store", soon="Coming soon to the App Store", cta_note="Free · iPhone & iPad · iOS 17+",
         marquee=["87 mini games", "Pass the phone", "Online rooms", "Up to 12 players", "Daily challenge",
-                 "Reflex duels", "Group games", "English & Türkçe"],
+                 "Reflex duels", "Group games", "25 languages" if V12 else "English & Türkçe"],
         rules_kicker="Three ways to play", rules_h="One phone or everyone's.",
         rules=["Solo: beat your own best score, any time.",
                "Pass the phone: one iPhone, taking turns. Up to 4 players free, up to 8 with the Party Pack.",
@@ -50,6 +59,8 @@ T = {
         rules_note="Every phone builds exactly the same round from a shared seed, so nobody gets an easier question.",
         rules_shot=("turn", "Pass the phone to the next player"),
         features=[
+            ("cards", "Card on My Head", "Everyone knows what you are. Except you.",
+             "Everyone in the room gets a card on their forehead; you see all of them but yours. Ask one yes or no question a turn, fold the cards that don't fit and guess before the others. 15 packs, 900 cards, 2 to 8 players, side by side or on a call. Practise alone against the computer." + SOON_EN),
             ("game", "87 mini games", "Quick to learn. Hard to master.",
              "Reflex duels, colour traps, optical illusions, estimates, a world map, billiards and tower physics, memory tests, rhythm and sound games, little detective cases, and games that use the phone itself: tilt it, blow into it, count the buzzes. Each round takes seconds."),
             ("scores", "Group games", "Read the room.",
@@ -65,6 +76,8 @@ T = {
         faq=[
             ("How many players can play?",
              "Solo, or up to 4 players for free, passing one phone or in an online room. With the Party Pack: up to 8 on one phone and up to 12 in an online room. Group games (Crowd Mind, Lowest Unique, Two Thirds, Same Wavelength) need at least 3 players."),
+            ("What is Card on My Head?",
+             "A forehead card game, like Who Am I?, that everyone plays on their own iPhone or iPad. You see every card but yours, ask yes or no questions and fold cards on your board until you can guess. Playing apart? Write your question and the others tap Yes or No. 2 to 8 players, 15 packs, 900 cards; 5 packs are free for up to 4 players and the Party Pack opens the rest." + SOON_EN),
             ("Is it free?",
              "Solo play is free with all 87 games, and so are the daily challenge and statistics. With friends, 25 games are free each week (12 favourites plus 13 that change every Monday), for up to 4 players and as many matches as you like. No ads, no subscription. The Party Pack is a one-time purchase that opens all 87 games to groups, up to 8 players on one phone and 12 in an online room. In a room the host's pack is enough. Family Sharing is on."),
             ("Does everyone need the app?",
@@ -78,7 +91,7 @@ T = {
         ],
         final_h="Gather your friends.",
         footer_privacy="Privacy policy", made="Made with care by an independent developer.",
-        alts=dict(home="Quick Wits home screen with the daily challenge", game="A Higher or Lower round",
+        alts=dict(cards="Card on My Head: the board of animal cards and the other players' cards", home="Quick Wits home screen with the daily challenge", game="A Higher or Lower round",
                   turn="Pass the phone to the next player", scores="Scores after a group game"),
     ),
     "tr": dict(
@@ -95,7 +108,7 @@ T = {
         lead="87 kısa yetenek oyunu, tur başına 1.000 puan. Düelloda arkadaşından hızlı ol, parlayan noktaları say, ritmi tut, şehirleri haritada bul, grubun ne seçeceğini tahmin et.",
         cta="App Store'dan indir", soon="Yakında App Store'da", cta_note="Ücretsiz · iPhone ve iPad · iOS 17+",
         marquee=["87 mini oyun", "Telefonu pasla", "Online oda", "12 oyuncuya kadar", "Günlük meydan okuma",
-                 "Refleks düelloları", "Grup oyunları", "Türkçe ve İngilizce"],
+                 "Refleks düelloları", "Grup oyunları", "25 dil" if V12 else "Türkçe ve İngilizce"],
         rules_kicker="Üç oyun şekli", rules_h="Tek telefon ya da herkesinki.",
         rules=["Tek başına: kendi rekorunu kır, istediğin zaman.",
                "Telefonu pasla: tek iPhone, sırayla. 4 kişiye kadar ücretsiz, Parti Paketi ile 8 kişi.",
@@ -103,6 +116,8 @@ T = {
         rules_note="Her telefon aynı turu ortak bir tohumdan birebir aynı üretir; kimseye daha kolay soru düşmez.",
         rules_shot=("turn", "Telefonu sıradaki oyuncuya ver"),
         features=[
+            ("cards", "Alnımda Ne Var?", "Ne olduğunu herkes biliyor. Senden başka.",
+             "Odadaki herkesin alnına bir kart yapışır; seninki dışında hepsini görürsün. Turda bir evet/hayır sorusu sor, uymayan kartları kapat, diğerlerinden önce bil. 15 paket, 900 kart, 2–8 oyuncu; yan yana ya da görüntülü konuşurken. Tek başına bilgisayara karşı alıştırma da var." + SOON_TR),
             ("game", "87 mini oyun", "Öğrenmesi kolay. Ustalaşması zor.",
              "Refleks düelloları, renk tuzağı, göz yanılmaları, tahminler, dünya haritası, bilardo ve kule fiziği, hafıza testleri, ritim ve ses oyunları, küçük dedektiflik vakaları ve telefonun kendisini kullanan oyunlar: eğ, üfle, titreşimleri say. Her tur birkaç saniye sürer."),
             ("scores", "Grup oyunları", "Masayı oku.",
@@ -118,6 +133,8 @@ T = {
         faq=[
             ("Kaç kişi oynayabilir?",
              "Tek başına ya da tek telefonu dolaştırarak veya online odada 4 kişiye kadar ücretsiz. Parti Paketi ile tek telefonda 8, online odada 12 kişiye kadar. Grup oyunları (Çoğunluk, En Küçük Tek, Üçte İki, Aynı Frekans) en az 3 oyuncu ister."),
+            ("Alnımda Ne Var? nedir?",
+             "Ben Kimim gibi bir alın kartı oyunu; herkes kendi iPhone ya da iPad'inde oynar. Kendi kartın dışında hepsini görürsün, evet/hayır soruları sorar, bilene kadar tahtandan kart kapatırsın. Ayrı yerdeyseniz sorunu yaz, diğerleri Evet ya da Hayır'a bassın. 2–8 oyuncu, 15 paket, 900 kart; 5 paket 4 kişiye kadar ücretsiz, gerisini Parti Paketi açar." + SOON_TR),
             ("Ücretsiz mi?",
              "Tek başına 87 oyunun hepsi ücretsiz; günlük meydan okuma ve istatistikler de. Arkadaşlarla her hafta 25 oyun ücretsiz (12 sevilen oyun ve her pazartesi değişen 13 oyun), 4 kişiye kadar ve istediğin kadar maç. Reklam ve abonelik yok. Parti Paketi tek seferlik bir satın alma: arkadaşlarla 87 oyunun hepsini, tek telefonda 8, online odada 12 kişiyi açar. Odada ev sahibinin paketi yeterli. Aile Paylaşımı açık."),
             ("Herkesin uygulamayı indirmesi gerekiyor mu?",
@@ -131,7 +148,7 @@ T = {
         ],
         final_h="Arkadaşlarını topla.",
         footer_privacy="Gizlilik politikası", made="Bağımsız bir geliştirici tarafından özenle yapıldı.",
-        alts=dict(home="Kıvrak Zeka ana ekranı ve günlük meydan okuma", game="Bir Hangisi Büyük turu",
+        alts=dict(cards="Alnımda Ne Var?: hayvan kartları tahtası ve diğer oyuncuların kartları", home="Kıvrak Zeka ana ekranı ve günlük meydan okuma", game="Bir Hangisi Büyük turu",
                   turn="Telefonu sıradaki oyuncuya ver", scores="Grup oyunundan sonra puan tablosu"),
     ),
 }
@@ -159,19 +176,19 @@ def app_ld(t, canonical):
     en = t["lang"] == "en"
     data = {"@context": "https://schema.org", "@type": ["VideoGame", "MobileApplication"],
             "name": t["name"], "alternateName": ["Quick Wits", "Kıvrak Zeka"], "description": t["desc"], "url": canonical,
-            "inLanguage": t["lang"], "availableLanguage": ["en", "tr"], "operatingSystem": "iOS 17 or later",
+            "inLanguage": t["lang"], "availableLanguage": list(langs.PATHS) if V12 else ["en", "tr"], "operatingSystem": "iOS 17 or later",
             "softwareVersion": VERSION, "datePublished": RELEASED, "contentRating": "9+",
             "applicationCategory": "GameApplication", "applicationSubCategory": "Party game",
             "gamePlatform": ["iPhone", "iPad"], "genre": ["Party", "Casual", "Trivia"], "playMode": ["SinglePlayer", "MultiPlayer"],
             "numberOfPlayers": {"@type": "QuantitativeValue", "minValue": 1, "maxValue": 12},
             "keywords": ("party games, games to play with friends, pass and play, one phone party game, reaction game, reflex test, "
-                         "group games, game night, mini games, daily challenge" if en else
+                         "group games, game night, mini games, daily challenge, who am i game, forehead game, card on forehead, games to play on facetime" if en else
                          "parti oyunu, arkadaşlarla oyun, tek telefonla oyun, telefonu pasla, refleks oyunu, grup oyunları, "
-                         "oyun gecesi, mini oyunlar, günlük meydan okuma"),
+                         "oyun gecesi, mini oyunlar, günlük meydan okuma, ben kimim oyunu, alın kartı oyunu, görüntülü konuşurken oynanacak oyunlar"),
             "isFamilyFriendly": True,
             "featureList": t["rules"] + [f"{k}: {h} {b}" for _, k, h, b in t["features"]],
             "image": "https://hyapps.app/quickwits/img/icon.png",
-            "screenshot": [f"https://hyapps.app/quickwits/img/{t['lang']}-{s}.jpg" for s in ("home", "game", "turn", "scores")],
+            "screenshot": [f"https://hyapps.app/quickwits/img/{t['lang']}-{s}.jpg" for s in ("home", "cards", "game", "turn", "scores", "lobby")],
             "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
             "author": {"@type": "Organization", "name": "HY Apps", "url": "https://hyapps.app/"},
             "publisher": {"@type": "Organization", "name": "HY Apps", "url": "https://hyapps.app/", "email": "hyapps@outlook.com"}}
@@ -189,11 +206,29 @@ def faq_ld(t):
 
 GUIDES = {
     "en": ("Guides", [("Games to play with friends on one phone", "/quickwits/games-to-play-with-friends-on-one-phone/"),
+                      ("Who Am I game: rules and free word generator", "/quickwits/who-am-i-game/"),
+                      ("Yes or no questions for Who Am I", "/quickwits/yes-or-no-questions-who-am-i/"),
+                      ("Games like Heads Up!", "/quickwits/games-like-heads-up/"),
+                      ("Games to play on FaceTime", "/quickwits/games-to-play-on-facetime/"),
+                      ("Party games by number of players", "/quickwits/party-games-by-number-of-players/"),
+                      ("Party games with no equipment", "/quickwits/party-games-no-equipment/"),
+                      ("New Year's Eve party games", "/quickwits/new-years-eve-party-games/"),
+                      ("Icebreaker games", "/quickwits/icebreaker-games-for-small-groups/"),
+                      ("All 87 mini games and their rules", "/quickwits/all-mini-games/"),
                       ("Reaction time test", "/quickwits/reaction-time-test/"),
                       ("Group games for game night", "/quickwits/group-games-for-game-night/"),
                       ("Best party games for iPhone", "/quickwits/best-party-games-iphone/"),
                       ("Quick Wits FAQ", "/quickwits/faq/")]),
     "tr": ("Rehberler", [("Tek telefonla arkadaşlarla oynanacak oyunlar", "/quickwits/tr/tek-telefonla-oynanan-oyunlar/"),
+                         ("Ben Kimim oyunu: kurallar ve ücretsiz kartlar", "/quickwits/tr/ben-kimim-oyunu/"),
+                         ("Ben Kimim oyunu soruları", "/quickwits/tr/ben-kimim-oyunu-sorulari/"),
+                         ("Heads Up ve Nebuu benzeri oyunlar", "/quickwits/tr/heads-up-nebuu-benzeri-oyunlar/"),
+                         ("Görüntülü konuşurken oynanacak oyunlar", "/quickwits/tr/goruntulu-konusurken-oynanacak-oyunlar/"),
+                         ("Evde oynanacak oyunlar: kaç kişilik?", "/quickwits/tr/evde-oynanacak-oyunlar-kac-kisilik/"),
+                         ("Malzemesiz parti oyunları", "/quickwits/tr/malzemesiz-parti-oyunlari/"),
+                         ("Yılbaşında oynanacak oyunlar", "/quickwits/tr/yilbasinda-oynanacak-oyunlar/"),
+                         ("Tanışma oyunları", "/quickwits/tr/tanisma-oyunlari/"),
+                         ("87 mini oyunun tamamı ve kuralları", "/quickwits/tr/tum-oyunlar/"),
                          ("Refleks testi", "/quickwits/tr/refleks-testi/"),
                          ("Oyun gecesi için grup oyunları", "/quickwits/tr/oyun-gecesi-grup-oyunlari/"),
                          ("iPhone için en iyi parti oyunları", "/quickwits/tr/en-iyi-parti-oyunlari/"),
@@ -260,9 +295,7 @@ def page(t):
   <meta name="description" content="{html.escape(meta_desc(t["desc"]))}">
   <meta name="theme-color" content="#17123a">
   <link rel="canonical" href="{canonical}">
-  <link rel="alternate" hreflang="en" href="https://hyapps.app/quickwits/">
-  <link rel="alternate" hreflang="tr" href="https://hyapps.app/quickwits/tr/">
-  <link rel="alternate" hreflang="x-default" href="https://hyapps.app/quickwits/">{itunes}
+  {langs.hreflang()}{itunes}
   <meta property="og:type" content="website">
   <meta property="og:title" content="{html.escape(t["title"])}">
   <meta property="og:description" content="{html.escape(t["og_desc"])}">
@@ -348,6 +381,7 @@ def page(t):
 <footer class="foot">
   <a href="/">HY Apps</a><a href="{t["privacy_href"]}">{t["footer_privacy"]}</a>
   <a href="{t["other_href"]}" lang="{t["other_lang"]}">{t["other_label"]}</a><a href="mailto:hyapps@outlook.com">hyapps@outlook.com</a>
+  <p>{langs.language_links(t["lang"])}</p>
   <p>{html.escape(t["made"])} © 2026 HY Apps</p>
 </footer>
 <script src="/assets/app.js" defer></script>
@@ -429,3 +463,7 @@ os.makedirs(os.path.join(ROOT, "quickwits/join"), exist_ok=True)
 with open(os.path.join(ROOT, "quickwits/join/index.html"), "w") as f:
     f.write(join_page())
 print("wrote quickwits/join/index.html")
+
+langs.build(T["en"]["store"], V12, VERSION, RELEASED,
+            """<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' """
+            """data-cf-beacon='{"token": "89e9ceae59114244a972f60af4a20851"}'></script><!-- End Cloudflare Web Analytics -->""")

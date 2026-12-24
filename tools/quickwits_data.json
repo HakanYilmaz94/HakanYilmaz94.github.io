@@ -1,0 +1,8721 @@
+{
+"games": [
+{
+"id": "uniqueWord",
+"kind": "social",
+"en": "Unique Word",
+"tr": "Eşsiz Kelime",
+"rules_en": "You get a letter and a topic, like an animal starting with K. Write one word. A word nobody else wrote scores 1000, a word someone else also wrote 300. Words we don't know count for less, and a wrong first letter scores nothing.",
+"rules_tr": "Bir harf ve bir konu gelir, örneğin K ile başlayan bir hayvan. Tek bir kelime yaz. Kimsenin yazmadığı kelime 1000, başkasının da yazdığı kelime 300 puan. Listemizde olmayan kelimeler daha az sayılır, harfi tutmayan kelime puan almaz."
+},
+{
+"id": "tiltBalance",
+"kind": "reflex",
+"en": "Tilt Balance",
+"tr": "Eğ-Dengele",
+"rules_en": "A circle drifts around the board. Tilt the phone to roll the ball and keep it inside for ten seconds. Points are the share of time the ball stayed in. The circle moves faster and shrinks each round.",
+"rules_tr": "Bir çember tahtada dolaşır. Telefonu eğerek topu yuvarla ve on saniye boyunca çemberin içinde tut. Puan, topun içeride kaldığı sürenin oranıdır. Çember her turda hızlanır ve küçülür."
+},
+{
+"id": "vibrationCount",
+"kind": "rhythm",
+"en": "Buzz Count",
+"tr": "Titreşim Say",
+"rules_en": "Hold the phone. It buzzes a few times, some close together; there is no sound and nothing on screen. How many buzzes were there? Exactly right is full marks; each buzz off costs a third.",
+"rules_tr": "Telefonu tut. Birkaç kez titrer, bazıları art arda; ses yok, ekranda da bir şey yok. Kaç kez titredi? Tam bilirsen tam puan; her fark üçte birini götürür."
+},
+{
+"id": "blow",
+"kind": "rhythm",
+"en": "Blow!",
+"tr": "Üfle!",
+"rules_en": "Blow into the microphone and the balloon grows. Stop at the dashed line: the closer, the more points. Blow too much and it pops for nothing. Uses the microphone; you can skip it.",
+"rules_tr": "Mikrofona üfledikçe balon büyür. Kesikli çizgide dur: ne kadar yakınsa o kadar puan. Fazla üflersen patlar ve puan alamazsın. Mikrofonu kullanır; istersen atlayabilirsin."
+},
+{
+"id": "voiceHold",
+"kind": "rhythm",
+"en": "Voice Hold",
+"tr": "Sesle Tut",
+"rules_en": "Hum or say aaa. Louder moves the marker up, softer moves it down. Keep it inside the band as it drifts for ten seconds. Uses the microphone; you can skip it.",
+"rules_tr": "Mırıldan ya da \"aaa\" de. Yüksek ses çizgiyi yukarı, alçak ses aşağı götürür. Kayan bandın içinde on saniye kal. Mikrofonu kullanır; istersen atlayabilirsin."
+},
+{
+"id": "keepTheBeat",
+"kind": "rhythm",
+"en": "Keep the Beat",
+"tr": "Ritmi Tut",
+"rules_en": "A metronome plays 8 beats and stops. Tap 8 more times at the same tempo. Points depend on how close each tap is to where the beat would have been.",
+"rules_tr": "Metronom 8 vuruş çalar ve durur. Aynı tempoda 8 kez daha dokun. Puan, her dokunuşun vuruşun olacağı ana ne kadar yakın olduğuna bağlıdır."
+},
+{
+"id": "pitchCheck",
+"kind": "rhythm",
+"en": "Pitch Check",
+"tr": "Ses Perdesi",
+"rules_en": "You hear two notes in a row. Is the second higher or lower? The gap shrinks every round, down to a tenth of a semitone.",
+"rules_tr": "Art arda iki nota duyarsın. İkincisi daha ince mi, daha kalın mı? Fark her turda küçülür, yarım tonun onda birine kadar."
+},
+{
+"id": "guessBPM",
+"kind": "rhythm",
+"en": "Guess the BPM",
+"tr": "Tempoyu Bil",
+"rules_en": "A metronome plays. Guess its tempo in beats per minute. 60 BPM is one beat a second. Off by 25 BPM or more scores nothing.",
+"rules_tr": "Bir metronom çalar. Temposunu dakikadaki vuruş (BPM) olarak tahmin et. 60 BPM saniyede bir vuruştur. 25 BPM veya daha fazla sapma puan getirmez."
+},
+{
+"id": "echoRhythm",
+"kind": "rhythm",
+"en": "Echo Rhythm",
+"tr": "Ritim Yankısı",
+"rules_en": "A short, uneven rhythm plays. Then tap it back; your first tap starts the clock. Points depend on how well the gaps between your taps match. The rhythm grows longer and faster.",
+"rules_tr": "Kısa, düzensiz bir ritim çalar. Sonra onu dokunarak tekrar et; ilk dokunuşun saati başlatır. Puan, dokunuşların arasındaki boşlukların ne kadar tuttuğuna bağlıdır. Ritim uzar ve hızlanır."
+},
+{
+"id": "beepCount",
+"kind": "rhythm",
+"en": "Beep Count",
+"tr": "Bip Sayacı",
+"rules_en": "A run of beeps plays: some spaced out, some back to back. Nothing flashes on screen; trust your ears. Type how many there were. From the third round low beeps join in and you count only the high ones.",
+"rules_tr": "Bir dizi bip çalar: kimi aralıklı, kimi art arda. Ekranda hiçbir şey yanmaz; kulağına güven. Kaç tane olduğunu yaz. Üçüncü turdan itibaren kalın bipler de karışır ve yalnız inceleri sayarsın."
+},
+{
+"id": "copyTune",
+"kind": "rhythm",
+"en": "Copy the Tune",
+"tr": "Ezgiyi Tekrarla",
+"rules_en": "A short tune plays on the coloured keys and they light up. Then play the same notes in the same order. Each note in the right place scores. In the last rounds the keys do not light: trust your ears.",
+"rules_tr": "Renkli tuşlarda kısa bir ezgi çalar ve tuşlar yanar. Sonra aynı notaları aynı sırayla çal. Doğru yerdeki her nota puan getirir. Son turlarda tuşlar yanmaz: kulağına güven."
+},
+{
+"id": "tuneIt",
+"kind": "rhythm",
+"en": "Tune It",
+"tr": "Akort Et",
+"rules_en": "A target tone plays. While you slide, you hear your own tone; bring it to the same pitch and press This one. There is no hint on screen, only your ears. Later rounds give fewer replays of the target.",
+"rules_tr": "Bir hedef ton çalar. Kaydırırken kendi tonunu duyarsın; onu aynı perdeye getir ve Tamam'a bas. Ekranda ipucu yok, yalnız kulakların. Sonraki turlarda hedefi daha az tekrar dinleyebilirsin."
+},
+{
+"id": "simonSays",
+"kind": "memory",
+"en": "Simon Says",
+"tr": "Simon Der Ki",
+"rules_en": "Coloured pads light up in order with a sound. Press them in the same order. The chain grows each round. The first mistake ends the round.",
+"rules_tr": "Renkli düğmeler sesle birlikte sırayla yanar. Aynı sırayla bas. Zincir her turda uzar. İlk hata turu bitirir."
+},
+{
+"id": "whatHappens",
+"kind": "scenario",
+"en": "What Happens?",
+"tr": "Ne Olur?",
+"rules_en": "An everyday scene is described: ice melts, a balloon cools, a car brakes… Pick which of three endings really happens. Right and fast scores more.",
+"rules_tr": "Gündelik bir sahne anlatılır: buz erir, balon soğur, araba fren yapar… Üç sondan hangisinin gerçekten olduğunu seç. Doğru ve hızlı cevap daha çok puan alır."
+},
+{
+"id": "lostOnMoon",
+"kind": "scenario",
+"en": "Stranded",
+"tr": "Mahsur",
+"rules_en": "You are stranded: on the Moon, in a desert, on a life raft… Each round, pick the most important of four items. On the Moon NASA's expert ranking decides, elsewhere common survival advice. The best is 1000 points, the second best 400.",
+"rules_tr": "Mahsur kaldın: Ay'da, çölde, can salında… Her turda dört eşyadan en önemlisini seç. Ay'da NASA uzmanlarının sıralaması, diğer yerlerde bilinen hayatta kalma önerileri karar verir. En iyisi 1000, ikinci en iyisi 400 puan."
+},
+{
+"id": "causeChain",
+"kind": "scenario",
+"en": "Cause Chain",
+"tr": "Olay Zinciri",
+"rules_en": "The four steps of a story arrive mixed up. Tap them from first to last. Each step in the right place is worth 250 points.",
+"rules_tr": "Bir hikâyenin dört adımı karışık gelir. İlkinden sonuncusuna doğru dokun. Doğru yerdeki her adım 250 puan."
+},
+{
+"id": "codeBreaker",
+"kind": "scenario",
+"en": "Code Breaker",
+"tr": "Şifre Kırıcı",
+"rules_en": "The safe has a secret code of colours. Line up a guess and press Try: each ● is a right colour in the right place, each ○ a right colour in the wrong place (it does not say which!). Fewer tries score more. Later colours can repeat and the code grows.",
+"rules_tr": "Kasanın gizli bir renk şifresi var. Bir tahmin diz ve Dene'ye bas: her ● doğru renk doğru yerde, her ○ doğru renk yanlış yerde demek (hangisi olduğunu söylemez!). Az denemede çözen daha çok puan alır. Sonra renkler tekrar edebilir ve şifre uzar."
+},
+{
+"id": "lightsOut",
+"kind": "scenario",
+"en": "Lights Out",
+"tr": "Işıkları Söndür",
+"rules_en": "Pressing a lamp flips it and its four neighbours. Switch every lamp off. Random pressing will not do: think ahead. Finish within par for full points. The grid grows each round.",
+"rules_tr": "Bir lambaya basmak onu ve dört komşusunu çevirir. Tüm lambaları söndür. Rastgele basmak işe yaramaz: önceden düşün. Hedef hamle sayısında bitirirsen tam puan. Izgara her turda büyür."
+},
+{
+"id": "spotIt",
+"kind": "visual",
+"en": "Spot the Difference",
+"tr": "Farkı Bul",
+"rules_en": "The two boards are almost the same. One box differs. Find it and tap it on either board. Later the change is only the colour or only the shape.",
+"rules_tr": "İki tahta neredeyse aynı. Bir kutu farklı. Bul ve iki tahtadan birinde ona dokun. Sonraki turlarda yalnız renk ya da yalnız şekil değişir."
+},
+{
+"id": "colorMix",
+"kind": "visual",
+"en": "Colour Mix",
+"tr": "Renk Karışımı",
+"rules_en": "Match the target colour with hue, saturation and brightness sliders. Points depend on how different the two colours look. From the third round the target hides after a few seconds.",
+"rules_tr": "Hedef rengi renk tonu, doygunluk ve parlaklık kaydırıcılarıyla tuttur. Puan, iki rengin ne kadar farklı göründüğüne bağlıdır. Üçüncü turdan itibaren hedef birkaç saniye sonra gizlenir."
+},
+{
+"id": "traceLine",
+"kind": "visual",
+"en": "Trace the Line",
+"tr": "Çizgiyi İzle",
+"rules_en": "Press the green dot and, without lifting, draw along the winding line to the red dot. How much of it you cover and how far you drift decide the score. Later the line hides after a few seconds.",
+"rules_tr": "Yeşil noktaya bas ve parmağını kaldırmadan kıvrımlı çizgi boyunca kırmızı noktaya çiz. Çizginin ne kadarını kapladığın ve ne kadar saptığın puanı belirler. Sonra çizgi birkaç saniye sonra gizlenir."
+},
+{
+"id": "motionFlow",
+"kind": "visual",
+"en": "Motion Flow",
+"tr": "Akış",
+"rules_en": "Hundreds of dots jitter at random, but some of them drift the same way. Which way is the flow? Fewer dots drift each round.",
+"rules_tr": "Yüzlerce nokta rastgele titreşir, ama bir kısmı aynı yöne kayar. Akış hangi yönde? Her turda kayan nokta azalır."
+},
+{
+"id": "mirrorPaint",
+"kind": "visual",
+"en": "Mirror Paint",
+"tr": "Ayna Boyama",
+"rules_en": "One half of the grid holds a pattern. Paint its mirror image across the gold line on the other half and press Done. Every missing or extra square costs points. Later the line turns, the grid grows and the pattern hides.",
+"rules_tr": "Izgaranın bir yarısında bir desen var. Altın çizginin öbür yanına ayna görüntüsünü boya ve Bitti'ye bas. Her eksik ya da fazla kare puan kaybettirir. Sonra çizgi döner, ızgara büyür ve desen gizlenir."
+},
+{
+"id": "lightHunt",
+"kind": "reflex",
+"en": "Light Hunt",
+"tr": "Lamba Avı",
+"rules_en": "One lamp lights up; hit it before it goes out. Hitting the wrong lamp costs points. Every round the lamps stay lit for less time, and the last round has six lamps instead of four.",
+"rules_tr": "Bir lamba yanar; sönmeden vur. Yanlış lambaya vurmak puan kaybettirir. Her turda lambalar daha kısa yanar ve son turda dört yerine altı lamba olur."
+},
+{
+"id": "numberHunt",
+"kind": "reflex",
+"en": "Number Hunt",
+"tr": "Sayı Avı",
+"rules_en": "Tap the numbers in order, starting at 1. The grid grows every round; in the third round the numbers move every few steps, and in the last you go from highest to lowest. Wrong taps cost points.",
+"rules_tr": "Sayılara 1'den başlayarak sırayla dokun. Izgara her turda büyür; üçüncü turda sayılar birkaç adımda bir yer değiştirir, sonuncuda büyükten küçüğe gidersin. Yanlış dokunuşlar puan kaybettirir."
+},
+{
+"id": "mazeRun",
+"kind": "reflex",
+"en": "Maze Run",
+"tr": "Labirent",
+"rules_en": "Put your finger on the green start and drag it through the maze to the gold exit. Touch a wall and you go back to the start. Faster runs score more; each crash costs 80. The maze grows each round.",
+"rules_tr": "Parmağını yeşil başlangıca koy ve labirentten altın çıkışa sürükle. Duvara değersen başa dönersin. Hızlı çıkan daha çok puan alır; her çarpma 80 götürür. Labirent her turda büyür."
+},
+{
+"id": "ambush",
+"kind": "reflex",
+"en": "Ambush",
+"tr": "Pusu",
+"rules_en": "Nothing seems to happen, but at any moment a 🎯 pops up and vanishes in under a second: hit it. Sometimes two come back to back. 💀 is a decoy that costs points, and tapping empty ground costs a little.",
+"rules_tr": "Hiçbir şey olmuyor gibi görünür, ama her an bir 🎯 belirip bir saniyeden kısa sürede kaybolur: vur onu. Bazen arka arkaya iki tane gelir. 💀 tuzaktır ve puan kaybettirir; boş yere dokunmak da biraz kaybettirir."
+},
+{
+"id": "stopSignal",
+"kind": "reflex",
+"en": "Stop Signal",
+"tr": "Dur Sinyali",
+"rules_en": "Press the arrow's direction when it appears. Sometimes it turns red a moment later: then press nothing. Red comes later each round, so waiting costs speed and rushing gets you caught. Half the points for fast right presses, half for stopping.",
+"rules_tr": "Ok belirince onun yönüne bas. Bazen bir an sonra kırmızıya döner: o zaman hiçbir şeye basma. Kırmızı her turda daha geç gelir; beklemek yavaşlatır, acele etmek yakalatır. Puanın yarısı hızlı doğru basışlardan, yarısı durabilmekten."
+},
+{
+"id": "trajectory",
+"kind": "prediction",
+"en": "Trajectory",
+"tr": "Yörünge",
+"rules_en": "You see only the start of a throw before the ball disappears behind a curtain. Tap where it will land. The curtain starts earlier each round.",
+"rules_tr": "Top perdenin arkasında kaybolmadan önce atışın yalnız başını görürsün. Düşeceği yere dokun. Perde her turda daha erken başlar."
+},
+{
+"id": "nextInLine",
+"kind": "prediction",
+"en": "Next in Line",
+"tr": "Sıradaki Ne",
+"rules_en": "Work out the rule behind the numbers and pick the next one. The rules get trickier as the rounds go on.",
+"rules_tr": "Sayıların ardındaki kuralı bul ve sıradakini seç. Kurallar turlar ilerledikçe zorlaşır."
+},
+{
+"id": "crossroads",
+"kind": "prediction",
+"en": "Crossroads",
+"tr": "Kavşak",
+"rules_en": "Two cars drive at steady speeds towards the same crossing. You watch for a moment, then fog covers it. Does the red car pass first, the taxi, or do they crash?",
+"rules_tr": "İki araba sabit hızla aynı kavşağa gidiyor. Bir an izlersin, sonra sis kavşağı kaplar. Önce kırmızı araba mı geçer, taksi mi, yoksa çarpışırlar mı?"
+},
+{
+"id": "odds",
+"kind": "prediction",
+"en": "Odds",
+"tr": "Olasılık",
+"rules_en": "Dice, coin flips, cards or birthdays: guess the chance of an event as a percentage. Spot on is 1000 points; 30 points off or more scores nothing.",
+"rules_tr": "Zar, yazı tura, iskambil ya da doğum günü: bir olayın olasılığını yüzde olarak tahmin et. Tam isabet 1000 puan; 30 puan veya daha fazla sapma puan getirmez."
+},
+{
+"id": "billiards",
+"kind": "prediction",
+"en": "Billiards",
+"tr": "Bilardo",
+"rules_en": "The ball rolls without friction and bounces off the cushions at equal angles. See its direction before the lights go out and call the pocket. Later rounds have more bounces.",
+"rules_tr": "Top sürtünmesiz yuvarlanır ve bantlardan eşit açıyla seker. Işıklar sönmeden yönünü gör ve cebi söyle. Sonraki turlarda sekme artar."
+},
+{
+"id": "intercept",
+"kind": "prediction",
+"en": "Intercept",
+"tr": "Önünü Kes",
+"rules_en": "A UFO flies across the sky. You get one shot: a missile flies to where you tap, but it takes time to get there. Aim where the UFO will be. Later it speeds up and weaves.",
+"rules_tr": "Gökyüzünde bir UFO uçuyor. Tek atış hakkın var: füze dokunduğun yere gider ama oraya varması zaman alır. UFO'nun o an olacağı yere nişan al. Sonra hızlanır ve zikzak çizer."
+},
+{
+"id": "chartPredict",
+"kind": "prediction",
+"en": "Chart Predict",
+"tr": "Grafik Tahmini",
+"rules_en": "The chart has a trend and a repeating wave. Guess its value on the dashed line a few steps ahead and tap that height.",
+"rules_tr": "Grafikte bir eğilim ve tekrar eden bir dalga var. Birkaç adım ilerideki kesikli çizgide değerini tahmin et ve o yüksekliğe dokun."
+},
+{
+"id": "bouncePoint",
+"kind": "prediction",
+"en": "Bounce Point",
+"tr": "Sekme Noktası",
+"rules_en": "The ball moves at a steady speed and bounces off the side walls like a mirror. You see the start, then a curtain drops. Tap where it reaches the bottom. Every round has more bounces.",
+"rules_tr": "Top sabit hızla ilerler ve yan duvarlardan ayna gibi seker. Başlangıcı görürsün, sonra perde iner. Alta nerede ulaşacağına dokun. Her turda sekme artar."
+},
+{
+"id": "beltChain",
+"kind": "prediction",
+"en": "Belt Chain",
+"tr": "Kayış Zinciri",
+"rules_en": "The motor turns clockwise. A straight belt turns the next wheel the same way, a crossed belt the other way. Which way does the starred wheel turn? If a loop of belts disagrees with itself, everything jams.",
+"rules_tr": "Motor saat yönünde döner. Düz kayış sonraki tekerleği aynı yöne, çapraz kayış ters yöne çevirir. Yıldızlı tekerlek hangi yöne döner? Kayışlardan biri döngüde çelişirse her şey kilitlenir."
+},
+{
+"id": "laserMirrors",
+"kind": "prediction",
+"en": "Laser Mirrors",
+"tr": "Lazer ve Aynalar",
+"rules_en": "The laser on the left fires to the right. Each mirror turns the beam 90 degrees, by its / or \\ slant. Tap the numbered gate where the beam leaves the grid. The grid grows and the mirrors multiply.",
+"rules_tr": "Soldaki lazer sağa ateş eder. Her ayna ışını / ya da \\ eğimine göre 90 derece çevirir. Işının ızgaradan çıktığı numaralı kapıya dokun. Izgara büyür, aynalar çoğalır."
+},
+{
+"id": "whereWasIt",
+"kind": "memory",
+"en": "Where Was It?",
+"tr": "Neredeydi?",
+"rules_en": "Memorise where the objects sit for a few seconds. Then they vanish and you are asked about one: tap the square it was on.",
+"rules_tr": "Nesnelerin yerini birkaç saniye ezberle. Sonra kaybolurlar ve biri sorulur: durduğu kareye dokun."
+},
+{
+"id": "digitSpan",
+"kind": "memory",
+"en": "Digit Span",
+"tr": "Rakam Dizisi",
+"rules_en": "Digits appear one at a time. When they stop, type them in the same order. The list grows by one digit each round.",
+"rules_tr": "Rakamlar tek tek görünür. Bitince aynı sırayla yaz. Dizi her turda bir rakam uzar."
+},
+{
+"id": "pathMemory",
+"kind": "memory",
+"en": "Path Memory",
+"tr": "Yol Hafızası",
+"rules_en": "A path lights up square by square, diagonals too. Then tap the same squares in the same order. The first wrong square ends the round. The path grows longer and faster.",
+"rules_tr": "Bir yol kare kare yanar, çaprazlar da dahil. Sonra aynı karelere aynı sırayla dokun. İlk yanlış kare turu bitirir. Yol her turda uzar ve hızlanır."
+},
+{
+"id": "shapeMemory",
+"kind": "memory",
+"en": "Shape Memory",
+"tr": "Şekil Hafızası",
+"rules_en": "A drawing between dots shows for a few seconds, then vanishes. Redraw the same lines: tap a dot, then a neighbouring dot. Tapping a line again rubs it out. Extra lines cost points.",
+"rules_tr": "Noktalar arasında bir çizim birkaç saniye görünür, sonra kaybolur. Aynı çizgileri yeniden çiz: bir noktaya, sonra komşu bir noktaya dokun. Bir çizgiye tekrar dokunursan silinir. Fazla çizgi puan kaybettirir."
+},
+{
+"id": "memoryMatch",
+"kind": "memory",
+"en": "Memory Match",
+"tr": "Hafıza Kartları",
+"rules_en": "Sixteen cards, eight pairs. Flip two; if they match they stay up. Find every pair in as few moves as you can before time runs out.",
+"rules_tr": "On altı kart, sekiz çift. İki kart aç; aynıysa açık kalır. Süre bitmeden tüm çiftleri olabildiğince az hamlede bul."
+},
+{
+"id": "nBack",
+"kind": "memory",
+"en": "N-Back",
+"tr": "N-Geri",
+"rules_en": "Letters come one at a time. Press Match! when the letter is the same as the one N steps back. The first round is 1-back, then 2-back, then 3-back. Missed matches and wrong presses cost points.",
+"rules_tr": "Harfler tek tek gelir. Harf N adım öncekiyle aynıysa Eşleşti!'ye bas. İlk tur 1-geri, sonra 2-geri, sonra 3-geri. Kaçırılan eşleşmeler ve yanlış basışlar puan kaybettirir."
+},
+{
+"id": "backwards",
+"kind": "memory",
+"en": "Backwards",
+"tr": "Tersten",
+"rules_en": "Squares light up in turn. Then tap them in REVERSE order: the last one first. A square can light more than once. The first mistake ends the round.",
+"rules_tr": "Kareler sırayla yanar. Sonra onlara TERS sırayla dokun: önce sonuncusu. Bir kare birden çok kez yanabilir. İlk hata turu bitirir."
+},
+{
+"id": "dotFlash",
+"kind": "visual",
+"en": "Dot Flash",
+"tr": "Nokta Şimşeği",
+"rules_en": "Dots appear for less than half a second. There is no time to count, so trust your eye. The closer and faster your answer, the more points.",
+"rules_tr": "Noktalar yarım saniyeden kısa görünür. Saymaya vakit yok, gözüne güven. Cevabın ne kadar yakın ve hızlıysa o kadar çok puan."
+},
+{
+"id": "oddShade",
+"kind": "visual",
+"en": "Odd Shade",
+"tr": "Farklı Ton",
+"rules_en": "One square is a little lighter or darker than the rest. Tap it. Every round the difference shrinks and the grid grows.",
+"rules_tr": "Bir kare diğerlerinden biraz açık ya da koyudur. Ona dokun. Her tur fark azalır, ızgara büyür."
+},
+{
+"id": "eyeball",
+"kind": "visual",
+"en": "Eyeball",
+"tr": "Göz Kararı",
+"rules_en": "No ruler. Tap the middle of a line, the centre of a circle or the missing corner of a rectangle. The closer you are, the more points.",
+"rules_tr": "Cetvel yok. Bir çizginin ortasına, bir çemberin merkezine ya da bir dikdörtgenin eksik köşesine dokun. Ne kadar yakınsan o kadar çok puan."
+},
+{
+"id": "illusionCheck",
+"kind": "visual",
+"en": "Illusion Check",
+"tr": "Göz Yanılması",
+"rules_en": "Famous optical illusions: which one is bigger or longer? Sometimes they really are equal. After you answer, the decoration goes away and the truth shows.",
+"rules_tr": "Ünlü göz yanılmaları: hangisi daha büyük ya da uzun? Bazen gerçekten eşittirler. Cevaplayınca süsler kalkar ve gerçek ortaya çıkar."
+},
+{
+"id": "angleEye",
+"kind": "visual",
+"en": "Angle Eye",
+"tr": "Açı Avcısı",
+"rules_en": "Type the angle between the two arms in degrees. From the third round it shows only for a moment. Within 2° is full marks, 30° off scores nothing.",
+"rules_tr": "İki kol arasındaki açıyı derece olarak yaz. Üçüncü turdan itibaren yalnızca bir an görünür. 2° içinde tam puan, 30° sapma sıfır."
+},
+{
+"id": "higherLower",
+"kind": "prediction",
+"en": "Higher or Lower",
+"tr": "Hangisi Büyük?",
+"rules_en": "Mountains, towers, rivers, countries. Pick the bigger one. The values come from real data and are shown after you answer.",
+"rules_tr": "Dağlar, kuleler, nehirler, ülkeler. Büyük olanı seç. Değerler gerçek verilerden gelir ve cevaptan sonra gösterilir."
+},
+{
+"id": "estimate",
+"kind": "prediction",
+"en": "Ballpark",
+"tr": "Tahmin Et",
+"rules_en": "You don't need to know it. Reason your way to a number. Being off by 2× still scores; off by 10× does not.",
+"rules_tr": "Bilmen gerekmiyor. Mantıkla bir sayıya ulaş. 2 kat yanılmak hâlâ puan getirir; 10 kat yanılmak getirmez."
+},
+{
+"id": "timeline",
+"kind": "prediction",
+"en": "What Year?",
+"tr": "Hangi Yıl?",
+"rules_en": "An event from history appears. Type the year. Exactly right is 1000 points; each year off costs 20.",
+"rules_tr": "Tarihten bir olay çıkar. Yılını yaz. Tam isabet 1000 puan; her yıl sapma 20 puan götürür."
+},
+{
+"id": "mapPin",
+"kind": "prediction",
+"en": "Map Pin",
+"tr": "Haritada Bul",
+"rules_en": "A city or famous place comes up. Tap it on the satellite map and confirm. The fewer kilometres off, the more points.",
+"rules_tr": "Bir şehir ya da ünlü bir yer çıkar. Uydu haritasında yerine dokun ve onayla. Ne kadar az kilometre şaşarsan o kadar çok puan."
+},
+{
+"id": "willItFall",
+"kind": "prediction",
+"en": "Will It Fall?",
+"tr": "Devrilir mi?",
+"rules_en": "Look at the stacked blocks. Will the tower stand or fall? After you answer, real physics shows what happens.",
+"rules_tr": "Üst üste dizilmiş bloklara bak. Kule ayakta kalır mı, devrilir mi? Cevaplayınca gerçek fizik ne olacağını gösterir."
+},
+{
+"id": "fillGlass",
+"kind": "prediction",
+"en": "Fill the Glass",
+"tr": "Bardağı Doldur",
+"rules_en": "Hold to pour. At some point a curtain hides the glass; let go when you think the water reaches the line. Wide parts fill slowly, narrow parts fast.",
+"rules_tr": "Dökmek için basılı tut. Bir noktada perde bardağı gizler; su çizgiye geldi dediğinde bırak. Geniş yerler yavaş, dar yerler hızlı dolar."
+},
+{
+"id": "quickDraw",
+"kind": "reflex",
+"en": "Quick Draw",
+"tr": "Silahşor",
+"rules_en": "Hold your finger ready. The moment the screen turns green, tap. Tapping early is a foul, and so is falling for the yellow bait.",
+"rules_tr": "Parmağını hazır tut. Ekran yeşile döndüğü an dokun. Erken dokunmak fauldür, sarı tuzağa kanmak da."
+},
+{
+"id": "targetTap",
+"kind": "reflex",
+"en": "Target Tap",
+"tr": "Hedef Avı",
+"rules_en": "Ten targets pop up one by one and shrink fast. Tap each before it vanishes. The sooner you hit, the more it is worth.",
+"rules_tr": "On hedef tek tek belirir ve hızla küçülür. Her birini kaybolmadan vur. Ne kadar erken vurursan o kadar değerli."
+},
+{
+"id": "stroopRush",
+"kind": "reflex",
+"en": "Colour Trap",
+"tr": "Renk Tuzağı",
+"rules_en": "Colour names are printed in other colours. Ignore the word and press the ink colour. Ten words, fast and right.",
+"rules_tr": "Renk adları başka renklerle yazılmıştır. Kelimeye değil, yazının rengine bas. On kelime, hızlı ve doğru."
+},
+{
+"id": "perfectTiming",
+"kind": "reflex",
+"en": "Perfect Timing",
+"tr": "Tam Zamanında",
+"rules_en": "The needle spins. Tap to stop it in the middle of the coloured zone. Each round it gets faster and the zone narrower.",
+"rules_tr": "İbre döner. Renkli bölgenin tam ortasında durdurmak için dokun. Her tur hızlanır, bölge daralır."
+},
+{
+"id": "flashGrid",
+"kind": "memory",
+"en": "Flash Grid",
+"tr": "Işıklı Kareler",
+"rules_en": "A few squares light up for a second. Then pick the same squares. Each round adds one more.",
+"rules_tr": "Birkaç kare bir saniyeliğine yanar. Sonra aynı kareleri seç. Her tur bir tane daha eklenir."
+},
+{
+"id": "whatsMissing",
+"kind": "memory",
+"en": "What's Missing?",
+"tr": "Kayıp Eşya",
+"rules_en": "Study twelve objects. Then eleven come back in a new order. Which one went missing?",
+"rules_tr": "On iki nesneyi incele. Sonra on biri yeni bir sırayla geri gelir. Hangisi kayboldu?"
+},
+{
+"id": "chimpTest",
+"kind": "memory",
+"en": "Chimp Test",
+"tr": "Şempanze Testi",
+"rules_en": "Numbers are scattered on the grid. The moment you tap 1 they all hide; tap the rest in order. The first mistake ends the round.",
+"rules_tr": "Sayılar ızgaraya dağılmıştır. 1'e dokunduğun an hepsi gizlenir; gerisine sırayla dokun. İlk hata turu bitirir."
+},
+{
+"id": "crowdMind",
+"kind": "social",
+"en": "Crowd Mind",
+"tr": "Çoğunluk",
+"rules_en": "There is no right answer, only the majority. The most popular pick gets 1000; everyone else scores by how popular their pick was.",
+"rules_tr": "Doğru cevap yok, yalnızca çoğunluk var. En popüler seçim 1000 alır; diğerleri seçimlerinin popülerliği kadar puan alır."
+},
+{
+"id": "beautyContest",
+"kind": "social",
+"en": "Two Thirds",
+"tr": "Üçte İki",
+"rules_en": "Everyone picks a number from 0 to 100. The target is two thirds of the average of all picks. Think about what the others will think.",
+"rules_tr": "Herkes 0 ile 100 arasında bir sayı seçer. Hedef, tüm seçimlerin ortalamasının üçte ikisidir. Diğerlerinin ne düşüneceğini düşün."
+},
+{
+"id": "lowestUnique",
+"kind": "social",
+"en": "Lowest Unique",
+"tr": "En Küçük Tek",
+"rules_en": "Pick a number from 1 to 20. The smallest number only one person picked wins 1000. Any other number nobody shared gets 300.",
+"rules_tr": "1 ile 20 arasında bir sayı seç. Yalnızca bir kişinin seçtiği en küçük sayı 1000 kazanır. Kimseyle çakışmayan diğer sayılar 300 alır."
+},
+{
+"id": "wavelength",
+"kind": "social",
+"en": "Same Wavelength",
+"tr": "Aynı Frekans",
+"rules_en": "A clue sits between two extremes. Place the marker where you think it belongs. The closer you are to the group's middle, the more points.",
+"rules_tr": "Bir ipucu iki uç arasında durur. İşaretçiyi sence ait olduğu yere koy. Grubun ortasına ne kadar yakınsan o kadar çok puan."
+},
+{
+"id": "timeSense",
+"kind": "rhythm",
+"en": "Time Sense",
+"tr": "İç Saat",
+"rules_en": "Press Start, count in your head and press Stop at the target time. There is no counter. Every 0.1 s off costs 50 points.",
+"rules_tr": "Başla'ya bas, içinden say ve hedef sürede Dur'a bas. Sayaç yok. Her 0,1 sn sapma 50 puan götürür."
+},
+{
+"id": "detective",
+"kind": "scenario",
+"en": "Detective",
+"tr": "Dedektif",
+"rules_en": "Witnesses describe the culprit's hat, glasses and coat. Find the one suspect who fits every clue.",
+"rules_tr": "Tanıklar suçlunun şapkasını, gözlüğünü ve montunu anlatır. Tüm ipuçlarına uyan tek şüpheliyi bul."
+},
+{
+"id": "balancePoint",
+"kind": "visual",
+"en": "Balance Point",
+"tr": "Denge Noktası",
+"rules_en": "An odd shape, as if cut from card. Tap the point where it would balance on one fingertip: its centre of mass. One try. The shapes get lumpier every round.",
+"rules_tr": "Kartondan kesilmiş gibi tuhaf bir şekil. Tek parmak ucunda dengede duracağı noktaya, yani ağırlık merkezine dokun. Tek hakkın var. Şekiller her turda daha girintili çıkıntılı olur."
+},
+{
+"id": "racePredict",
+"kind": "prediction",
+"en": "Race in the Fog",
+"tr": "Sisli Yarış",
+"rules_en": "Four racers, four paces: some speed up, some tire. Watch the start; when the fog drops, call who crosses the line first. Right and fast scores most.",
+"rules_tr": "Dört yarışçı, dört farklı tempo: kimi hızlanır, kimi yorulur. Başlangıcı izle; sis inince çizgiyi ilk kimin geçeceğini söyle. Doğru ve hızlı cevap en çok puanı alır."
+},
+{
+"id": "balloonPop",
+"kind": "reflex",
+"en": "Balloon Pop",
+"tr": "Balon Patlat",
+"rules_en": "Balloons and bombs float up. Pop every balloon you can; a bomb costs you two balloons. Each round they rise faster and there are more bombs.",
+"rules_tr": "Balonlar ve bombalar yukarı süzülür. Yakalayabildiğin her balonu patlat; her bomba iki balonunu götürür. Her turda daha hızlı yükselirler ve bomba artar."
+},
+{
+"id": "freeze",
+"kind": "reflex",
+"en": "Freeze!",
+"tr": "Don!",
+"rules_en": "Put your finger on the ring and follow it. When STOP! appears, freeze and keep still until it goes. From the second round DON'T STOP! shows up too: keep following.",
+"rules_tr": "Parmağını halkanın üstüne koy ve onu takip et. DUR! yazısı çıkınca don ve yazı gidene kadar kıpırdama. İkinci turdan itibaren DURMA! da çıkar: o zaman takibe devam et."
+},
+{
+"id": "dodge",
+"kind": "reflex",
+"en": "Dodge",
+"tr": "Kaç Kurtul",
+"rules_en": "Blocks rain down faster and faster. Slide your finger left and right to dodge them. Survive 30 seconds for full points.",
+"rules_tr": "Bloklar giderek hızlanarak yağar. Parmağını sağa sola kaydırıp onlardan kaç. 30 saniye hayatta kalan tam puan alır."
+},
+{
+"id": "slingshot",
+"kind": "prediction",
+"en": "Slingshot",
+"tr": "Sapan",
+"rules_en": "Press anywhere and drag back: the further you pull, the harder it flies the other way. While aiming you see only the start of the path. One shot. Later rounds bring wind, a wall and a shorter guide.",
+"rules_tr": "Herhangi bir yere bas ve geri çek: ne kadar çekersen top ters yöne o kadar sert uçar. Nişan alırken yolun yalnız başını görürsün. Tek atış hakkın var. Sonraki turlarda rüzgâr, duvar ve daha kısa bir kılavuz gelir."
+},
+{
+"id": "mentalRotation",
+"kind": "visual",
+"en": "Mirror or Not",
+"tr": "Ayna mı Değil mi",
+"rules_en": "Is the shape on the right the left one turned around, or its mirror image? Turn it in your head and decide. Fast right answers score more.",
+"rules_tr": "Sağdaki şekil soldakinin döndürülmüş hali mi, yoksa ayna görüntüsü mü? Kafanda çevir ve karar ver. Hızlı ve doğru cevap daha çok puan alır."
+},
+{
+"id": "findTheOne",
+"kind": "visual",
+"en": "Find the One",
+"tr": "Doğruyu Bul",
+"rules_en": "Look for, say, the red T. The grid also has red Ls and blue Ts: neither the colour nor the letter alone is enough. Later the letters turn and a third colour joins.",
+"rules_tr": "Diyelim ki kırmızı T'yi arıyorsun. Izgarada kırmızı L'ler ve mavi T'ler de var: ne renk ne harf tek başına yeter. Sonraki turlarda harfler döner ve üçüncü bir renk gelir."
+},
+{
+"id": "areaHunter",
+"kind": "visual",
+"en": "Area Hunter",
+"tr": "Alan Avcısı",
+"rules_en": "A circle, a square, a triangle and a hexagon. Which has the largest area? The eye overrates pointy shapes. The gap shrinks every round.",
+"rules_tr": "Bir daire, bir kare, bir üçgen ve bir altıgen. Hangisinin alanı en büyük? Göz sivri şekilleri olduğundan büyük görür. Fark her turda küçülür."
+},
+{
+"id": "goNoGo",
+"kind": "reflex",
+"en": "Star or Bomb",
+"tr": "Bombaya Basma",
+"rules_en": "Stars and bombs flash one after another. Tap fast on a star and hold back on a bomb. Every bomb you tap costs you a star.",
+"rules_tr": "Yıldızlar ve bombalar art arda belirir. Yıldıza hızla dokun, bombada kendini tut. Dokunduğun her bomba bir yıldızını götürür."
+},
+{
+"id": "arrowFlanker",
+"kind": "reflex",
+"en": "Arrow Crowd",
+"tr": "Ok Kalabalığı",
+"rules_en": "Five arrows in a row. Which way does the middle one point? The outer arrows often point the other way to throw you off.",
+"rules_tr": "Yan yana beş ok. Ortadaki hangi yönü gösteriyor? Yandaki oklar seni şaşırtmak için çoğu zaman ters yönü gösterir."
+},
+{
+"id": "trackIt",
+"kind": "reflex",
+"en": "Track It",
+"tr": "Takipte Kal",
+"rules_en": "Put your finger on the target and stay on it while it zigzags for ten seconds. Points are the share of time you stayed on.",
+"rules_tr": "Parmağını hedefin üstüne koy ve on saniye boyunca zikzak çizerken üstünde kal. Puan, üstünde kaldığın sürenin oranıdır."
+},
+{
+"id": "pixelReveal",
+"kind": "visual",
+"en": "Pixel Reveal",
+"tr": "Pikselden Bil",
+"rules_en": "The picture starts as a few huge pixels and slowly sharpens. The sooner you name it, the more points. A wrong guess scores nothing, and you get one guess.",
+"rules_tr": "Resim birkaç kocaman pikselle başlar ve yavaş yavaş netleşir. Ne kadar erken bilirsen o kadar puan. Yanlış tahmin puan getirmez ve tek tahmin hakkın var."
+},
+{
+"id": "eyewitness",
+"kind": "scenario",
+"en": "Eyewitness",
+"tr": "Görgü Tanığı",
+"rules_en": "A street scene shows for a few seconds, then fades. The officer asks one question: how many, which one was not there, or where something stood.",
+"rules_tr": "Bir sokak sahnesi birkaç saniye görünür, sonra kaybolur. Polis tek bir soru sorar: kaç tane vardı, hangisi yoktu ya da bir şey neredeydi."
+},
+{
+"id": "minorityWins",
+"kind": "social",
+"en": "Minority Wins",
+"tr": "Azınlık Kazanır",
+"rules_en": "Two options, one secret pick. Everyone on the side fewer people chose gets 1000. A tie gives everyone 500; if the whole table agrees, nobody scores.",
+"rules_tr": "İki seçenek, gizli bir seçim. Daha az kişinin seçtiği taraftaki herkes 1000 alır. Eşitlikte herkese 500; masanın tamamı aynı tarafı seçerse kimse puan almaz."
+},
+{
+"id": "dilemma",
+"kind": "social",
+"en": "Dilemma",
+"tr": "İkilem",
+"rules_en": "A would-you-rather question. Make your own pick, then guess what share of the table picked A. The closer your guess, the more points.",
+"rules_tr": "Bir \"hangisini seçerdin\" sorusu. Önce kendi seçimini yap, sonra masadakilerin yüzde kaçının A'yı seçtiğini tahmin et. Tahminin ne kadar yakınsa o kadar puan."
+},
+{
+"id": "betOnPlayers",
+"kind": "social",
+"en": "Place Your Bets",
+"tr": "Bahisler Açıldı",
+"rules_en": "An estimation question. Type your guess, then bet on who will be closest; it can be you. Your guess is worth up to 500, a winning bet another 500.",
+"rules_tr": "Bir tahmin sorusu. Tahminini yaz, sonra en yakını kimin bileceğine bahse gir; kendin de olabilirsin. Tahminin en fazla 500, tutan bahis 500 daha getirir."
+},
+{
+"id": "pendulumCut",
+"kind": "prediction",
+"en": "Pendulum Cut",
+"tr": "Sarkacı Kes",
+"rules_en": "A ball swings on a rope. Cut it and the ball flies off with the speed it had at that moment. Fastest at the bottom, nearly still at the ends. Land it in the cup. Later the swing speeds up and the wind blows.",
+"rules_tr": "Bir top ipte sallanıyor. İpi kesince top o anki hızıyla fırlar. En hızlı en altta, uçlarda neredeyse durur. Topu bardağa düşür. Sonra sarkaç hızlanır ve rüzgâr eser."
+}
+],
+"packs": {
+"animals": {
+"questions": [
+{
+"id": "a",
+"en": "Is it a mammal?",
+"tr": "Memeli mi?"
+},
+{
+"id": "b",
+"en": "Can it fly?",
+"tr": "Uçabilir mi?"
+},
+{
+"id": "c",
+"en": "Does it spend a lot of time in water?",
+"tr": "Zamanının çoğu suda mı geçer?"
+},
+{
+"id": "d",
+"en": "Is it bigger than a person?",
+"tr": "İnsandan büyük mü?"
+},
+{
+"id": "e",
+"en": "Does it hunt other animals?",
+"tr": "Başka hayvanları avlar mı?"
+},
+{
+"id": "f",
+"en": "Is it kept at home or on a farm?",
+"tr": "Evde ya da çiftlikte beslenir mi?"
+},
+{
+"id": "g",
+"en": "Does it walk on four legs?",
+"tr": "Dört ayak üstünde mi yürür?"
+},
+{
+"id": "h",
+"en": "Does it have stripes or spots?",
+"tr": "Çizgili ya da benekli mi?"
+},
+{
+"id": "i",
+"en": "Does it have horns or tusks?",
+"tr": "Boynuzu ya da fil dişi gibi dişi var mı?"
+},
+{
+"id": "j",
+"en": "Does it lay eggs?",
+"tr": "Yumurtlar mı?"
+},
+{
+"id": "k",
+"en": "Is it smaller than a cat?",
+"tr": "Kediden küçük mü?"
+},
+{
+"id": "l",
+"en": "Can it climb trees?",
+"tr": "Ağaca tırmanabilir mi?"
+}
+],
+"cards": [
+{
+"en": "Lion",
+"tr": "Aslan",
+"yes": "adeg"
+},
+{
+"en": "Tiger",
+"tr": "Kaplan",
+"yes": "adegh"
+},
+{
+"en": "Elephant",
+"tr": "Fil",
+"yes": "adgi"
+},
+{
+"en": "Giraffe",
+"tr": "Zürafa",
+"yes": "adghi"
+},
+{
+"en": "Zebra",
+"tr": "Zebra",
+"yes": "adgh"
+},
+{
+"en": "Monkey",
+"tr": "Maymun",
+"yes": "al"
+},
+{
+"en": "Gorilla",
+"tr": "Goril",
+"yes": "adg"
+},
+{
+"en": "Kangaroo",
+"tr": "Kanguru",
+"yes": "a"
+},
+{
+"en": "Koala",
+"tr": "Koala",
+"yes": "agl"
+},
+{
+"en": "Panda",
+"tr": "Panda",
+"yes": "adgl"
+},
+{
+"en": "Polar bear",
+"tr": "Kutup ayısı",
+"yes": "acdeg"
+},
+{
+"en": "Wolf",
+"tr": "Kurt",
+"yes": "aeg"
+},
+{
+"en": "Fox",
+"tr": "Tilki",
+"yes": "aeg"
+},
+{
+"en": "Rabbit",
+"tr": "Tavşan",
+"yes": "afgk"
+},
+{
+"en": "Hedgehog",
+"tr": "Kirpi",
+"yes": "aegk"
+},
+{
+"en": "Squirrel",
+"tr": "Sincap",
+"yes": "agkl"
+},
+{
+"en": "Mouse",
+"tr": "Fare",
+"yes": "agk"
+},
+{
+"en": "Cat",
+"tr": "Kedi",
+"yes": "aefgl"
+},
+{
+"en": "Dog",
+"tr": "Köpek",
+"yes": "afg"
+},
+{
+"en": "Horse",
+"tr": "At",
+"yes": "adfg"
+},
+{
+"en": "Cow",
+"tr": "İnek",
+"yes": "adfghi"
+},
+{
+"en": "Sheep",
+"tr": "Koyun",
+"yes": "afg"
+},
+{
+"en": "Pig",
+"tr": "Domuz",
+"yes": "afg"
+},
+{
+"en": "Deer",
+"tr": "Geyik",
+"yes": "adgi"
+},
+{
+"en": "Camel",
+"tr": "Deve",
+"yes": "adfg"
+},
+{
+"en": "Bat",
+"tr": "Yarasa",
+"yes": "abek"
+},
+{
+"en": "Eagle",
+"tr": "Kartal",
+"yes": "bej"
+},
+{
+"en": "Owl",
+"tr": "Baykuş",
+"yes": "bej"
+},
+{
+"en": "Parrot",
+"tr": "Papağan",
+"yes": "bfjk"
+},
+{
+"en": "Penguin",
+"tr": "Penguen",
+"yes": "cej"
+},
+{
+"en": "Rooster",
+"tr": "Horoz",
+"yes": "f"
+},
+{
+"en": "Ostrich",
+"tr": "Deve kuşu",
+"yes": "dj"
+},
+{
+"en": "Crocodile",
+"tr": "Timsah",
+"yes": "cdegj"
+},
+{
+"en": "Snake",
+"tr": "Yılan",
+"yes": "ejl"
+},
+{
+"en": "Turtle",
+"tr": "Kaplumbağa",
+"yes": "cgj"
+},
+{
+"en": "Frog",
+"tr": "Kurbağa",
+"yes": "cegjk"
+},
+{
+"en": "Shark",
+"tr": "Köpek balığı",
+"yes": "cde"
+},
+{
+"en": "Dolphin",
+"tr": "Yunus",
+"yes": "acde"
+},
+{
+"en": "Octopus",
+"tr": "Ahtapot",
+"yes": "cej"
+},
+{
+"en": "Butterfly",
+"tr": "Kelebek",
+"yes": "bhjk"
+},
+{
+"en": "Bear",
+"tr": "Ayı",
+"yes": "adegl"
+},
+{
+"en": "Hippo",
+"tr": "Su aygırı",
+"yes": "acdg"
+},
+{
+"en": "Rhino",
+"tr": "Gergedan",
+"yes": "adgi"
+},
+{
+"en": "Donkey",
+"tr": "Eşek",
+"yes": "adfg"
+},
+{
+"en": "Goat",
+"tr": "Keçi",
+"yes": "afgi"
+},
+{
+"en": "Leopard",
+"tr": "Leopar",
+"yes": "adeghl"
+},
+{
+"en": "Sloth",
+"tr": "Tembel hayvan",
+"yes": "agl"
+},
+{
+"en": "Raccoon",
+"tr": "Rakun",
+"yes": "aeghl"
+},
+{
+"en": "Beaver",
+"tr": "Kunduz",
+"yes": "acg"
+},
+{
+"en": "Seal",
+"tr": "Fok",
+"yes": "ace"
+},
+{
+"en": "Whale",
+"tr": "Balina",
+"yes": "acde"
+},
+{
+"en": "Duck",
+"tr": "Ördek",
+"yes": "bcfj"
+},
+{
+"en": "Flamingo",
+"tr": "Flamingo",
+"yes": "bcj"
+},
+{
+"en": "Peacock",
+"tr": "Tavus kuşu",
+"yes": "bfj"
+},
+{
+"en": "Crow",
+"tr": "Karga",
+"yes": "bjk"
+},
+{
+"en": "Chameleon",
+"tr": "Bukalemun",
+"yes": "egjkl"
+},
+{
+"en": "Crab",
+"tr": "Yengeç",
+"yes": "cjk"
+},
+{
+"en": "Jellyfish",
+"tr": "Denizanası",
+"yes": "ce"
+},
+{
+"en": "Bee",
+"tr": "Arı",
+"yes": "bfhjk"
+},
+{
+"en": "Ladybug",
+"tr": "Uğur böceği",
+"yes": "behjk"
+}
+]
+},
+"food": {
+"questions": [
+{
+"id": "a",
+"en": "Is it sweet?",
+"tr": "Tatlı mı?"
+},
+{
+"id": "b",
+"en": "Is it a fruit?",
+"tr": "Meyve mi?"
+},
+{
+"id": "c",
+"en": "Is it a vegetable?",
+"tr": "Sebze mi?"
+},
+{
+"id": "d",
+"en": "Is it usually served hot?",
+"tr": "Genelde sıcak mı yenir ya da içilir?"
+},
+{
+"id": "e",
+"en": "Is it made with flour?",
+"tr": "Unla mı yapılır?"
+},
+{
+"id": "f",
+"en": "Is there meat or fish in it?",
+"tr": "İçinde et ya da balık var mı?"
+},
+{
+"id": "g",
+"en": "Is it yellow or orange?",
+"tr": "Sarı ya da turuncu mu?"
+},
+{
+"id": "h",
+"en": "Is it red?",
+"tr": "Kırmızı mı?"
+},
+{
+"id": "i",
+"en": "Is it round?",
+"tr": "Yuvarlak mı?"
+},
+{
+"id": "j",
+"en": "Is it made from milk, or with cheese or cream?",
+"tr": "Sütten mi yapılır ya da içinde peynir, krema var mı?"
+},
+{
+"id": "k",
+"en": "Does it grow on a tree?",
+"tr": "Ağaçta mı yetişir?"
+},
+{
+"id": "l",
+"en": "Can you drink it or eat it with a spoon?",
+"tr": "İçilir mi ya da kaşıkla mı yenir?"
+},
+{
+"id": "m",
+"en": "Is it fast food?",
+"tr": "Hazır yemek (fast food) sayılır mı?"
+}
+],
+"cards": [
+{
+"en": "Apple",
+"tr": "Elma",
+"yes": "abhik"
+},
+{
+"en": "Banana",
+"tr": "Muz",
+"yes": "abgk"
+},
+{
+"en": "Strawberry",
+"tr": "Çilek",
+"yes": "abh"
+},
+{
+"en": "Watermelon",
+"tr": "Karpuz",
+"yes": "abhi"
+},
+{
+"en": "Grapes",
+"tr": "Üzüm",
+"yes": "abi"
+},
+{
+"en": "Orange",
+"tr": "Portakal",
+"yes": "abgik"
+},
+{
+"en": "Lemon",
+"tr": "Limon",
+"yes": "bgk"
+},
+{
+"en": "Pineapple",
+"tr": "Ananas",
+"yes": "abg"
+},
+{
+"en": "Cherries",
+"tr": "Kiraz",
+"yes": "abhik"
+},
+{
+"en": "Avocado",
+"tr": "Avokado",
+"yes": "bk"
+},
+{
+"en": "Carrot",
+"tr": "Havuç",
+"yes": "cg"
+},
+{
+"en": "Tomato",
+"tr": "Domates",
+"yes": "chi"
+},
+{
+"en": "Corn",
+"tr": "Mısır",
+"yes": "cdg"
+},
+{
+"en": "Broccoli",
+"tr": "Brokoli",
+"yes": "cd"
+},
+{
+"en": "Onion",
+"tr": "Soğan",
+"yes": "ci"
+},
+{
+"en": "Mushroom",
+"tr": "Mantar",
+"yes": "d"
+},
+{
+"en": "Chili pepper",
+"tr": "Acı biber",
+"yes": "ch"
+},
+{
+"en": "Pumpkin",
+"tr": "Bal kabağı",
+"yes": "cdgi"
+},
+{
+"en": "Eggplant",
+"tr": "Patlıcan",
+"yes": "cd"
+},
+{
+"en": "Bread",
+"tr": "Ekmek",
+"yes": "e"
+},
+{
+"en": "Croissant",
+"tr": "Kruvasan",
+"yes": "e"
+},
+{
+"en": "Pizza",
+"tr": "Pizza",
+"yes": "deijm"
+},
+{
+"en": "Burger",
+"tr": "Hamburger",
+"yes": "defim"
+},
+{
+"en": "Hot dog",
+"tr": "Sosisli sandviç",
+"yes": "defm"
+},
+{
+"en": "French fries",
+"tr": "Patates kızartması",
+"yes": "dgm"
+},
+{
+"en": "Spaghetti",
+"tr": "Spagetti",
+"yes": "de"
+},
+{
+"en": "Sushi",
+"tr": "Suşi",
+"yes": "fi"
+},
+{
+"en": "Taco",
+"tr": "Tako",
+"yes": "dfm"
+},
+{
+"en": "Soup",
+"tr": "Çorba",
+"yes": "dl"
+},
+{
+"en": "Cheese",
+"tr": "Peynir",
+"yes": "gj"
+},
+{
+"en": "Egg",
+"tr": "Yumurta",
+"yes": "d"
+},
+{
+"en": "Ice cream",
+"tr": "Dondurma",
+"yes": "ajl"
+},
+{
+"en": "Cake",
+"tr": "Pasta",
+"yes": "aeij"
+},
+{
+"en": "Donut",
+"tr": "Donut",
+"yes": "aei"
+},
+{
+"en": "Cookie",
+"tr": "Kurabiye",
+"yes": "aei"
+},
+{
+"en": "Chocolate",
+"tr": "Çikolata",
+"yes": "aj"
+},
+{
+"en": "Popcorn",
+"tr": "Patlamış mısır",
+"yes": "dm"
+},
+{
+"en": "Honey",
+"tr": "Bal",
+"yes": "agl"
+},
+{
+"en": "Milk",
+"tr": "Süt",
+"yes": "jl"
+},
+{
+"en": "Coffee",
+"tr": "Kahve",
+"yes": "dl"
+},
+{
+"en": "Pear",
+"tr": "Armut",
+"yes": "abk"
+},
+{
+"en": "Kiwi",
+"tr": "Kivi",
+"yes": "abi"
+},
+{
+"en": "Pomegranate",
+"tr": "Nar",
+"yes": "abhik"
+},
+{
+"en": "Coconut",
+"tr": "Hindistan cevizi",
+"yes": "bik"
+},
+{
+"en": "Olives",
+"tr": "Zeytin",
+"yes": "bk"
+},
+{
+"en": "Potato",
+"tr": "Patates",
+"yes": "cd"
+},
+{
+"en": "Cucumber",
+"tr": "Salatalık",
+"yes": "c"
+},
+{
+"en": "Peas",
+"tr": "Bezelye",
+"yes": "cdi"
+},
+{
+"en": "Garlic",
+"tr": "Sarımsak",
+"yes": "c"
+},
+{
+"en": "Rice",
+"tr": "Pilav",
+"yes": "dl"
+},
+{
+"en": "Steak",
+"tr": "Biftek",
+"yes": "df"
+},
+{
+"en": "Roast chicken",
+"tr": "Kızarmış tavuk",
+"yes": "df"
+},
+{
+"en": "Grilled fish",
+"tr": "Izgara balık",
+"yes": "df"
+},
+{
+"en": "Shrimp",
+"tr": "Karides",
+"yes": "f"
+},
+{
+"en": "Pancakes",
+"tr": "Pankek",
+"yes": "adei"
+},
+{
+"en": "Waffle",
+"tr": "Waffle",
+"yes": "ade"
+},
+{
+"en": "Simit (sesame ring)",
+"tr": "Simit",
+"yes": "ei"
+},
+{
+"en": "Yogurt",
+"tr": "Yoğurt",
+"yes": "jl"
+},
+{
+"en": "Lemonade",
+"tr": "Limonata",
+"yes": "agl"
+},
+{
+"en": "Baklava",
+"tr": "Baklava",
+"yes": "ae"
+}
+]
+},
+"home": {
+"questions": [
+{
+"id": "a",
+"en": "Does it need electricity or batteries?",
+"tr": "Elektrikle ya da pille mi çalışır?"
+},
+{
+"id": "b",
+"en": "Does it fit in a pocket?",
+"tr": "Cebe sığar mı?"
+},
+{
+"id": "c",
+"en": "Is it used in the kitchen?",
+"tr": "Mutfakta mı kullanılır?"
+},
+{
+"id": "d",
+"en": "Is it used in the bathroom?",
+"tr": "Banyoda mı kullanılır?"
+},
+{
+"id": "e",
+"en": "Is it furniture?",
+"tr": "Mobilya mı?"
+},
+{
+"id": "f",
+"en": "Is it soft?",
+"tr": "Yumuşak mı?"
+},
+{
+"id": "g",
+"en": "Does it make a noise when you use it?",
+"tr": "Kullanırken ses çıkarır mı?"
+},
+{
+"id": "h",
+"en": "Is it mostly metal?",
+"tr": "Çoğu metal mi?"
+},
+{
+"id": "i",
+"en": "Does it light up?",
+"tr": "Işık verir mi?"
+},
+{
+"id": "j",
+"en": "Is it for cleaning something?",
+"tr": "Bir şeyi temizlemeye mi yarar?"
+},
+{
+"id": "k",
+"en": "Does it get hot?",
+"tr": "Isınır mı?"
+},
+{
+"id": "l",
+"en": "Is it bigger than a backpack?",
+"tr": "Sırt çantasından büyük mü?"
+},
+{
+"id": "m",
+"en": "Can you break it by dropping it?",
+"tr": "Düşünce kırılır mı?"
+}
+],
+"cards": [
+{
+"en": "Sofa",
+"tr": "Koltuk",
+"yes": "efl"
+},
+{
+"en": "Bed",
+"tr": "Yatak",
+"yes": "efl"
+},
+{
+"en": "Chair",
+"tr": "Sandalye",
+"yes": "el"
+},
+{
+"en": "Table",
+"tr": "Masa",
+"yes": "el"
+},
+{
+"en": "Lamp",
+"tr": "Lamba",
+"yes": "aikm"
+},
+{
+"en": "TV",
+"tr": "Televizyon",
+"yes": "agilm"
+},
+{
+"en": "Fridge",
+"tr": "Buzdolabı",
+"yes": "acghl"
+},
+{
+"en": "Washing machine",
+"tr": "Çamaşır makinesi",
+"yes": "adghjl"
+},
+{
+"en": "Vacuum cleaner",
+"tr": "Elektrikli süpürge",
+"yes": "agjl"
+},
+{
+"en": "Iron",
+"tr": "Ütü",
+"yes": "ahk"
+},
+{
+"en": "Hair dryer",
+"tr": "Saç kurutma makinesi",
+"yes": "adgk"
+},
+{
+"en": "Toaster",
+"tr": "Ekmek kızartma makinesi",
+"yes": "acghk"
+},
+{
+"en": "Teapot",
+"tr": "Çaydanlık",
+"yes": "chk"
+},
+{
+"en": "Frying pan",
+"tr": "Tava",
+"yes": "chk"
+},
+{
+"en": "Fork",
+"tr": "Çatal",
+"yes": "bch"
+},
+{
+"en": "Mug",
+"tr": "Kupa bardak",
+"yes": "ckm"
+},
+{
+"en": "Alarm clock",
+"tr": "Çalar saat",
+"yes": "aghm"
+},
+{
+"en": "Mirror",
+"tr": "Ayna",
+"yes": "dm"
+},
+{
+"en": "Candle",
+"tr": "Mum",
+"yes": "ik"
+},
+{
+"en": "Pillow",
+"tr": "Yastık",
+"yes": "f"
+},
+{
+"en": "Towel",
+"tr": "Havlu",
+"yes": "dfj"
+},
+{
+"en": "Toothbrush",
+"tr": "Diş fırçası",
+"yes": "bdj"
+},
+{
+"en": "Soap",
+"tr": "Sabun",
+"yes": "bdj"
+},
+{
+"en": "Comb",
+"tr": "Tarak",
+"yes": "bd"
+},
+{
+"en": "Toilet paper",
+"tr": "Tuvalet kâğıdı",
+"yes": "dfj"
+},
+{
+"en": "Bathtub",
+"tr": "Küvet",
+"yes": "djl"
+},
+{
+"en": "Key",
+"tr": "Anahtar",
+"yes": "bh"
+},
+{
+"en": "Book",
+"tr": "Kitap",
+"yes": ""
+},
+{
+"en": "Pencil",
+"tr": "Kurşun kalem",
+"yes": "b"
+},
+{
+"en": "Scissors",
+"tr": "Makas",
+"yes": "bh"
+},
+{
+"en": "Phone",
+"tr": "Telefon",
+"yes": "abgim"
+},
+{
+"en": "Laptop",
+"tr": "Dizüstü bilgisayar",
+"yes": "agikm"
+},
+{
+"en": "Remote control",
+"tr": "Kumanda",
+"yes": "ab"
+},
+{
+"en": "Headphones",
+"tr": "Kulaklık",
+"yes": "ag"
+},
+{
+"en": "Light bulb",
+"tr": "Ampul",
+"yes": "abikm"
+},
+{
+"en": "Broom",
+"tr": "Süpürge",
+"yes": "jl"
+},
+{
+"en": "Bucket",
+"tr": "Kova",
+"yes": "j"
+},
+{
+"en": "Ladder",
+"tr": "Merdiven",
+"yes": "hl"
+},
+{
+"en": "Hammer",
+"tr": "Çekiç",
+"yes": "gh"
+},
+{
+"en": "House plant",
+"tr": "Saksı bitkisi",
+"yes": "m"
+},
+{
+"en": "Oven",
+"tr": "Fırın",
+"yes": "achikl"
+},
+{
+"en": "Microwave",
+"tr": "Mikrodalga",
+"yes": "acghik"
+},
+{
+"en": "Blender",
+"tr": "Blender",
+"yes": "acgm"
+},
+{
+"en": "Spoon",
+"tr": "Kaşık",
+"yes": "bch"
+},
+{
+"en": "Kitchen knife",
+"tr": "Bıçak",
+"yes": "ch"
+},
+{
+"en": "Plate",
+"tr": "Tabak",
+"yes": "cm"
+},
+{
+"en": "Drinking glass",
+"tr": "Su bardağı",
+"yes": "cm"
+},
+{
+"en": "Vase",
+"tr": "Vazo",
+"yes": "m"
+},
+{
+"en": "Wall clock",
+"tr": "Duvar saati",
+"yes": "agm"
+},
+{
+"en": "Fan",
+"tr": "Vantilatör",
+"yes": "agl"
+},
+{
+"en": "Rug",
+"tr": "Halı",
+"yes": "fl"
+},
+{
+"en": "Curtains",
+"tr": "Perde",
+"yes": "fl"
+},
+{
+"en": "Bookcase",
+"tr": "Kitaplık",
+"yes": "el"
+},
+{
+"en": "Bathroom scale",
+"tr": "Tartı",
+"yes": "dh"
+},
+{
+"en": "Shower",
+"tr": "Duş",
+"yes": "dghk"
+},
+{
+"en": "Toilet",
+"tr": "Klozet",
+"yes": "dglm"
+},
+{
+"en": "Sponge",
+"tr": "Sünger",
+"yes": "bcfj"
+},
+{
+"en": "Flashlight",
+"tr": "El feneri",
+"yes": "abi"
+},
+{
+"en": "Screwdriver",
+"tr": "Tornavida",
+"yes": "bh"
+},
+{
+"en": "Lighter",
+"tr": "Çakmak",
+"yes": "bik"
+}
+]
+},
+"jobs": {
+"questions": [
+{
+"id": "a",
+"en": "Do they wear a uniform or special clothes?",
+"tr": "Üniforma ya da özel kıyafet giyer mi?"
+},
+{
+"id": "b",
+"en": "Do they mostly work outdoors?",
+"tr": "Çoğunlukla açık havada mı çalışır?"
+},
+{
+"id": "c",
+"en": "Do they save lives?",
+"tr": "Hayat kurtarır mı?"
+},
+{
+"id": "d",
+"en": "Do they wear a hat or a helmet?",
+"tr": "Şapka ya da kask takar mı?"
+},
+{
+"id": "e",
+"en": "Do they entertain people?",
+"tr": "İnsanları eğlendirir mi?"
+},
+{
+"id": "f",
+"en": "Do they work with food?",
+"tr": "Yiyecekle mi uğraşır?"
+},
+{
+"id": "g",
+"en": "Do they use hand tools?",
+"tr": "El aletleri kullanır mı?"
+},
+{
+"id": "h",
+"en": "Do they drive, sail or fly something?",
+"tr": "Bir araç kullanır mı?"
+},
+{
+"id": "i",
+"en": "Do they work with animals?",
+"tr": "Hayvanlarla mı çalışır?"
+},
+{
+"id": "j",
+"en": "Is it a dangerous job?",
+"tr": "Tehlikeli bir iş mi?"
+},
+{
+"id": "k",
+"en": "Do they work at sea or by the water?",
+"tr": "Denizde ya da su kenarında mı çalışır?"
+},
+{
+"id": "l",
+"en": "Do they need to go to university?",
+"tr": "Üniversite okumak gerekir mi?"
+},
+{
+"id": "m",
+"en": "Do they work in front of an audience?",
+"tr": "Seyirci önünde mi çalışır?"
+},
+{
+"id": "n",
+"en": "Do they make or build things?",
+"tr": "Bir şey yapar ya da üretir mi?"
+}
+],
+"cards": [
+{
+"en": "Doctor",
+"tr": "Doktor",
+"yes": "acl"
+},
+{
+"en": "Dentist",
+"tr": "Diş hekimi",
+"yes": "agl"
+},
+{
+"en": "Vet",
+"tr": "Veteriner",
+"yes": "acil"
+},
+{
+"en": "Firefighter",
+"tr": "İtfaiyeci",
+"yes": "abcdghj"
+},
+{
+"en": "Police officer",
+"tr": "Polis",
+"yes": "abcdhj"
+},
+{
+"en": "Teacher",
+"tr": "Öğretmen",
+"yes": "l"
+},
+{
+"en": "Chef",
+"tr": "Aşçı",
+"yes": "adfn"
+},
+{
+"en": "Pilot",
+"tr": "Pilot",
+"yes": "adh"
+},
+{
+"en": "Astronaut",
+"tr": "Astronot",
+"yes": "adhjl"
+},
+{
+"en": "Farmer",
+"tr": "Çiftçi",
+"yes": "bdfghi"
+},
+{
+"en": "Painter",
+"tr": "Ressam",
+"yes": "n"
+},
+{
+"en": "Photographer",
+"tr": "Fotoğrafçı",
+"yes": "b"
+},
+{
+"en": "Singer",
+"tr": "Şarkıcı",
+"yes": "em"
+},
+{
+"en": "Ballet dancer",
+"tr": "Balerin",
+"yes": "aem"
+},
+{
+"en": "Clown",
+"tr": "Palyaço",
+"yes": "adem"
+},
+{
+"en": "Magician",
+"tr": "Sihirbaz",
+"yes": "adem"
+},
+{
+"en": "Judge",
+"tr": "Hâkim",
+"yes": "al"
+},
+{
+"en": "Scientist",
+"tr": "Bilim insanı",
+"yes": "al"
+},
+{
+"en": "Hairdresser",
+"tr": "Kuaför",
+"yes": "g"
+},
+{
+"en": "Tailor",
+"tr": "Terzi",
+"yes": "gn"
+},
+{
+"en": "Carpenter",
+"tr": "Marangoz",
+"yes": "gn"
+},
+{
+"en": "Builder",
+"tr": "İnşaat işçisi",
+"yes": "abdgjn"
+},
+{
+"en": "Plumber",
+"tr": "Tesisatçı",
+"yes": "g"
+},
+{
+"en": "Electrician",
+"tr": "Elektrikçi",
+"yes": "dgj"
+},
+{
+"en": "Car mechanic",
+"tr": "Oto tamircisi",
+"yes": "ag"
+},
+{
+"en": "Truck driver",
+"tr": "Kamyon şoförü",
+"yes": "bh"
+},
+{
+"en": "Ship captain",
+"tr": "Kaptan",
+"yes": "abdhk"
+},
+{
+"en": "Fisher",
+"tr": "Balıkçı",
+"yes": "bdfhik"
+},
+{
+"en": "Diver",
+"tr": "Dalgıç",
+"yes": "abjk"
+},
+{
+"en": "Lifeguard",
+"tr": "Cankurtaran",
+"yes": "abck"
+},
+{
+"en": "Soldier",
+"tr": "Asker",
+"yes": "abdj"
+},
+{
+"en": "Detective",
+"tr": "Dedektif",
+"yes": "d"
+},
+{
+"en": "Mail carrier",
+"tr": "Postacı",
+"yes": "abdh"
+},
+{
+"en": "Waiter",
+"tr": "Garson",
+"yes": "af"
+},
+{
+"en": "Programmer",
+"tr": "Yazılımcı",
+"yes": "ln"
+},
+{
+"en": "TV reporter",
+"tr": "Muhabir",
+"yes": "blm"
+},
+{
+"en": "Soccer player",
+"tr": "Futbolcu",
+"yes": "abem"
+},
+{
+"en": "Beekeeper",
+"tr": "Arıcı",
+"yes": "abdfi"
+},
+{
+"en": "Miner",
+"tr": "Madenci",
+"yes": "adgj"
+},
+{
+"en": "DJ",
+"tr": "DJ",
+"yes": "em"
+},
+{
+"en": "Nurse",
+"tr": "Hemşire",
+"yes": "ac"
+},
+{
+"en": "Lawyer",
+"tr": "Avukat",
+"yes": "al"
+},
+{
+"en": "Architect",
+"tr": "Mimar",
+"yes": "ln"
+},
+{
+"en": "Baker",
+"tr": "Fırıncı",
+"yes": "adfn"
+},
+{
+"en": "Butcher",
+"tr": "Kasap",
+"yes": "afg"
+},
+{
+"en": "Florist",
+"tr": "Çiçekçi",
+"yes": "n"
+},
+{
+"en": "Jockey",
+"tr": "Jokey",
+"yes": "abdehi"
+},
+{
+"en": "Gardener",
+"tr": "Bahçıvan",
+"yes": "bg"
+},
+{
+"en": "Shepherd",
+"tr": "Çoban",
+"yes": "bi"
+},
+{
+"en": "Taxi driver",
+"tr": "Taksici",
+"yes": "h"
+},
+{
+"en": "Race car driver",
+"tr": "Yarış pilotu",
+"yes": "abdehjm"
+},
+{
+"en": "Pharmacist",
+"tr": "Eczacı",
+"yes": "acl"
+},
+{
+"en": "Blacksmith",
+"tr": "Demirci",
+"yes": "gjn"
+},
+{
+"en": "Archaeologist",
+"tr": "Arkeolog",
+"yes": "bdgl"
+},
+{
+"en": "Acrobat",
+"tr": "Akrobat",
+"yes": "aejm"
+},
+{
+"en": "Stand-up comedian",
+"tr": "Komedyen",
+"yes": "em"
+},
+{
+"en": "Orchestra conductor",
+"tr": "Orkestra şefi",
+"yes": "aelm"
+},
+{
+"en": "Librarian",
+"tr": "Kütüphaneci",
+"yes": "l"
+},
+{
+"en": "Referee",
+"tr": "Hakem",
+"yes": "abm"
+},
+{
+"en": "Flight attendant",
+"tr": "Kabin görevlisi",
+"yes": "a"
+}
+]
+},
+"vehicles": {
+"questions": [
+{
+"id": "a",
+"en": "Does it have an engine or a motor?",
+"tr": "Motoru var mı?"
+},
+{
+"id": "b",
+"en": "Does it fly?",
+"tr": "Uçar mı?"
+},
+{
+"id": "c",
+"en": "Does it travel on or under water?",
+"tr": "Suda ya da su altında mı gider?"
+},
+{
+"id": "d",
+"en": "Does it run on rails or a cable?",
+"tr": "Rayda ya da kabloda mı gider?"
+},
+{
+"id": "e",
+"en": "Does it have wheels?",
+"tr": "Tekerleği var mı?"
+},
+{
+"id": "f",
+"en": "Can it carry more than ten people?",
+"tr": "Ondan fazla kişi taşıyabilir mi?"
+},
+{
+"id": "g",
+"en": "Does it have a siren?",
+"tr": "Sireni var mı?"
+},
+{
+"id": "h",
+"en": "Is it for carrying or lifting heavy things?",
+"tr": "Ağır yük taşımaya ya da kaldırmaya mı yarar?"
+},
+{
+"id": "i",
+"en": "Is it moved by people or animals?",
+"tr": "İnsan ya da hayvan gücüyle mi hareket eder?"
+},
+{
+"id": "j",
+"en": "Is it made for snow?",
+"tr": "Kar için mi yapılmış?"
+},
+{
+"id": "k",
+"en": "Can a child use it alone?",
+"tr": "Bir çocuk tek başına kullanabilir mi?"
+},
+{
+"id": "l",
+"en": "Do you sit out in the open air?",
+"tr": "Üstü açık mı?"
+},
+{
+"id": "m",
+"en": "Is it very fast?",
+"tr": "Çok hızlı mı?"
+},
+{
+"id": "n",
+"en": "Do you stand on it?",
+"tr": "Üstünde ayakta mı durulur?"
+}
+],
+"cards": [
+{
+"en": "Car",
+"tr": "Araba",
+"yes": "ae"
+},
+{
+"en": "Taxi",
+"tr": "Taksi",
+"yes": "ae"
+},
+{
+"en": "Double-decker bus",
+"tr": "İki katlı otobüs",
+"yes": "aef"
+},
+{
+"en": "Truck",
+"tr": "Kamyon",
+"yes": "aeh"
+},
+{
+"en": "Ambulance",
+"tr": "Ambulans",
+"yes": "aegm"
+},
+{
+"en": "Fire truck",
+"tr": "İtfaiye aracı",
+"yes": "aegh"
+},
+{
+"en": "Police car",
+"tr": "Polis arabası",
+"yes": "aegm"
+},
+{
+"en": "Tractor",
+"tr": "Traktör",
+"yes": "aehl"
+},
+{
+"en": "Motorbike",
+"tr": "Motosiklet",
+"yes": "aelm"
+},
+{
+"en": "Bicycle",
+"tr": "Bisiklet",
+"yes": "eikl"
+},
+{
+"en": "Kick scooter",
+"tr": "Scooter",
+"yes": "eikln"
+},
+{
+"en": "Tram",
+"tr": "Tramvay",
+"yes": "adef"
+},
+{
+"en": "High-speed train",
+"tr": "Hızlı tren",
+"yes": "adefm"
+},
+{
+"en": "Steam train",
+"tr": "Buharlı tren",
+"yes": "adefh"
+},
+{
+"en": "Cable car",
+"tr": "Teleferik",
+"yes": "ad"
+},
+{
+"en": "Airplane",
+"tr": "Uçak",
+"yes": "abefm"
+},
+{
+"en": "Helicopter",
+"tr": "Helikopter",
+"yes": "abm"
+},
+{
+"en": "Hot air balloon",
+"tr": "Sıcak hava balonu",
+"yes": "bl"
+},
+{
+"en": "Rocket",
+"tr": "Roket",
+"yes": "abm"
+},
+{
+"en": "Cruise ship",
+"tr": "Yolcu gemisi",
+"yes": "acf"
+},
+{
+"en": "Sailboat",
+"tr": "Yelkenli",
+"yes": "cl"
+},
+{
+"en": "Rowboat",
+"tr": "Sandal",
+"yes": "cil"
+},
+{
+"en": "Submarine",
+"tr": "Denizaltı",
+"yes": "acf"
+},
+{
+"en": "Jet ski",
+"tr": "Jet ski",
+"yes": "aclm"
+},
+{
+"en": "Horse carriage",
+"tr": "At arabası",
+"yes": "eil"
+},
+{
+"en": "Sleigh",
+"tr": "Kızak",
+"yes": "ijl"
+},
+{
+"en": "Snowmobile",
+"tr": "Kar motosikleti",
+"yes": "ajlm"
+},
+{
+"en": "Skateboard",
+"tr": "Kaykay",
+"yes": "eikln"
+},
+{
+"en": "Roller skates",
+"tr": "Paten",
+"yes": "eikln"
+},
+{
+"en": "Wheelchair",
+"tr": "Tekerlekli sandalye",
+"yes": "eikl"
+},
+{
+"en": "Stroller",
+"tr": "Bebek arabası",
+"yes": "ei"
+},
+{
+"en": "Shopping cart",
+"tr": "Alışveriş arabası",
+"yes": "ehil"
+},
+{
+"en": "Excavator",
+"tr": "Kepçe",
+"yes": "ah"
+},
+{
+"en": "Garbage truck",
+"tr": "Çöp kamyonu",
+"yes": "aeh"
+},
+{
+"en": "Cement mixer",
+"tr": "Beton mikseri",
+"yes": "aeh"
+},
+{
+"en": "Race car",
+"tr": "Yarış arabası",
+"yes": "aelm"
+},
+{
+"en": "Camper van",
+"tr": "Karavan",
+"yes": "ae"
+},
+{
+"en": "Tank",
+"tr": "Tank",
+"yes": "a"
+},
+{
+"en": "Forklift",
+"tr": "Forklift",
+"yes": "aehl"
+},
+{
+"en": "Blimp",
+"tr": "Zeplin",
+"yes": "abf"
+},
+{
+"en": "Fighter jet",
+"tr": "Savaş uçağı",
+"yes": "abem"
+},
+{
+"en": "Crane truck",
+"tr": "Vinç",
+"yes": "ah"
+},
+{
+"en": "Bulldozer",
+"tr": "Buldozer",
+"yes": "ah"
+},
+{
+"en": "Ferry",
+"tr": "Vapur",
+"yes": "acf"
+},
+{
+"en": "Speedboat",
+"tr": "Sürat teknesi",
+"yes": "aclm"
+},
+{
+"en": "Fishing boat",
+"tr": "Balıkçı teknesi",
+"yes": "ac"
+},
+{
+"en": "Kayak",
+"tr": "Kano",
+"yes": "cil"
+},
+{
+"en": "Hang glider",
+"tr": "Yelken kanat",
+"yes": "bl"
+},
+{
+"en": "Parachute",
+"tr": "Paraşüt",
+"yes": "b"
+},
+{
+"en": "Drone",
+"tr": "Drone",
+"yes": "abk"
+},
+{
+"en": "Segway-style scooter",
+"tr": "Denge aracı",
+"yes": "aeln"
+},
+{
+"en": "Tricycle",
+"tr": "Üç tekerlekli bisiklet",
+"yes": "eikl"
+},
+{
+"en": "Unicycle",
+"tr": "Tek tekerlekli bisiklet",
+"yes": "eil"
+},
+{
+"en": "Moped",
+"tr": "Mobilet",
+"yes": "ael"
+},
+{
+"en": "Subway train",
+"tr": "Metro",
+"yes": "adef"
+},
+{
+"en": "Convertible",
+"tr": "Üstü açık araba",
+"yes": "aelm"
+},
+{
+"en": "Gondola",
+"tr": "Gondol",
+"yes": "ciln"
+},
+{
+"en": "Snowplow",
+"tr": "Kar küreme aracı",
+"yes": "aehj"
+},
+{
+"en": "Skis",
+"tr": "Kayak takımı",
+"yes": "ijkln"
+},
+{
+"en": "Chairlift",
+"tr": "Telesiyej",
+"yes": "adjl"
+}
+]
+},
+"sports": {
+"questions": [
+{
+"id": "a",
+"en": "Do you play it with a ball?",
+"tr": "Topla mı oynanır?"
+},
+{
+"id": "b",
+"en": "Is it done in teams?",
+"tr": "Takım hâlinde mi yapılır?"
+},
+{
+"id": "c",
+"en": "Is it usually done outdoors?",
+"tr": "Genelde açık havada mı yapılır?"
+},
+{
+"id": "d",
+"en": "Is there water involved?",
+"tr": "İşin içinde su var mı?"
+},
+{
+"id": "e",
+"en": "Is it done on ice or snow?",
+"tr": "Buzda ya da karda mı yapılır?"
+},
+{
+"id": "f",
+"en": "Is it a sport?",
+"tr": "Spor mu?"
+},
+{
+"id": "g",
+"en": "Do you aim at something?",
+"tr": "Bir hedefe nişan alınır mı?"
+},
+{
+"id": "h",
+"en": "Do you make something with your hands?",
+"tr": "Elinle bir şey ortaya çıkarır mısın?"
+},
+{
+"id": "i",
+"en": "Is there music?",
+"tr": "Müzikle mi ilgili?"
+},
+{
+"id": "j",
+"en": "Do you do it sitting down?",
+"tr": "Oturarak mı yapılır?"
+},
+{
+"id": "k",
+"en": "Do you need an opponent?",
+"tr": "Rakip gerekir mi?"
+},
+{
+"id": "l",
+"en": "Do you hold a stick, racket or tool?",
+"tr": "Elinde sopa, raket ya da bir alet tutar mısın?"
+},
+{
+"id": "m",
+"en": "Do you move around a lot?",
+"tr": "Çok hareket eder misin?"
+}
+],
+"cards": [
+{
+"en": "Soccer",
+"tr": "Futbol",
+"yes": "abcfgkm"
+},
+{
+"en": "Basketball",
+"tr": "Basketbol",
+"yes": "abfgkm"
+},
+{
+"en": "Volleyball",
+"tr": "Voleybol",
+"yes": "abfkm"
+},
+{
+"en": "Tennis",
+"tr": "Tenis",
+"yes": "acfklm"
+},
+{
+"en": "Table tennis",
+"tr": "Masa tenisi",
+"yes": "afklm"
+},
+{
+"en": "Golf",
+"tr": "Golf",
+"yes": "acfgl"
+},
+{
+"en": "Bowling",
+"tr": "Bovling",
+"yes": "afg"
+},
+{
+"en": "Boxing",
+"tr": "Boks",
+"yes": "fgkm"
+},
+{
+"en": "Karate",
+"tr": "Karate",
+"yes": "fkm"
+},
+{
+"en": "Fencing",
+"tr": "Eskrim",
+"yes": "fgklm"
+},
+{
+"en": "Archery",
+"tr": "Okçuluk",
+"yes": "cfgl"
+},
+{
+"en": "Swimming",
+"tr": "Yüzme",
+"yes": "dfm"
+},
+{
+"en": "Surfing",
+"tr": "Sörf",
+"yes": "cdfm"
+},
+{
+"en": "Skiing",
+"tr": "Kayak",
+"yes": "ceflm"
+},
+{
+"en": "Ice skating",
+"tr": "Buz pateni",
+"yes": "efim"
+},
+{
+"en": "Ice hockey",
+"tr": "Buz hokeyi",
+"yes": "befgklm"
+},
+{
+"en": "Weightlifting",
+"tr": "Halter",
+"yes": "fl"
+},
+{
+"en": "Running",
+"tr": "Koşu",
+"yes": "cfm"
+},
+{
+"en": "Cycling",
+"tr": "Bisiklet sürme",
+"yes": "cfjm"
+},
+{
+"en": "Horse riding",
+"tr": "Binicilik",
+"yes": "cfj"
+},
+{
+"en": "Rock climbing",
+"tr": "Kaya tırmanışı",
+"yes": "cfm"
+},
+{
+"en": "Skateboarding",
+"tr": "Kaykay sürme",
+"yes": "cfm"
+},
+{
+"en": "Yoga",
+"tr": "Yoga",
+"yes": "f"
+},
+{
+"en": "Darts",
+"tr": "Dart",
+"yes": "gkl"
+},
+{
+"en": "Billiards",
+"tr": "Bilardo",
+"yes": "agkl"
+},
+{
+"en": "Chess",
+"tr": "Satranç",
+"yes": "jk"
+},
+{
+"en": "Painting",
+"tr": "Resim yapma",
+"yes": "hl"
+},
+{
+"en": "Photography",
+"tr": "Fotoğrafçılık",
+"yes": "cgl"
+},
+{
+"en": "Reading",
+"tr": "Kitap okuma",
+"yes": "j"
+},
+{
+"en": "Cooking",
+"tr": "Yemek yapma",
+"yes": "hl"
+},
+{
+"en": "Gardening",
+"tr": "Bahçıvanlık",
+"yes": "cdhl"
+},
+{
+"en": "Fishing",
+"tr": "Balık tutma",
+"yes": "cdjl"
+},
+{
+"en": "Camping",
+"tr": "Kamp yapma",
+"yes": "c"
+},
+{
+"en": "Playing guitar",
+"tr": "Gitar çalma",
+"yes": "ij"
+},
+{
+"en": "Playing piano",
+"tr": "Piyano çalma",
+"yes": "ij"
+},
+{
+"en": "Dancing",
+"tr": "Dans etme",
+"yes": "im"
+},
+{
+"en": "Video games",
+"tr": "Video oyunu",
+"yes": "gjkl"
+},
+{
+"en": "Knitting",
+"tr": "Örgü örme",
+"yes": "hjl"
+},
+{
+"en": "Pottery",
+"tr": "Çömlekçilik",
+"yes": "dhj"
+},
+{
+"en": "Flying a kite",
+"tr": "Uçurtma uçurma",
+"yes": "cm"
+},
+{
+"en": "Baseball",
+"tr": "Beyzbol",
+"yes": "abcfgklm"
+},
+{
+"en": "Rugby",
+"tr": "Ragbi",
+"yes": "abcfkm"
+},
+{
+"en": "Handball",
+"tr": "Hentbol",
+"yes": "abfgkm"
+},
+{
+"en": "Badminton",
+"tr": "Badminton",
+"yes": "fklm"
+},
+{
+"en": "Water polo",
+"tr": "Su topu",
+"yes": "abdfgkm"
+},
+{
+"en": "Rowing",
+"tr": "Kürek",
+"yes": "bcdfjlm"
+},
+{
+"en": "Sailing",
+"tr": "Yelken",
+"yes": "cdfj"
+},
+{
+"en": "Snowboarding",
+"tr": "Snowboard",
+"yes": "cefm"
+},
+{
+"en": "Curling",
+"tr": "Körling",
+"yes": "befgkl"
+},
+{
+"en": "Sumo wrestling",
+"tr": "Sumo",
+"yes": "fkm"
+},
+{
+"en": "Rhythmic gymnastics",
+"tr": "Ritmik jimnastik",
+"yes": "fim"
+},
+{
+"en": "Hiking",
+"tr": "Doğa yürüyüşü",
+"yes": "cm"
+},
+{
+"en": "Origami",
+"tr": "Origami",
+"yes": "hj"
+},
+{
+"en": "Playing drums",
+"tr": "Davul çalma",
+"yes": "ijl"
+},
+{
+"en": "Singing",
+"tr": "Şarkı söyleme",
+"yes": "i"
+},
+{
+"en": "Sewing",
+"tr": "Dikiş dikme",
+"yes": "hjl"
+},
+{
+"en": "Skydiving",
+"tr": "Serbest paraşüt",
+"yes": "cf"
+},
+{
+"en": "Playing cards",
+"tr": "Kart oynama",
+"yes": "jk"
+},
+{
+"en": "Tug of war",
+"tr": "Halat çekme",
+"yes": "bckm"
+},
+{
+"en": "Sculpting",
+"tr": "Heykel yapma",
+"yes": "hl"
+}
+]
+},
+"places": {
+"questions": [
+{
+"id": "a",
+"en": "Is it made by nature?",
+"tr": "Doğal bir yer mi?"
+},
+{
+"id": "b",
+"en": "Are you inside a building there?",
+"tr": "Kapalı bir bina mı?"
+},
+{
+"id": "c",
+"en": "Is there a lot of water?",
+"tr": "Çok su var mı?"
+},
+{
+"id": "d",
+"en": "Do people sleep there?",
+"tr": "İnsanlar orada uyur mu?"
+},
+{
+"id": "e",
+"en": "Do you buy a ticket to get in?",
+"tr": "Girmek için bilet alınır mı?"
+},
+{
+"id": "f",
+"en": "Do you go there to have fun?",
+"tr": "Eğlenmek için mi gidilir?"
+},
+{
+"id": "g",
+"en": "Is it about travelling?",
+"tr": "Yolculukla mı ilgili?"
+},
+{
+"id": "h",
+"en": "Are you supposed to be quiet there?",
+"tr": "Sessiz olmak gerekir mi?"
+},
+{
+"id": "i",
+"en": "Would you see animals there?",
+"tr": "Orada hayvan görür müsün?"
+},
+{
+"id": "j",
+"en": "Is it very tall?",
+"tr": "Çok yüksek mi?"
+},
+{
+"id": "k",
+"en": "Do you go there to buy something?",
+"tr": "Bir şey satın almaya mı gidilir?"
+},
+{
+"id": "l",
+"en": "Is there one in most cities?",
+"tr": "Çoğu şehirde bulunur mu?"
+},
+{
+"id": "m",
+"en": "Is it very hot or very cold there?",
+"tr": "Çok sıcak ya da çok soğuk mu?"
+}
+],
+"cards": [
+{
+"en": "Beach",
+"tr": "Plaj",
+"yes": "acf"
+},
+{
+"en": "Forest",
+"tr": "Orman",
+"yes": "ai"
+},
+{
+"en": "Mountain",
+"tr": "Dağ",
+"yes": "aijm"
+},
+{
+"en": "Desert",
+"tr": "Çöl",
+"yes": "aim"
+},
+{
+"en": "Desert island",
+"tr": "Issız ada",
+"yes": "aci"
+},
+{
+"en": "Cave",
+"tr": "Mağara",
+"yes": "ai"
+},
+{
+"en": "Waterfall",
+"tr": "Şelale",
+"yes": "acj"
+},
+{
+"en": "Volcano",
+"tr": "Yanardağ",
+"yes": "ajm"
+},
+{
+"en": "Farm",
+"tr": "Çiftlik",
+"yes": "di"
+},
+{
+"en": "Playground",
+"tr": "Oyun parkı",
+"yes": "fl"
+},
+{
+"en": "Zoo",
+"tr": "Hayvanat bahçesi",
+"yes": "efil"
+},
+{
+"en": "Aquarium",
+"tr": "Akvaryum",
+"yes": "bcefi"
+},
+{
+"en": "School",
+"tr": "Okul",
+"yes": "bhl"
+},
+{
+"en": "Hospital",
+"tr": "Hastane",
+"yes": "bdhl"
+},
+{
+"en": "Library",
+"tr": "Kütüphane",
+"yes": "bhl"
+},
+{
+"en": "Museum",
+"tr": "Müze",
+"yes": "behl"
+},
+{
+"en": "Movie theater",
+"tr": "Sinema",
+"yes": "befhl"
+},
+{
+"en": "Stadium",
+"tr": "Stadyum",
+"yes": "efl"
+},
+{
+"en": "Gym",
+"tr": "Spor salonu",
+"yes": "bl"
+},
+{
+"en": "Swimming pool",
+"tr": "Yüzme havuzu",
+"yes": "cefl"
+},
+{
+"en": "Supermarket",
+"tr": "Süpermarket",
+"yes": "bkl"
+},
+{
+"en": "Restaurant",
+"tr": "Restoran",
+"yes": "bkl"
+},
+{
+"en": "Hotel",
+"tr": "Otel",
+"yes": "bdgl"
+},
+{
+"en": "Airport",
+"tr": "Havalimanı",
+"yes": "begl"
+},
+{
+"en": "Train station",
+"tr": "Tren garı",
+"yes": "egl"
+},
+{
+"en": "Harbor",
+"tr": "Liman",
+"yes": "cg"
+},
+{
+"en": "Gas station",
+"tr": "Benzin istasyonu",
+"yes": "gkl"
+},
+{
+"en": "Bridge",
+"tr": "Köprü",
+"yes": "cgjl"
+},
+{
+"en": "Castle",
+"tr": "Kale",
+"yes": "dej"
+},
+{
+"en": "Pyramid",
+"tr": "Piramit",
+"yes": "ejm"
+},
+{
+"en": "Lighthouse",
+"tr": "Deniz feneri",
+"yes": "cgj"
+},
+{
+"en": "Windmill",
+"tr": "Yel değirmeni",
+"yes": "j"
+},
+{
+"en": "Skyscraper",
+"tr": "Gökdelen",
+"yes": "bjl"
+},
+{
+"en": "Igloo",
+"tr": "İglo",
+"yes": "dm"
+},
+{
+"en": "Circus",
+"tr": "Sirk",
+"yes": "ef"
+},
+{
+"en": "Amusement park",
+"tr": "Lunapark",
+"yes": "efjl"
+},
+{
+"en": "Prison",
+"tr": "Hapishane",
+"yes": "bdl"
+},
+{
+"en": "Factory",
+"tr": "Fabrika",
+"yes": "bl"
+},
+{
+"en": "Space station",
+"tr": "Uzay istasyonu",
+"yes": "dg"
+},
+{
+"en": "Tree house",
+"tr": "Ağaç ev",
+"yes": "fi"
+},
+{
+"en": "Lake",
+"tr": "Göl",
+"yes": "aci"
+},
+{
+"en": "Jungle",
+"tr": "Yağmur ormanı",
+"yes": "aim"
+},
+{
+"en": "North Pole",
+"tr": "Kuzey Kutbu",
+"yes": "acim"
+},
+{
+"en": "Canyon",
+"tr": "Kanyon",
+"yes": "aj"
+},
+{
+"en": "City park",
+"tr": "Park",
+"yes": "fil"
+},
+{
+"en": "Café",
+"tr": "Kafe",
+"yes": "bkl"
+},
+{
+"en": "Bank",
+"tr": "Banka",
+"yes": "bl"
+},
+{
+"en": "Theater",
+"tr": "Tiyatro",
+"yes": "befhl"
+},
+{
+"en": "Mosque",
+"tr": "Cami",
+"yes": "bhjl"
+},
+{
+"en": "Church",
+"tr": "Kilise",
+"yes": "bhl"
+},
+{
+"en": "Cemetery",
+"tr": "Mezarlık",
+"yes": "hl"
+},
+{
+"en": "Street market",
+"tr": "Pazar yeri",
+"yes": "kl"
+},
+{
+"en": "Bus stop",
+"tr": "Otobüs durağı",
+"yes": "gl"
+},
+{
+"en": "Campsite",
+"tr": "Kamp alanı",
+"yes": "dfi"
+},
+{
+"en": "Observatory",
+"tr": "Gözlemevi",
+"yes": "beh"
+},
+{
+"en": "Nightclub",
+"tr": "Gece kulübü",
+"yes": "befl"
+},
+{
+"en": "Tunnel",
+"tr": "Tünel",
+"yes": "g"
+},
+{
+"en": "Ice rink",
+"tr": "Buz pisti",
+"yes": "efm"
+},
+{
+"en": "Shopping mall",
+"tr": "AVM",
+"yes": "bfkl"
+},
+{
+"en": "Turkish bath",
+"tr": "Hamam",
+"yes": "bcem"
+}
+]
+},
+"fantasy": {
+"questions": [
+{
+"id": "a",
+"en": "Does it look like a person?",
+"tr": "İnsana benzer mi?"
+},
+{
+"id": "b",
+"en": "Does it have magic powers?",
+"tr": "Büyülü gücü var mı?"
+},
+{
+"id": "c",
+"en": "Can it fly?",
+"tr": "Uçabilir mi?"
+},
+{
+"id": "d",
+"en": "Is it scary?",
+"tr": "Korkunç mu?"
+},
+{
+"id": "e",
+"en": "Does it carry a weapon?",
+"tr": "Silah taşır mı?"
+},
+{
+"id": "f",
+"en": "Does it wear something on its head?",
+"tr": "Başında bir şey var mı?"
+},
+{
+"id": "g",
+"en": "Did it ever really exist?",
+"tr": "Gerçekten var oldu mu?"
+},
+{
+"id": "h",
+"en": "Is any part of it an animal?",
+"tr": "Bir yeri hayvan mı?"
+},
+{
+"id": "i",
+"en": "Is it dead or undead?",
+"tr": "Ölü ya da yaşayan ölü mü?"
+},
+{
+"id": "j",
+"en": "Is it a giant?",
+"tr": "Dev gibi büyük mü?"
+},
+{
+"id": "k",
+"en": "Does it have a beard?",
+"tr": "Sakalı var mı?"
+},
+{
+"id": "l",
+"en": "Is it linked to cold or snow?",
+"tr": "Soğukla ya da karla mı ilgili?"
+},
+{
+"id": "m",
+"en": "Would it live in a castle?",
+"tr": "Şatoda yaşar mı?"
+}
+],
+"cards": [
+{
+"en": "Dragon",
+"tr": "Ejderha",
+"yes": "bcdhjm"
+},
+{
+"en": "Unicorn",
+"tr": "Tek boynuzlu at",
+"yes": "bh"
+},
+{
+"en": "Mermaid",
+"tr": "Deniz kızı",
+"yes": "abh"
+},
+{
+"en": "Witch",
+"tr": "Cadı",
+"yes": "abcdf"
+},
+{
+"en": "Wizard",
+"tr": "Büyücü",
+"yes": "abfkm"
+},
+{
+"en": "Fairy",
+"tr": "Peri",
+"yes": "abc"
+},
+{
+"en": "Vampire",
+"tr": "Vampir",
+"yes": "abcdim"
+},
+{
+"en": "Werewolf",
+"tr": "Kurt adam",
+"yes": "dh"
+},
+{
+"en": "Zombie",
+"tr": "Zombi",
+"yes": "adi"
+},
+{
+"en": "Ghost",
+"tr": "Hayalet",
+"yes": "cdim"
+},
+{
+"en": "Mummy",
+"tr": "Mumya",
+"yes": "adfgi"
+},
+{
+"en": "Skeleton",
+"tr": "İskelet",
+"yes": "dgi"
+},
+{
+"en": "Robot",
+"tr": "Robot",
+"yes": "g"
+},
+{
+"en": "Alien",
+"tr": "Uzaylı",
+"yes": ""
+},
+{
+"en": "Pirate",
+"tr": "Korsan",
+"yes": "aefgk"
+},
+{
+"en": "Knight",
+"tr": "Şövalye",
+"yes": "aefgm"
+},
+{
+"en": "King",
+"tr": "Kral",
+"yes": "afgkm"
+},
+{
+"en": "Queen",
+"tr": "Kraliçe",
+"yes": "afgm"
+},
+{
+"en": "Ninja",
+"tr": "Ninja",
+"yes": "aefg"
+},
+{
+"en": "Superhero",
+"tr": "Süper kahraman",
+"yes": "abc"
+},
+{
+"en": "Viking",
+"tr": "Viking",
+"yes": "aefgkl"
+},
+{
+"en": "Cowboy",
+"tr": "Kovboy",
+"yes": "afg"
+},
+{
+"en": "Elf",
+"tr": "Elf",
+"yes": "abe"
+},
+{
+"en": "Gnome",
+"tr": "Bahçe cücesi",
+"yes": "abfk"
+},
+{
+"en": "Cyclops",
+"tr": "Tepegöz",
+"yes": "adej"
+},
+{
+"en": "Pegasus",
+"tr": "Pegasus",
+"yes": "ch"
+},
+{
+"en": "Phoenix",
+"tr": "Anka kuşu",
+"yes": "bch"
+},
+{
+"en": "Genie",
+"tr": "Lamba cini",
+"yes": "abcfk"
+},
+{
+"en": "Snowman",
+"tr": "Kardan adam",
+"yes": "fgl"
+},
+{
+"en": "Santa Claus",
+"tr": "Noel Baba",
+"yes": "abcfkl"
+},
+{
+"en": "T. rex",
+"tr": "T. rex",
+"yes": "dghj"
+},
+{
+"en": "Kraken",
+"tr": "Kraken",
+"yes": "dhj"
+},
+{
+"en": "Yeti",
+"tr": "Yeti",
+"yes": "djl"
+},
+{
+"en": "Minotaur",
+"tr": "Minotor",
+"yes": "dehj"
+},
+{
+"en": "Jester",
+"tr": "Soytarı",
+"yes": "afgm"
+},
+{
+"en": "Cave dweller",
+"tr": "Mağara insanı",
+"yes": "aegk"
+},
+{
+"en": "Samurai",
+"tr": "Samuray",
+"yes": "aefg"
+},
+{
+"en": "Gladiator",
+"tr": "Gladyatör",
+"yes": "aefg"
+},
+{
+"en": "Scarecrow",
+"tr": "Korkuluk",
+"yes": "fg"
+},
+{
+"en": "Frog prince",
+"tr": "Kurbağa prens",
+"yes": "bfhm"
+},
+{
+"en": "Troll",
+"tr": "Trol",
+"yes": "adj"
+},
+{
+"en": "Goblin",
+"tr": "Goblin",
+"yes": "ad"
+},
+{
+"en": "Princess",
+"tr": "Prenses",
+"yes": "afgm"
+},
+{
+"en": "Prince",
+"tr": "Prens",
+"yes": "aefgm"
+},
+{
+"en": "Angel",
+"tr": "Melek",
+"yes": "abcf"
+},
+{
+"en": "Devil",
+"tr": "Şeytan",
+"yes": "abde"
+},
+{
+"en": "Medusa",
+"tr": "Medusa",
+"yes": "abdfh"
+},
+{
+"en": "Griffin",
+"tr": "Grifon",
+"yes": "cdh"
+},
+{
+"en": "Hydra",
+"tr": "Hidra",
+"yes": "dhj"
+},
+{
+"en": "Centaur",
+"tr": "Sentor",
+"yes": "aeh"
+},
+{
+"en": "Cerberus",
+"tr": "Kerberos",
+"yes": "dh"
+},
+{
+"en": "Leprechaun",
+"tr": "Leprikon",
+"yes": "abfk"
+},
+{
+"en": "Grim Reaper",
+"tr": "Tırpanlı ölüm",
+"yes": "adefi"
+},
+{
+"en": "Pharaoh",
+"tr": "Firavun",
+"yes": "afg"
+},
+{
+"en": "Bigfoot",
+"tr": "Koca Ayak",
+"yes": "dj"
+},
+{
+"en": "Snow queen",
+"tr": "Kar kraliçesi",
+"yes": "abflm"
+},
+{
+"en": "Gingerbread man",
+"tr": "Kurabiye adam",
+"yes": ""
+},
+{
+"en": "Nutcracker",
+"tr": "Fındıkkıran",
+"yes": "aef"
+},
+{
+"en": "Dwarf warrior",
+"tr": "Cüce savaşçı",
+"yes": "aefk"
+},
+{
+"en": "Giant",
+"tr": "Dev",
+"yes": "ajk"
+}
+]
+},
+"clothes": {
+"questions": [
+{
+"id": "a",
+"en": "Do you wear it on your feet?",
+"tr": "Ayağa mı giyilir?"
+},
+{
+"id": "b",
+"en": "Do you wear it on your head or face?",
+"tr": "Başa ya da yüze mi takılır?"
+},
+{
+"id": "c",
+"en": "Is it for cold weather?",
+"tr": "Soğuk hava için mi?"
+},
+{
+"id": "d",
+"en": "Is it for summer?",
+"tr": "Yazlık mı?"
+},
+{
+"id": "e",
+"en": "Is it mostly metal?",
+"tr": "Çoğu metal mi?"
+},
+{
+"id": "f",
+"en": "Does it cover your chest?",
+"tr": "Göğsünü örter mi?"
+},
+{
+"id": "g",
+"en": "Does it come as a pair?",
+"tr": "Çift hâlinde mi satılır?"
+},
+{
+"id": "h",
+"en": "Would you wear it to a wedding?",
+"tr": "Düğünde takılır ya da giyilir mi?"
+},
+{
+"id": "i",
+"en": "Is it for water or rain?",
+"tr": "Su ya da yağmur için mi?"
+},
+{
+"id": "j",
+"en": "Do you carry things in it?",
+"tr": "İçinde eşya taşınır mı?"
+},
+{
+"id": "k",
+"en": "Is it soft?",
+"tr": "Yumuşak mı?"
+},
+{
+"id": "l",
+"en": "Do you wear it at home?",
+"tr": "Evde giyilir mi?"
+},
+{
+"id": "m",
+"en": "Does it protect you from getting hurt?",
+"tr": "Seni yaralanmaktan korur mu?"
+}
+],
+"cards": [
+{
+"en": "T-shirt",
+"tr": "Tişört",
+"yes": "dfkl"
+},
+{
+"en": "Sweater",
+"tr": "Kazak",
+"yes": "cfkl"
+},
+{
+"en": "Hoodie",
+"tr": "Kapüşonlu üst",
+"yes": "cfkl"
+},
+{
+"en": "Leather jacket",
+"tr": "Deri ceket",
+"yes": "cf"
+},
+{
+"en": "Raincoat",
+"tr": "Yağmurluk",
+"yes": "fi"
+},
+{
+"en": "Dress",
+"tr": "Elbise",
+"yes": "dfhk"
+},
+{
+"en": "Skirt",
+"tr": "Etek",
+"yes": "dk"
+},
+{
+"en": "Jeans",
+"tr": "Kot pantolon",
+"yes": ""
+},
+{
+"en": "Shorts",
+"tr": "Şort",
+"yes": "dkl"
+},
+{
+"en": "Suit",
+"tr": "Takım elbise",
+"yes": "fh"
+},
+{
+"en": "Tie",
+"tr": "Kravat",
+"yes": "h"
+},
+{
+"en": "Bow tie",
+"tr": "Papyon",
+"yes": "h"
+},
+{
+"en": "Scarf",
+"tr": "Atkı",
+"yes": "ck"
+},
+{
+"en": "Gloves",
+"tr": "Eldiven",
+"yes": "cgk"
+},
+{
+"en": "Top hat",
+"tr": "Silindir şapka",
+"yes": "bh"
+},
+{
+"en": "Baseball cap",
+"tr": "Kep",
+"yes": "bd"
+},
+{
+"en": "Beanie",
+"tr": "Bere",
+"yes": "bck"
+},
+{
+"en": "Helmet",
+"tr": "Kask",
+"yes": "bm"
+},
+{
+"en": "Socks",
+"tr": "Çorap",
+"yes": "acgkl"
+},
+{
+"en": "Sneakers",
+"tr": "Spor ayakkabı",
+"yes": "ag"
+},
+{
+"en": "Boots",
+"tr": "Bot",
+"yes": "acg"
+},
+{
+"en": "High heels",
+"tr": "Topuklu ayakkabı",
+"yes": "agh"
+},
+{
+"en": "Sandals",
+"tr": "Sandalet",
+"yes": "adg"
+},
+{
+"en": "Slippers",
+"tr": "Terlik",
+"yes": "agkl"
+},
+{
+"en": "Flippers",
+"tr": "Palet",
+"yes": "adgi"
+},
+{
+"en": "Swimsuit",
+"tr": "Mayo",
+"yes": "dfik"
+},
+{
+"en": "Pajamas",
+"tr": "Pijama",
+"yes": "fkl"
+},
+{
+"en": "Belt",
+"tr": "Kemer",
+"yes": "h"
+},
+{
+"en": "Sunglasses",
+"tr": "Güneş gözlüğü",
+"yes": "bd"
+},
+{
+"en": "Watch",
+"tr": "Kol saati",
+"yes": "eh"
+},
+{
+"en": "Ring",
+"tr": "Yüzük",
+"yes": "eh"
+},
+{
+"en": "Necklace",
+"tr": "Kolye",
+"yes": "eh"
+},
+{
+"en": "Earrings",
+"tr": "Küpe",
+"yes": "begh"
+},
+{
+"en": "Backpack",
+"tr": "Sırt çantası",
+"yes": "j"
+},
+{
+"en": "Handbag",
+"tr": "El çantası",
+"yes": "hj"
+},
+{
+"en": "Suitcase",
+"tr": "Bavul",
+"yes": "j"
+},
+{
+"en": "Umbrella",
+"tr": "Şemsiye",
+"yes": "i"
+},
+{
+"en": "Apron",
+"tr": "Mutfak önlüğü",
+"yes": "fkl"
+},
+{
+"en": "Bathrobe",
+"tr": "Bornoz",
+"yes": "fikl"
+},
+{
+"en": "Life jacket",
+"tr": "Can yeleği",
+"yes": "dfim"
+},
+{
+"en": "Winter coat",
+"tr": "Palto",
+"yes": "cf"
+},
+{
+"en": "Puffer vest",
+"tr": "Yelek",
+"yes": "cfk"
+},
+{
+"en": "Wedding dress",
+"tr": "Gelinlik",
+"yes": "fh"
+},
+{
+"en": "Leggings",
+"tr": "Tayt",
+"yes": "k"
+},
+{
+"en": "Overalls",
+"tr": "Salopet",
+"yes": "fj"
+},
+{
+"en": "Shirt",
+"tr": "Gömlek",
+"yes": "fhk"
+},
+{
+"en": "Tracksuit",
+"tr": "Eşofman",
+"yes": "fkl"
+},
+{
+"en": "Earmuffs",
+"tr": "Kulaklıklı bant",
+"yes": "bck"
+},
+{
+"en": "Straw hat",
+"tr": "Hasır şapka",
+"yes": "bd"
+},
+{
+"en": "Crown",
+"tr": "Taç",
+"yes": "beh"
+},
+{
+"en": "Face mask",
+"tr": "Maske",
+"yes": "bm"
+},
+{
+"en": "Swim goggles",
+"tr": "Yüzücü gözlüğü",
+"yes": "bdim"
+},
+{
+"en": "Bridal veil",
+"tr": "Duvak",
+"yes": "bh"
+},
+{
+"en": "Wallet",
+"tr": "Cüzdan",
+"yes": "j"
+},
+{
+"en": "Rain boots",
+"tr": "Yağmur çizmesi",
+"yes": "agi"
+},
+{
+"en": "Flip-flops",
+"tr": "Parmak arası terlik",
+"yes": "adgl"
+},
+{
+"en": "Knee pads",
+"tr": "Dizlik",
+"yes": "gm"
+},
+{
+"en": "Eyeglasses",
+"tr": "Gözlük",
+"yes": "bl"
+},
+{
+"en": "Kimono",
+"tr": "Kimono",
+"yes": "fhl"
+},
+{
+"en": "Bulletproof vest",
+"tr": "Çelik yelek",
+"yes": "fm"
+}
+]
+},
+"toys": {
+"questions": [
+{
+"id": "a",
+"en": "Is it a musical instrument?",
+"tr": "Müzik aleti mi?"
+},
+{
+"id": "b",
+"en": "Does it have strings?",
+"tr": "Teli ya da ipi var mı?"
+},
+{
+"id": "c",
+"en": "Do you blow into it?",
+"tr": "Üfleyerek mi kullanılır?"
+},
+{
+"id": "d",
+"en": "Do you hit it or shake it?",
+"tr": "Vurarak ya da sallayarak mı kullanılır?"
+},
+{
+"id": "e",
+"en": "Is it used outdoors?",
+"tr": "Dışarıda mı kullanılır?"
+},
+{
+"id": "f",
+"en": "Can you sit or stand on it?",
+"tr": "Üstüne oturulur ya da çıkılır mı?"
+},
+{
+"id": "g",
+"en": "Does it have many pieces?",
+"tr": "Çok parçalı mı?"
+},
+{
+"id": "h",
+"en": "Would you see it at a birthday party?",
+"tr": "Doğum günü partisinde olur mu?"
+},
+{
+"id": "i",
+"en": "Is it round?",
+"tr": "Yuvarlak mı?"
+},
+{
+"id": "j",
+"en": "Does it spin?",
+"tr": "Döner mi?"
+},
+{
+"id": "k",
+"en": "Does it float in the air?",
+"tr": "Havada süzülür mü?"
+},
+{
+"id": "l",
+"en": "Is it mostly made of wood?",
+"tr": "Çoğu ahşap mı?"
+},
+{
+"id": "m",
+"en": "Is it bigger than a backpack?",
+"tr": "Sırt çantasından büyük mü?"
+},
+{
+"id": "n",
+"en": "Is it shaped like an animal?",
+"tr": "Hayvan şeklinde mi?"
+}
+],
+"cards": [
+{
+"en": "Teddy bear",
+"tr": "Oyuncak ayı",
+"yes": "n"
+},
+{
+"en": "Doll",
+"tr": "Oyuncak bebek",
+"yes": ""
+},
+{
+"en": "Yo-yo",
+"tr": "Yoyo",
+"yes": "bij"
+},
+{
+"en": "Spinning top",
+"tr": "Topaç",
+"yes": "ijl"
+},
+{
+"en": "Jigsaw puzzle",
+"tr": "Yapboz",
+"yes": "g"
+},
+{
+"en": "Building blocks",
+"tr": "Oyuncak bloklar",
+"yes": "gl"
+},
+{
+"en": "Toy car",
+"tr": "Oyuncak araba",
+"yes": ""
+},
+{
+"en": "Rocking horse",
+"tr": "Sallanan at",
+"yes": "flmn"
+},
+{
+"en": "Marbles",
+"tr": "Misket",
+"yes": "egi"
+},
+{
+"en": "Dice",
+"tr": "Zar",
+"yes": "d"
+},
+{
+"en": "Playing cards",
+"tr": "İskambil kâğıdı",
+"yes": "g"
+},
+{
+"en": "Balloon",
+"tr": "Balon",
+"yes": "bchik"
+},
+{
+"en": "Swing",
+"tr": "Salıncak",
+"yes": "befm"
+},
+{
+"en": "Slide",
+"tr": "Kaydırak",
+"yes": "efm"
+},
+{
+"en": "Trampoline",
+"tr": "Trambolin",
+"yes": "efim"
+},
+{
+"en": "Jump rope",
+"tr": "Atlama ipi",
+"yes": "bej"
+},
+{
+"en": "Hula hoop",
+"tr": "Hulahop",
+"yes": "eijm"
+},
+{
+"en": "Paper plane",
+"tr": "Kâğıt uçak",
+"yes": "ek"
+},
+{
+"en": "Water gun",
+"tr": "Su tabancası",
+"yes": "e"
+},
+{
+"en": "Rubber duck",
+"tr": "Lastik ördek",
+"yes": "n"
+},
+{
+"en": "Guitar",
+"tr": "Gitar",
+"yes": "ablm"
+},
+{
+"en": "Piano",
+"tr": "Piyano",
+"yes": "ablm"
+},
+{
+"en": "Violin",
+"tr": "Keman",
+"yes": "abl"
+},
+{
+"en": "Drum",
+"tr": "Davul",
+"yes": "adi"
+},
+{
+"en": "Trumpet",
+"tr": "Trompet",
+"yes": "ac"
+},
+{
+"en": "Flute",
+"tr": "Flüt",
+"yes": "ac"
+},
+{
+"en": "Saxophone",
+"tr": "Saksafon",
+"yes": "acm"
+},
+{
+"en": "Accordion",
+"tr": "Akordeon",
+"yes": "a"
+},
+{
+"en": "Harp",
+"tr": "Arp",
+"yes": "ablm"
+},
+{
+"en": "Xylophone",
+"tr": "Ksilofon",
+"yes": "adg"
+},
+{
+"en": "Microphone",
+"tr": "Mikrofon",
+"yes": "h"
+},
+{
+"en": "Tambourine",
+"tr": "Tef",
+"yes": "adi"
+},
+{
+"en": "Maracas",
+"tr": "Marakas",
+"yes": "adg"
+},
+{
+"en": "Disco ball",
+"tr": "Disko topu",
+"yes": "hij"
+},
+{
+"en": "Party hat",
+"tr": "Parti şapkası",
+"yes": "h"
+},
+{
+"en": "Gift box",
+"tr": "Hediye kutusu",
+"yes": "h"
+},
+{
+"en": "Piñata",
+"tr": "Pinyata",
+"yes": "bdhmn"
+},
+{
+"en": "Snow globe",
+"tr": "Kar küresi",
+"yes": "di"
+},
+{
+"en": "Pinwheel",
+"tr": "Rüzgârgülü",
+"yes": "cej"
+},
+{
+"en": "Soap bubbles",
+"tr": "Sabun baloncuğu",
+"yes": "cehik"
+},
+{
+"en": "Kite",
+"tr": "Uçurtma",
+"yes": "bek"
+},
+{
+"en": "Toy robot",
+"tr": "Oyuncak robot",
+"yes": ""
+},
+{
+"en": "Train set",
+"tr": "Oyuncak tren",
+"yes": "g"
+},
+{
+"en": "Seesaw",
+"tr": "Tahterevalli",
+"yes": "efm"
+},
+{
+"en": "Sandbox",
+"tr": "Kum havuzu",
+"yes": "efm"
+},
+{
+"en": "Frisbee",
+"tr": "Frizbi",
+"yes": "eijk"
+},
+{
+"en": "Beach ball",
+"tr": "Plaj topu",
+"yes": "cehi"
+},
+{
+"en": "Birthday candles",
+"tr": "Doğum günü mumu",
+"yes": "cgh"
+},
+{
+"en": "Confetti",
+"tr": "Konfeti",
+"yes": "ghk"
+},
+{
+"en": "Party horn",
+"tr": "Parti düdüğü",
+"yes": "ch"
+},
+{
+"en": "Triangle",
+"tr": "Üçgen zil",
+"yes": "ad"
+},
+{
+"en": "Electric guitar",
+"tr": "Elektro gitar",
+"yes": "abm"
+},
+{
+"en": "Bagpipes",
+"tr": "Gayda",
+"yes": "acm"
+},
+{
+"en": "Harmonica",
+"tr": "Mızıka",
+"yes": "ac"
+},
+{
+"en": "Gong",
+"tr": "Gong",
+"yes": "adim"
+},
+{
+"en": "Drum kit",
+"tr": "Bateri",
+"yes": "adgm"
+},
+{
+"en": "Dominoes",
+"tr": "Domino",
+"yes": "gl"
+},
+{
+"en": "Puppet",
+"tr": "Kukla",
+"yes": "bl"
+},
+{
+"en": "Fidget spinner",
+"tr": "Stres çarkı",
+"yes": "ij"
+},
+{
+"en": "Carousel",
+"tr": "Atlıkarınca",
+"yes": "efjmn"
+}
+]
+},
+"countries": {
+"questions": [
+{
+"id": "a",
+"en": "Is it in Europe?",
+"tr": "Avrupa'da mı?"
+},
+{
+"id": "b",
+"en": "Is it in Asia?",
+"tr": "Asya'da mı?"
+},
+{
+"id": "c",
+"en": "Is it in Africa?",
+"tr": "Afrika'da mı?"
+},
+{
+"id": "d",
+"en": "Is it in the Americas?",
+"tr": "Amerika kıtasında mı?"
+},
+{
+"id": "e",
+"en": "Is there red on its flag?",
+"tr": "Bayrağında kırmızı var mı?"
+},
+{
+"id": "f",
+"en": "Is there a star on its flag?",
+"tr": "Bayrağında yıldız var mı?"
+},
+{
+"id": "g",
+"en": "Do more than 50 million people live there?",
+"tr": "50 milyondan fazla insan mı yaşar?"
+},
+{
+"id": "h",
+"en": "Is it hot there all year round?",
+"tr": "Bütün yıl sıcak mı?"
+},
+{
+"id": "i",
+"en": "Is it on islands?",
+"tr": "Ada ülkesi mi?"
+},
+{
+"id": "j",
+"en": "Is there a cross on its flag?",
+"tr": "Bayrağında haç var mı?"
+},
+{
+"id": "k",
+"en": "Is English an official language there?",
+"tr": "Resmî dillerinden biri İngilizce mi?"
+},
+{
+"id": "l",
+"en": "Is there green on its flag?",
+"tr": "Bayrağında yeşil var mı?"
+},
+{
+"id": "m",
+"en": "Is there blue on its flag?",
+"tr": "Bayrağında mavi var mı?"
+},
+{
+"id": "n",
+"en": "Does it have a king, queen or emperor?",
+"tr": "Kralı, kraliçesi ya da imparatoru var mı?"
+},
+{
+"id": "o",
+"en": "Is it without a sea coast?",
+"tr": "Denize kıyısı yok mu?"
+}
+],
+"cards": [
+{
+"en": "Türkiye",
+"tr": "Türkiye",
+"yes": "abefg"
+},
+{
+"en": "Germany",
+"tr": "Almanya",
+"yes": "aeg"
+},
+{
+"en": "France",
+"tr": "Fransa",
+"yes": "aegm"
+},
+{
+"en": "Italy",
+"tr": "İtalya",
+"yes": "aegl"
+},
+{
+"en": "Spain",
+"tr": "İspanya",
+"yes": "aen"
+},
+{
+"en": "Portugal",
+"tr": "Portekiz",
+"yes": "ael"
+},
+{
+"en": "United Kingdom",
+"tr": "Birleşik Krallık",
+"yes": "aegijkmn"
+},
+{
+"en": "Ireland",
+"tr": "İrlanda",
+"yes": "aikl"
+},
+{
+"en": "Netherlands",
+"tr": "Hollanda",
+"yes": "aemn"
+},
+{
+"en": "Belgium",
+"tr": "Belçika",
+"yes": "aen"
+},
+{
+"en": "Switzerland",
+"tr": "İsviçre",
+"yes": "aejo"
+},
+{
+"en": "Austria",
+"tr": "Avusturya",
+"yes": "aeo"
+},
+{
+"en": "Greece",
+"tr": "Yunanistan",
+"yes": "ajm"
+},
+{
+"en": "Sweden",
+"tr": "İsveç",
+"yes": "ajmn"
+},
+{
+"en": "Norway",
+"tr": "Norveç",
+"yes": "aejmn"
+},
+{
+"en": "Finland",
+"tr": "Finlandiya",
+"yes": "ajm"
+},
+{
+"en": "Denmark",
+"tr": "Danimarka",
+"yes": "aejn"
+},
+{
+"en": "Poland",
+"tr": "Polonya",
+"yes": "ae"
+},
+{
+"en": "Ukraine",
+"tr": "Ukrayna",
+"yes": "am"
+},
+{
+"en": "Russia",
+"tr": "Rusya",
+"yes": "abegm"
+},
+{
+"en": "Hungary",
+"tr": "Macaristan",
+"yes": "aelo"
+},
+{
+"en": "Croatia",
+"tr": "Hırvatistan",
+"yes": "aem"
+},
+{
+"en": "Iceland",
+"tr": "İzlanda",
+"yes": "aeijm"
+},
+{
+"en": "Czechia",
+"tr": "Çekya",
+"yes": "aemo"
+},
+{
+"en": "Japan",
+"tr": "Japonya",
+"yes": "begin"
+},
+{
+"en": "China",
+"tr": "Çin",
+"yes": "befg"
+},
+{
+"en": "South Korea",
+"tr": "Güney Kore",
+"yes": "begm"
+},
+{
+"en": "India",
+"tr": "Hindistan",
+"yes": "bgklm"
+},
+{
+"en": "Pakistan",
+"tr": "Pakistan",
+"yes": "bfgkl"
+},
+{
+"en": "Iran",
+"tr": "İran",
+"yes": "begl"
+},
+{
+"en": "Saudi Arabia",
+"tr": "Suudi Arabistan",
+"yes": "bhln"
+},
+{
+"en": "Indonesia",
+"tr": "Endonezya",
+"yes": "beghi"
+},
+{
+"en": "Thailand",
+"tr": "Tayland",
+"yes": "beghmn"
+},
+{
+"en": "Vietnam",
+"tr": "Vietnam",
+"yes": "befg"
+},
+{
+"en": "Philippines",
+"tr": "Filipinler",
+"yes": "befghikm"
+},
+{
+"en": "Malaysia",
+"tr": "Malezya",
+"yes": "befhmn"
+},
+{
+"en": "Mongolia",
+"tr": "Moğolistan",
+"yes": "bemo"
+},
+{
+"en": "Kazakhstan",
+"tr": "Kazakistan",
+"yes": "bmo"
+},
+{
+"en": "Qatar",
+"tr": "Katar",
+"yes": "bhn"
+},
+{
+"en": "Azerbaijan",
+"tr": "Azerbaycan",
+"yes": "abeflmo"
+},
+{
+"en": "Egypt",
+"tr": "Mısır",
+"yes": "ceg"
+},
+{
+"en": "Morocco",
+"tr": "Fas",
+"yes": "cefln"
+},
+{
+"en": "Algeria",
+"tr": "Cezayir",
+"yes": "cefl"
+},
+{
+"en": "Nigeria",
+"tr": "Nijerya",
+"yes": "cghkl"
+},
+{
+"en": "Kenya",
+"tr": "Kenya",
+"yes": "ceghkl"
+},
+{
+"en": "Ethiopia",
+"tr": "Etiyopya",
+"yes": "cefglmo"
+},
+{
+"en": "South Africa",
+"tr": "Güney Afrika",
+"yes": "cegklm"
+},
+{
+"en": "United States",
+"tr": "ABD",
+"yes": "defgkm"
+},
+{
+"en": "Canada",
+"tr": "Kanada",
+"yes": "dekn"
+},
+{
+"en": "Mexico",
+"tr": "Meksika",
+"yes": "degl"
+},
+{
+"en": "Cuba",
+"tr": "Küba",
+"yes": "defhim"
+},
+{
+"en": "Jamaica",
+"tr": "Jamaika",
+"yes": "dhikln"
+},
+{
+"en": "Brazil",
+"tr": "Brezilya",
+"yes": "dfghlm"
+},
+{
+"en": "Argentina",
+"tr": "Arjantin",
+"yes": "dm"
+},
+{
+"en": "Chile",
+"tr": "Şili",
+"yes": "defm"
+},
+{
+"en": "Colombia",
+"tr": "Kolombiya",
+"yes": "deghm"
+},
+{
+"en": "Peru",
+"tr": "Peru",
+"yes": "de"
+},
+{
+"en": "Venezuela",
+"tr": "Venezuela",
+"yes": "defhm"
+},
+{
+"en": "Australia",
+"tr": "Avustralya",
+"yes": "efjkmn"
+},
+{
+"en": "New Zealand",
+"tr": "Yeni Zelanda",
+"yes": "efijkmn"
+}
+]
+},
+"landmarks": {
+"questions": [
+{
+"id": "a",
+"en": "Is it in Europe?",
+"tr": "Avrupa'da mı?"
+},
+{
+"id": "b",
+"en": "Is it in Asia?",
+"tr": "Asya'da mı?"
+},
+{
+"id": "c",
+"en": "Is it in the Americas?",
+"tr": "Amerika kıtasında mı?"
+},
+{
+"id": "d",
+"en": "Is it in Africa?",
+"tr": "Afrika'da mı?"
+},
+{
+"id": "e",
+"en": "Is it a temple, church or mosque?",
+"tr": "Tapınak, kilise ya da cami mi?"
+},
+{
+"id": "f",
+"en": "Is it more than 1,000 years old?",
+"tr": "Bin yıldan eski mi?"
+},
+{
+"id": "g",
+"en": "Was it made by nature?",
+"tr": "Doğa mı yapmış?"
+},
+{
+"id": "h",
+"en": "Is it taller than 100 meters?",
+"tr": "100 metreden yüksek mi?"
+},
+{
+"id": "i",
+"en": "Is it in Türkiye?",
+"tr": "Türkiye'de mi?"
+},
+{
+"id": "j",
+"en": "Is it on or by the water?",
+"tr": "Suyun üstünde ya da kıyısında mı?"
+},
+{
+"id": "k",
+"en": "Is there a statue?",
+"tr": "Heykel mi?"
+},
+{
+"id": "l",
+"en": "Is it a palace or a castle?",
+"tr": "Saray ya da kale mi?"
+},
+{
+"id": "m",
+"en": "Can you go inside?",
+"tr": "İçine girilir mi?"
+},
+{
+"id": "n",
+"en": "Is it a tomb?",
+"tr": "Mezar mı?"
+},
+{
+"id": "o",
+"en": "Is it in a big city?",
+"tr": "Büyük bir şehirde mi?"
+}
+],
+"cards": [
+{
+"en": "Eiffel Tower",
+"tr": "Eyfel Kulesi",
+"yes": "ahmo"
+},
+{
+"en": "Colosseum",
+"tr": "Kolezyum",
+"yes": "afmo"
+},
+{
+"en": "Leaning Tower of Pisa",
+"tr": "Pisa Kulesi",
+"yes": "am"
+},
+{
+"en": "Big Ben",
+"tr": "Big Ben",
+"yes": "ao"
+},
+{
+"en": "Stonehenge",
+"tr": "Stonehenge",
+"yes": "af"
+},
+{
+"en": "Sagrada Família",
+"tr": "Sagrada Familia",
+"yes": "aehmo"
+},
+{
+"en": "Parthenon",
+"tr": "Parthenon",
+"yes": "aefo"
+},
+{
+"en": "Neuschwanstein",
+"tr": "Neuschwanstein Şatosu",
+"yes": "alm"
+},
+{
+"en": "Notre-Dame",
+"tr": "Notre Dame",
+"yes": "aejmo"
+},
+{
+"en": "Arc de Triomphe",
+"tr": "Zafer Takı",
+"yes": "ao"
+},
+{
+"en": "Saint Basil's Cathedral",
+"tr": "Aziz Vasil Katedrali",
+"yes": "aemo"
+},
+{
+"en": "Tower Bridge",
+"tr": "Tower Köprüsü",
+"yes": "ajmo"
+},
+{
+"en": "Brandenburg Gate",
+"tr": "Brandenburg Kapısı",
+"yes": "ako"
+},
+{
+"en": "Trevi Fountain",
+"tr": "Aşk Çeşmesi",
+"yes": "ajko"
+},
+{
+"en": "Hagia Sophia",
+"tr": "Ayasofya",
+"yes": "aefimo"
+},
+{
+"en": "Blue Mosque",
+"tr": "Sultanahmet Camii",
+"yes": "aeimo"
+},
+{
+"en": "Galata Tower",
+"tr": "Galata Kulesi",
+"yes": "aimo"
+},
+{
+"en": "Maiden's Tower",
+"tr": "Kız Kulesi",
+"yes": "bijmo"
+},
+{
+"en": "Bosphorus Bridge",
+"tr": "Boğaziçi Köprüsü",
+"yes": "abhijo"
+},
+{
+"en": "Pamukkale",
+"tr": "Pamukkale",
+"yes": "bgij"
+},
+{
+"en": "Cappadocia",
+"tr": "Kapadokya",
+"yes": "bgim"
+},
+{
+"en": "Mount Nemrut",
+"tr": "Nemrut Dağı",
+"yes": "bfikn"
+},
+{
+"en": "Library of Celsus",
+"tr": "Efes Celsus Kütüphanesi",
+"yes": "bfin"
+},
+{
+"en": "Sümela Monastery",
+"tr": "Sümela Manastırı",
+"yes": "beim"
+},
+{
+"en": "Dolmabahçe Palace",
+"tr": "Dolmabahçe Sarayı",
+"yes": "aijlmo"
+},
+{
+"en": "Topkapı Palace",
+"tr": "Topkapı Sarayı",
+"yes": "ailmo"
+},
+{
+"en": "Ishak Pasha Palace",
+"tr": "İshak Paşa Sarayı",
+"yes": "bilm"
+},
+{
+"en": "Izmir Clock Tower",
+"tr": "İzmir Saat Kulesi",
+"yes": "bio"
+},
+{
+"en": "Great Wall of China",
+"tr": "Çin Seddi",
+"yes": "bf"
+},
+{
+"en": "Taj Mahal",
+"tr": "Tac Mahal",
+"yes": "bjmn"
+},
+{
+"en": "Angkor Wat",
+"tr": "Angkor Vat",
+"yes": "bem"
+},
+{
+"en": "Petra",
+"tr": "Petra",
+"yes": "bfmn"
+},
+{
+"en": "Mount Fuji",
+"tr": "Fuji Dağı",
+"yes": "bgh"
+},
+{
+"en": "Himeji Castle",
+"tr": "Himeji Kalesi",
+"yes": "blm"
+},
+{
+"en": "Forbidden City",
+"tr": "Yasak Şehir",
+"yes": "blmo"
+},
+{
+"en": "Terracotta Army",
+"tr": "Terracotta Ordusu",
+"yes": "bfkn"
+},
+{
+"en": "Borobudur",
+"tr": "Borobudur",
+"yes": "bef"
+},
+{
+"en": "Potala Palace",
+"tr": "Potala Sarayı",
+"yes": "belhm"
+},
+{
+"en": "Golden Temple",
+"tr": "Altın Tapınak",
+"yes": "bejmo"
+},
+{
+"en": "Great Buddha of Kamakura",
+"tr": "Kamakura Buda Heykeli",
+"yes": "bek"
+},
+{
+"en": "Pyramids of Giza",
+"tr": "Giza Piramitleri",
+"yes": "dfhmn"
+},
+{
+"en": "Great Sphinx",
+"tr": "Büyük Sfenks",
+"yes": "dfk"
+},
+{
+"en": "Abu Simbel",
+"tr": "Abu Simbel",
+"yes": "defjkm"
+},
+{
+"en": "Statue of Liberty",
+"tr": "Özgürlük Heykeli",
+"yes": "cjkmo"
+},
+{
+"en": "Golden Gate Bridge",
+"tr": "Golden Gate Köprüsü",
+"yes": "chjo"
+},
+{
+"en": "White House",
+"tr": "Beyaz Saray",
+"yes": "cmo"
+},
+{
+"en": "Mount Rushmore",
+"tr": "Rushmore Dağı",
+"yes": "ck"
+},
+{
+"en": "Grand Canyon",
+"tr": "Büyük Kanyon",
+"yes": "cgh"
+},
+{
+"en": "Niagara Falls",
+"tr": "Niagara Şelalesi",
+"yes": "cgj"
+},
+{
+"en": "Machu Picchu",
+"tr": "Machu Picchu",
+"yes": "cl"
+},
+{
+"en": "Chichén Itzá",
+"tr": "Chichen Itza",
+"yes": "cef"
+},
+{
+"en": "Easter Island statues",
+"tr": "Moai heykelleri",
+"yes": "cjk"
+},
+{
+"en": "Brooklyn Bridge",
+"tr": "Brooklyn Köprüsü",
+"yes": "cjo"
+},
+{
+"en": "Mont-Saint-Michel",
+"tr": "Mont Saint-Michel",
+"yes": "aejm"
+},
+{
+"en": "Buckingham Palace",
+"tr": "Buckingham Sarayı",
+"yes": "almo"
+},
+{
+"en": "Matterhorn",
+"tr": "Matterhorn",
+"yes": "agh"
+},
+{
+"en": "Mount Everest",
+"tr": "Everest Dağı",
+"yes": "bgh"
+},
+{
+"en": "Victoria Falls",
+"tr": "Victoria Şelalesi",
+"yes": "dghj"
+},
+{
+"en": "Kilimanjaro",
+"tr": "Kilimanjaro",
+"yes": "dgh"
+},
+{
+"en": "Pantheon",
+"tr": "Pantheon",
+"yes": "aefmno"
+}
+]
+},
+"history": {
+"questions": [
+{
+"id": "a",
+"en": "Was it a man?",
+"tr": "Erkek mi?"
+},
+{
+"id": "b",
+"en": "Did they rule a country?",
+"tr": "Bir ülke yönetti mi?"
+},
+{
+"id": "c",
+"en": "Were they a scientist or an inventor?",
+"tr": "Bilim insanı ya da mucit mi?"
+},
+{
+"id": "d",
+"en": "Did they write books or poems?",
+"tr": "Kitap ya da şiir yazdı mı?"
+},
+{
+"id": "e",
+"en": "Were they a fighter or a commander?",
+"tr": "Savaşçı ya da komutan mı?"
+},
+{
+"id": "f",
+"en": "Did they live more than 1,000 years ago?",
+"tr": "Bin yıldan önce mi yaşadı?"
+},
+{
+"id": "g",
+"en": "Were they European?",
+"tr": "Avrupalı mı?"
+},
+{
+"id": "h",
+"en": "Were they from Asia?",
+"tr": "Asyalı mı?"
+},
+{
+"id": "i",
+"en": "Did they have a beard?",
+"tr": "Sakallı mı?"
+},
+{
+"id": "j",
+"en": "Do they wear something on their head in the picture?",
+"tr": "Resimde başında bir şey var mı?"
+},
+{
+"id": "k",
+"en": "Were they a composer?",
+"tr": "Besteci mi?"
+},
+{
+"id": "l",
+"en": "Did they paint, sculpt or build?",
+"tr": "Resim, heykel ya da mimarlıkla mı uğraştı?"
+},
+{
+"id": "m",
+"en": "Are they known for travelling?",
+"tr": "Gezileriyle mi ünlü?"
+},
+{
+"id": "n",
+"en": "Are they known for wise words?",
+"tr": "Bilge sözleriyle mi ünlü?"
+},
+{
+"id": "o",
+"en": "Did they live in the lands of today's Türkiye?",
+"tr": "Bugünkü Türkiye topraklarında mı yaşadı?"
+}
+],
+"cards": [
+{
+"en": "Cleopatra",
+"tr": "Kleopatra",
+"yes": "bfj"
+},
+{
+"en": "Tutankhamun",
+"tr": "Tutankhamun",
+"yes": "abfj"
+},
+{
+"en": "Julius Caesar",
+"tr": "Jül Sezar",
+"yes": "abdefgj"
+},
+{
+"en": "Alexander the Great",
+"tr": "Büyük İskender",
+"yes": "abefgm"
+},
+{
+"en": "Genghis Khan",
+"tr": "Cengiz Han",
+"yes": "abehij"
+},
+{
+"en": "Attila the Hun",
+"tr": "Attila",
+"yes": "abefhij"
+},
+{
+"en": "Napoleon",
+"tr": "Napolyon",
+"yes": "abegj"
+},
+{
+"en": "Mehmed the Conqueror",
+"tr": "Fatih Sultan Mehmet",
+"yes": "abehijo"
+},
+{
+"en": "Suleiman the Magnificent",
+"tr": "Kanuni Sultan Süleyman",
+"yes": "abdehijo"
+},
+{
+"en": "Hürrem Sultan",
+"tr": "Hürrem Sultan",
+"yes": "gjo"
+},
+{
+"en": "Queen Victoria",
+"tr": "Kraliçe Victoria",
+"yes": "bgj"
+},
+{
+"en": "Queen Elizabeth I",
+"tr": "Kraliçe I. Elizabeth",
+"yes": "bgj"
+},
+{
+"en": "Louis XIV",
+"tr": "XIV. Louis",
+"yes": "abg"
+},
+{
+"en": "Henry VIII",
+"tr": "VIII. Henry",
+"yes": "abgij"
+},
+{
+"en": "Marie Antoinette",
+"tr": "Marie Antoinette",
+"yes": "g"
+},
+{
+"en": "Catherine the Great",
+"tr": "Büyük Katerina",
+"yes": "bg"
+},
+{
+"en": "George Washington",
+"tr": "George Washington",
+"yes": "abe"
+},
+{
+"en": "Abraham Lincoln",
+"tr": "Abraham Lincoln",
+"yes": "abij"
+},
+{
+"en": "Joan of Arc",
+"tr": "Jeanne d'Arc",
+"yes": "eg"
+},
+{
+"en": "Saladin",
+"tr": "Selahaddin Eyyubi",
+"yes": "abehij"
+},
+{
+"en": "Qin Shi Huang",
+"tr": "Qin Şi Huang",
+"yes": "abfhij"
+},
+{
+"en": "Spartacus",
+"tr": "Spartaküs",
+"yes": "aefg"
+},
+{
+"en": "Leonidas",
+"tr": "Leonidas",
+"yes": "abefgij"
+},
+{
+"en": "Archimedes",
+"tr": "Arşimet",
+"yes": "acdfgi"
+},
+{
+"en": "Pythagoras",
+"tr": "Pisagor",
+"yes": "acfgin"
+},
+{
+"en": "Galileo",
+"tr": "Galileo",
+"yes": "acdgi"
+},
+{
+"en": "Isaac Newton",
+"tr": "Isaac Newton",
+"yes": "acdg"
+},
+{
+"en": "Charles Darwin",
+"tr": "Charles Darwin",
+"yes": "acdgim"
+},
+{
+"en": "Marie Curie",
+"tr": "Marie Curie",
+"yes": "cg"
+},
+{
+"en": "Avicenna",
+"tr": "İbn-i Sina",
+"yes": "acdhijn"
+},
+{
+"en": "Alexander Graham Bell",
+"tr": "Graham Bell",
+"yes": "acgi"
+},
+{
+"en": "Florence Nightingale",
+"tr": "Florence Nightingale",
+"yes": "dgj"
+},
+{
+"en": "Hezarfen Ahmed Çelebi",
+"tr": "Hezarfen Ahmed Çelebi",
+"yes": "acijo"
+},
+{
+"en": "Mimar Sinan",
+"tr": "Mimar Sinan",
+"yes": "aijlo"
+},
+{
+"en": "Leonardo da Vinci",
+"tr": "Leonardo da Vinci",
+"yes": "acdgijl"
+},
+{
+"en": "Michelangelo",
+"tr": "Michelangelo",
+"yes": "adgil"
+},
+{
+"en": "Vincent van Gogh",
+"tr": "Vincent van Gogh",
+"yes": "agijl"
+},
+{
+"en": "Mozart",
+"tr": "Mozart",
+"yes": "agk"
+},
+{
+"en": "Beethoven",
+"tr": "Beethoven",
+"yes": "agk"
+},
+{
+"en": "Bach",
+"tr": "Bach",
+"yes": "agk"
+},
+{
+"en": "William Shakespeare",
+"tr": "Shakespeare",
+"yes": "adgi"
+},
+{
+"en": "Claude Monet",
+"tr": "Claude Monet",
+"yes": "agijl"
+},
+{
+"en": "Homer",
+"tr": "Homeros",
+"yes": "adfgio"
+},
+{
+"en": "Cervantes",
+"tr": "Cervantes",
+"yes": "adegi"
+},
+{
+"en": "Leo Tolstoy",
+"tr": "Tolstoy",
+"yes": "adgi"
+},
+{
+"en": "H. C. Andersen",
+"tr": "Andersen",
+"yes": "adg"
+},
+{
+"en": "Jane Austen",
+"tr": "Jane Austen",
+"yes": "dgj"
+},
+{
+"en": "Christopher Columbus",
+"tr": "Kristof Kolomb",
+"yes": "agjm"
+},
+{
+"en": "Marco Polo",
+"tr": "Marco Polo",
+"yes": "adgijm"
+},
+{
+"en": "Piri Reis",
+"tr": "Piri Reis",
+"yes": "acdeijmo"
+},
+{
+"en": "Evliya Çelebi",
+"tr": "Evliya Çelebi",
+"yes": "adijmo"
+},
+{
+"en": "Barbarossa Hayreddin",
+"tr": "Barbaros Hayrettin Paşa",
+"yes": "abeijmo"
+},
+{
+"en": "Blackbeard",
+"tr": "Karasakal",
+"yes": "aegijm"
+},
+{
+"en": "Socrates",
+"tr": "Sokrates",
+"yes": "afgin"
+},
+{
+"en": "Aristotle",
+"tr": "Aristoteles",
+"yes": "acdfgin"
+},
+{
+"en": "Confucius",
+"tr": "Konfüçyüs",
+"yes": "afhijn"
+},
+{
+"en": "Rumi",
+"tr": "Mevlana",
+"yes": "adhijno"
+},
+{
+"en": "Nasreddin Hodja",
+"tr": "Nasreddin Hoca",
+"yes": "aijno"
+},
+{
+"en": "Yunus Emre",
+"tr": "Yunus Emre",
+"yes": "adijno"
+},
+{
+"en": "Harry Houdini",
+"tr": "Houdini",
+"yes": "a"
+}
+]
+},
+"movies": {
+"questions": [
+{
+"id": "a",
+"en": "Is it a person?",
+"tr": "Bir insan mı?"
+},
+{
+"id": "b",
+"en": "Is it a kind of movie?",
+"tr": "Bir film türü mü?"
+},
+{
+"id": "c",
+"en": "Is it used while shooting a movie?",
+"tr": "Film çekerken kullanılır mı?"
+},
+{
+"id": "d",
+"en": "Would you see it at the movie theater?",
+"tr": "Sinema salonunda görür müsün?"
+},
+{
+"id": "e",
+"en": "Can you hold it in one hand?",
+"tr": "Tek elle tutulur mu?"
+},
+{
+"id": "f",
+"en": "Does it need electricity or batteries?",
+"tr": "Elektrikle ya da pille mi çalışır?"
+},
+{
+"id": "g",
+"en": "Can you eat or drink it?",
+"tr": "Yenir ya da içilir mi?"
+},
+{
+"id": "h",
+"en": "Is it scary?",
+"tr": "Korkutucu mu?"
+},
+{
+"id": "i",
+"en": "Is it bigger than a person?",
+"tr": "İnsandan büyük mü?"
+},
+{
+"id": "j",
+"en": "Does it give light?",
+"tr": "Işık verir mi?"
+},
+{
+"id": "k",
+"en": "Can you wear it?",
+"tr": "Giyilir ya da takılır mı?"
+},
+{
+"id": "l",
+"en": "Is it funny?",
+"tr": "Komik mi?"
+},
+{
+"id": "m",
+"en": "Does it make sound?",
+"tr": "Ses çıkarır mı?"
+},
+{
+"id": "n",
+"en": "Does it have to do with writing or paper?",
+"tr": "Yazıyla ya da kâğıtla mı ilgili?"
+},
+{
+"id": "o",
+"en": "Is it about action or fighting?",
+"tr": "Aksiyonla ya da dövüşle mi ilgili?"
+}
+],
+"cards": [
+{
+"en": "Horror movie",
+"tr": "Korku filmi",
+"yes": "bh"
+},
+{
+"en": "Western",
+"tr": "Kovboy filmi",
+"yes": "bo"
+},
+{
+"en": "Romance movie",
+"tr": "Aşk filmi",
+"yes": "b"
+},
+{
+"en": "Comedy",
+"tr": "Komedi filmi",
+"yes": "bl"
+},
+{
+"en": "Science fiction movie",
+"tr": "Bilim kurgu filmi",
+"yes": "bo"
+},
+{
+"en": "Animated movie",
+"tr": "Animasyon filmi",
+"yes": "bl"
+},
+{
+"en": "War movie",
+"tr": "Savaş filmi",
+"yes": "bho"
+},
+{
+"en": "Musical",
+"tr": "Müzikal",
+"yes": "bm"
+},
+{
+"en": "Detective movie",
+"tr": "Polisiye film",
+"yes": "bo"
+},
+{
+"en": "Silent movie",
+"tr": "Sessiz film",
+"yes": "bl"
+},
+{
+"en": "Documentary",
+"tr": "Belgesel",
+"yes": "b"
+},
+{
+"en": "Disaster movie",
+"tr": "Felaket filmi",
+"yes": "bho"
+},
+{
+"en": "Director",
+"tr": "Yönetmen",
+"yes": "ac"
+},
+{
+"en": "Camera operator",
+"tr": "Kameraman",
+"yes": "acf"
+},
+{
+"en": "Stunt performer",
+"tr": "Dublör",
+"yes": "aco"
+},
+{
+"en": "Makeup artist",
+"tr": "Makyöz",
+"yes": "ac"
+},
+{
+"en": "Screenwriter",
+"tr": "Senarist",
+"yes": "an"
+},
+{
+"en": "Film composer",
+"tr": "Film müziği bestecisi",
+"yes": "am"
+},
+{
+"en": "Usher",
+"tr": "Yer gösterici",
+"yes": "adf"
+},
+{
+"en": "Movie critic",
+"tr": "Film eleştirmeni",
+"yes": "an"
+},
+{
+"en": "Movie star",
+"tr": "Film yıldızı",
+"yes": "a"
+},
+{
+"en": "Villain",
+"tr": "Kötü adam",
+"yes": "aho"
+},
+{
+"en": "Action hero",
+"tr": "Aksiyon kahramanı",
+"yes": "ao"
+},
+{
+"en": "Paparazzi",
+"tr": "Paparazi",
+"yes": "aj"
+},
+{
+"en": "Audience",
+"tr": "Seyirciler",
+"yes": "adi"
+},
+{
+"en": "Movie camera",
+"tr": "Film kamerası",
+"yes": "cf"
+},
+{
+"en": "Clapperboard",
+"tr": "Klaket",
+"yes": "cem"
+},
+{
+"en": "Megaphone",
+"tr": "Megafon",
+"yes": "cefm"
+},
+{
+"en": "Director's chair",
+"tr": "Yönetmen koltuğu",
+"yes": "c"
+},
+{
+"en": "Spotlight",
+"tr": "Set ışığı",
+"yes": "cfj"
+},
+{
+"en": "Green screen",
+"tr": "Yeşil perde",
+"yes": "ci"
+},
+{
+"en": "Boom microphone",
+"tr": "Boom mikrofon",
+"yes": "cf"
+},
+{
+"en": "Script",
+"tr": "Senaryo",
+"yes": "cen"
+},
+{
+"en": "Costumes",
+"tr": "Kostüm",
+"yes": "ck"
+},
+{
+"en": "Wig",
+"tr": "Peruk",
+"yes": "cek"
+},
+{
+"en": "Fake moustache",
+"tr": "Takma bıyık",
+"yes": "cekl"
+},
+{
+"en": "Camera drone",
+"tr": "Kamera drone'u",
+"yes": "cfm"
+},
+{
+"en": "Camera crane",
+"tr": "Kamera vinci",
+"yes": "cfi"
+},
+{
+"en": "Star's trailer",
+"tr": "Yıldız karavanı",
+"yes": "cik"
+},
+{
+"en": "Wind machine",
+"tr": "Rüzgâr makinesi",
+"yes": "cfim"
+},
+{
+"en": "Makeup kit",
+"tr": "Makyaj çantası",
+"yes": "ce"
+},
+{
+"en": "Fake blood",
+"tr": "Sahte kan",
+"yes": "ceh"
+},
+{
+"en": "Popcorn",
+"tr": "Patlamış mısır",
+"yes": "deg"
+},
+{
+"en": "Soda",
+"tr": "Gazoz",
+"yes": "deg"
+},
+{
+"en": "Movie ticket",
+"tr": "Sinema bileti",
+"yes": "den"
+},
+{
+"en": "3D glasses",
+"tr": "3D gözlük",
+"yes": "dek"
+},
+{
+"en": "Movie screen",
+"tr": "Beyaz perde",
+"yes": "dij"
+},
+{
+"en": "Projector",
+"tr": "Projektör",
+"yes": "dfj"
+},
+{
+"en": "Film reel",
+"tr": "Film makarası",
+"yes": "e"
+},
+{
+"en": "Cinema seats",
+"tr": "Sinema koltuğu",
+"yes": "d"
+},
+{
+"en": "Speaker",
+"tr": "Hoparlör",
+"yes": "dfm"
+},
+{
+"en": "Movie poster",
+"tr": "Film afişi",
+"yes": "dn"
+},
+{
+"en": "Snack bar",
+"tr": "Büfe",
+"yes": "dfgi"
+},
+{
+"en": "Nachos",
+"tr": "Nachos",
+"yes": "deg"
+},
+{
+"en": "Red carpet",
+"tr": "Kırmızı halı",
+"yes": "i"
+},
+{
+"en": "Movie award",
+"tr": "Film ödülü",
+"yes": "e"
+},
+{
+"en": "Limousine",
+"tr": "Limuzin",
+"yes": "if"
+},
+{
+"en": "Television",
+"tr": "Televizyon",
+"yes": "fjm"
+},
+{
+"en": "Remote control",
+"tr": "Kumanda",
+"yes": "ef"
+},
+{
+"en": "Explosion",
+"tr": "Patlama",
+"yes": "hijmo"
+}
+]
+},
+"soccer": {
+"questions": [
+{
+"id": "a",
+"en": "Is it a person?",
+"tr": "Bir insan mı?"
+},
+{
+"id": "b",
+"en": "Is it something that happens in a match?",
+"tr": "Maçta olan bir şey mi?"
+},
+{
+"id": "c",
+"en": "Can you hold it in your hand?",
+"tr": "Elde tutulur mu?"
+},
+{
+"id": "d",
+"en": "Does a player wear it?",
+"tr": "Oyuncu giyer ya da takar mı?"
+},
+{
+"id": "e",
+"en": "Does the referee decide or use it?",
+"tr": "Hakem mi karar verir ya da kullanır?"
+},
+{
+"id": "f",
+"en": "Is it about the goalkeeper or the goal?",
+"tr": "Kaleciyle ya da kaleyle mi ilgili?"
+},
+{
+"id": "g",
+"en": "Are hands used?",
+"tr": "El kullanılır mı?"
+},
+{
+"id": "h",
+"en": "Is it made of cloth?",
+"tr": "Kumaştan mı?"
+},
+{
+"id": "i",
+"en": "Is it about the fans?",
+"tr": "Taraftarla mı ilgili?"
+},
+{
+"id": "j",
+"en": "Is it made of metal?",
+"tr": "Metalden mi?"
+},
+{
+"id": "k",
+"en": "Is it bigger than a person?",
+"tr": "İnsandan büyük mü?"
+},
+{
+"id": "l",
+"en": "Is it bad news for a team?",
+"tr": "Bir takım için kötü haber mi?"
+},
+{
+"id": "m",
+"en": "Does it make noise?",
+"tr": "Ses çıkarır mı?"
+},
+{
+"id": "n",
+"en": "Is the ball kicked, thrown or headed?",
+"tr": "Topa vurulur ya da top atılır mı?"
+},
+{
+"id": "o",
+"en": "Is it made of paper or card?",
+"tr": "Kâğıttan ya da kartondan mı?"
+}
+],
+"cards": [
+{
+"en": "Goalkeeper",
+"tr": "Kaleci",
+"yes": "afgn"
+},
+{
+"en": "Striker",
+"tr": "Forvet",
+"yes": "an"
+},
+{
+"en": "Defender",
+"tr": "Defans oyuncusu",
+"yes": "ab"
+},
+{
+"en": "Referee",
+"tr": "Hakem",
+"yes": "aem"
+},
+{
+"en": "Assistant referee",
+"tr": "Yan hakem",
+"yes": "aeg"
+},
+{
+"en": "Coach",
+"tr": "Teknik direktör",
+"yes": "a"
+},
+{
+"en": "Team captain",
+"tr": "Kaptan",
+"yes": "ad"
+},
+{
+"en": "Fan",
+"tr": "Taraftar",
+"yes": "aim"
+},
+{
+"en": "Mascot",
+"tr": "Maskot",
+"yes": "ahi"
+},
+{
+"en": "Commentator",
+"tr": "Spiker",
+"yes": "am"
+},
+{
+"en": "Ball kid",
+"tr": "Top toplayıcı",
+"yes": "agn"
+},
+{
+"en": "Team doctor",
+"tr": "Takım doktoru",
+"yes": "al"
+},
+{
+"en": "Penalty kick",
+"tr": "Penaltı",
+"yes": "befln"
+},
+{
+"en": "Free kick",
+"tr": "Serbest vuruş",
+"yes": "ben"
+},
+{
+"en": "Corner kick",
+"tr": "Korner",
+"yes": "bn"
+},
+{
+"en": "Header",
+"tr": "Kafa vuruşu",
+"yes": "bn"
+},
+{
+"en": "Bicycle kick",
+"tr": "Rövaşata",
+"yes": "bn"
+},
+{
+"en": "Dribbling",
+"tr": "Çalım",
+"yes": "b"
+},
+{
+"en": "Slide tackle",
+"tr": "Kayarak müdahale",
+"yes": "bl"
+},
+{
+"en": "Throw-in",
+"tr": "Taç atışı",
+"yes": "bgn"
+},
+{
+"en": "Offside",
+"tr": "Ofsayt",
+"yes": "bel"
+},
+{
+"en": "Own goal",
+"tr": "Kendi kalesine gol",
+"yes": "bfln"
+},
+{
+"en": "Handball",
+"tr": "Elle oynama",
+"yes": "begl"
+},
+{
+"en": "Save",
+"tr": "Kurtarış",
+"yes": "bfg"
+},
+{
+"en": "Goal celebration",
+"tr": "Gol sevinci",
+"yes": "bm"
+},
+{
+"en": "Coin toss",
+"tr": "Yazı tura",
+"yes": "begj"
+},
+{
+"en": "Substitution",
+"tr": "Oyuncu değişikliği",
+"yes": "be"
+},
+{
+"en": "Wall",
+"tr": "Baraj",
+"yes": "bf"
+},
+{
+"en": "Injury",
+"tr": "Sakatlık",
+"yes": "bl"
+},
+{
+"en": "Goal",
+"tr": "Gol",
+"yes": "bfimn"
+},
+{
+"en": "Stadium wave",
+"tr": "Meksika dalgası",
+"yes": "bi"
+},
+{
+"en": "Yellow card",
+"tr": "Sarı kart",
+"yes": "ceo"
+},
+{
+"en": "Red card",
+"tr": "Kırmızı kart",
+"yes": "celo"
+},
+{
+"en": "Ball",
+"tr": "Top",
+"yes": "cn"
+},
+{
+"en": "Soccer shoes",
+"tr": "Krampon",
+"yes": "cd"
+},
+{
+"en": "Shin guards",
+"tr": "Tekmelik",
+"yes": "cd"
+},
+{
+"en": "Jersey",
+"tr": "Forma",
+"yes": "cdh"
+},
+{
+"en": "Goalkeeper gloves",
+"tr": "Kaleci eldiveni",
+"yes": "cdfg"
+},
+{
+"en": "Soccer socks",
+"tr": "Tozluk",
+"yes": "cdh"
+},
+{
+"en": "Whistle",
+"tr": "Düdük",
+"yes": "cejm"
+},
+{
+"en": "Trophy",
+"tr": "Kupa",
+"yes": "cj"
+},
+{
+"en": "Medal",
+"tr": "Madalya",
+"yes": "cdj"
+},
+{
+"en": "Goalposts",
+"tr": "Kale",
+"yes": "fjk"
+},
+{
+"en": "Corner flag",
+"tr": "Korner bayrağı",
+"yes": "h"
+},
+{
+"en": "Captain's armband",
+"tr": "Kaptanlık pazubandı",
+"yes": "cdh"
+},
+{
+"en": "Stretcher",
+"tr": "Sedye",
+"yes": "kl"
+},
+{
+"en": "Team scarf",
+"tr": "Taraftar atkısı",
+"yes": "cdhi"
+},
+{
+"en": "Drum",
+"tr": "Davul",
+"yes": "cim"
+},
+{
+"en": "Giant flag",
+"tr": "Dev bayrak",
+"yes": "hik"
+},
+{
+"en": "Vuvuzela",
+"tr": "Vuvuzela",
+"yes": "cim"
+},
+{
+"en": "Match ticket",
+"tr": "Maç bileti",
+"yes": "cio"
+},
+{
+"en": "Water bottle",
+"tr": "Su şişesi",
+"yes": "c"
+},
+{
+"en": "Training cones",
+"tr": "Antrenman hunisi",
+"yes": "c"
+},
+{
+"en": "Tactics board",
+"tr": "Taktik tahtası",
+"yes": ""
+},
+{
+"en": "Bench",
+"tr": "Yedek kulübesi",
+"yes": "k"
+},
+{
+"en": "Stadium",
+"tr": "Stadyum",
+"yes": "ik"
+},
+{
+"en": "Team bus",
+"tr": "Takım otobüsü",
+"yes": "jkm"
+},
+{
+"en": "Floodlights",
+"tr": "Projektör",
+"yes": "jk"
+},
+{
+"en": "Scoreboard",
+"tr": "Skor tabelası",
+"yes": "k"
+},
+{
+"en": "Sticker album",
+"tr": "Çıkartma albümü",
+"yes": "co"
+}
+]
+}
+},
+"store": {
+"ar": {
+"name": "Quick Wits: ألعاب الحفلات",
+"subtitle": "سرعة بديهة وذكاء للاعبين",
+"promo": "86 لعبة قصيرة سريعة، كلها مجانية للعب المنفرد و25 مجانية كل أسبوع مع الأصدقاء. مرّروا هاتفًا واحدًا أو العبوا عبر الإنترنت، مع تحدٍّ جديد يوميًا.",
+"description": "Quick Wits حفلة في جيبك: 86 لعبة سريعة تختبر ردّ فعلك وعينيك وذاكرتك وحدسك.\n\nثلاث طرق للعب\n• مرّر الهاتف: هاتف واحد، بالدور.\n• غرفة عبر الإنترنت: برمز أو رابط، كلٌّ على هاتفه.\n• منفرد: حطّم رقمك القياسي.\n\nبطاقة على رأسي\nترى كل البطاقات ما عدا بطاقتك. اطرح أسئلة بنعم أو لا واعرف من أنت قبل غيرك.\n\nسرعة وألغاز وتقدير وإيقاع وغيرها، مع تحدٍّ يومي جديد.\n\nالمجاني\nمنفردًا كل الألعاب الـ86 والتحدي اليومي. مع الأصدقاء 25 لعبة أسبوعيًا حتى 4 لاعبين. وفي بطاقة على رأسي 5 حزم. بلا إعلانات ولا اشتراك.\n\nحزمة الحفلة (شراء لمرة واحدة)\nكل الألعاب الـ86 مع الأصدقاء و15 حزمة بطاقات، 8 لاعبين على هاتف واحد و12 عبر الإنترنت. تكفي حزمة صاحب الغرفة.\n\nhyapps@outlook.com",
+"shots": [
+{
+"headline": [
+"",
+"+80",
+" لعبة حفلات\nفي تطبيق واحد"
+],
+"chips": [
+"مرّر الهاتف",
+"غرف أونلاين",
+"بلا إعلانات"
+]
+},
+{
+"headline": [
+"ماذا يوجد\n",
+"على رأسك",
+"؟"
+],
+"chips": [
+"900 بطاقة",
+"15 حزمة",
+"2 إلى 8 لاعبين"
+]
+},
+{
+"headline": [
+"",
+"ردّ فعل",
+" سريع\nوعقل حاضر"
+],
+"chips": [
+"السرعة",
+"أسئلة",
+"ألغاز"
+]
+},
+{
+"headline": [
+"مرّروا ",
+"هاتفًا",
+"\nحول الطاولة"
+],
+"chips": [
+"إجابات سرية",
+"بلا حساب",
+"أدوار عادلة"
+]
+},
+{
+"headline": [
+"أسئلة تشعل\n",
+"النقاش",
+""
+],
+"chips": [
+"قراءة الأفكار",
+"معضلات",
+"ضحك"
+]
+},
+{
+"headline": [
+"كلٌّ على\n",
+"هاتفه الخاص",
+""
+],
+"chips": [
+"رمز الغرفة",
+"رابط دعوة",
+"العب من أي مكان"
+]
+},
+{
+"headline": [
+"",
+"تحدٍّ",
+" جديد\nكل يوم"
+],
+"chips": [
+"سلاسل الفوز",
+"ترتيب عالمي",
+"ودجت"
+]
+},
+{
+"headline": [
+"ذاكرة وألوان\n",
+"وتوقّع",
+" والمزيد"
+],
+"chips": [
+"7 فئات",
+"من سهل لصعب",
+"لعب منفرد"
+]
+}
+]
+},
+"da": {
+"name": "Quick Wits: Sjove festlege",
+"subtitle": "Refleks og hjernespil for 2",
+"promo": "86 hurtige minispil, alle gratis solo og 25 gratis hver uge med venner. Send én telefon rundt eller spil online, plus en ny udfordring hver dag.",
+"description": "Quick Wits er en fest i lommen: 86 hurtige minispil for reflekser, øjne, hukommelse og mavefornemmelse.\n\nTRE MÅDER AT SPILLE PÅ\n• Giv telefonen videre: én telefon, efter tur.\n• Onlinerum: med kode eller link, hver på sin egen.\n• Solo: slå din rekord.\n\nKORT PÅ PANDEN\nDu ser alle kort undtagen dit eget. Stil ja/nej-spørgsmål og gæt, hvad du er, før de andre.\n\nRefleks, gåder, gæt, rytme og mere, med en ny udfordring hver dag.\n\nDET ER GRATIS\nSolo alle 86 spil og dagens udfordring. Med venner 25 spil om ugen for op til 4 spillere. I Kort på panden 5 kortpakker. Ingen reklamer, intet abonnement.\n\nFESTPAKKEN (engangskøb)\nAlle 86 spil med venner, alle 15 kortpakker, 8 spillere på én telefon og 12 online. I et rum er værtens pakke nok.\n\nhyapps@outlook.com",
+"shots": [
+{
+"headline": [
+"",
+"80+",
+" festlege\ni én app"
+],
+"chips": [
+"Send telefonen",
+"Onlinerum",
+"Ingen reklamer"
+]
+},
+{
+"headline": [
+"Hvad sidder der\npå ",
+"din pande",
+"?"
+],
+"chips": [
+"900 kort",
+"15 pakker",
+"2 til 8 spillere"
+]
+},
+{
+"headline": [
+"Hurtige ",
+"reflekser",
+",\nskarpe hjerner"
+],
+"chips": [
+"Refleks",
+"Quiz",
+"Gåder"
+]
+},
+{
+"headline": [
+"Send ",
+"én telefon",
+"\nrundt om bordet"
+],
+"chips": [
+"Skjulte svar",
+"Ingen konto",
+"Fair ture"
+]
+},
+{
+"headline": [
+"Spørgsmål, der\nstarter ",
+"debat",
+""
+],
+"chips": [
+"Tankelæsning",
+"Dilemmaer",
+"Grin"
+]
+},
+{
+"headline": [
+"Alle på hver\nsin ",
+"telefon",
+""
+],
+"chips": [
+"Rumkode",
+"Invitationslink",
+"Spil overalt"
+]
+},
+{
+"headline": [
+"En ny ",
+"udfordring",
+"\nhver dag"
+],
+"chips": [
+"Stimer",
+"Verdensrangliste",
+"Widgets"
+]
+},
+{
+"headline": [
+"Hukommelse, farve,\n",
+"forudsigelse",
+" m.m."
+],
+"chips": [
+"7 kategorier",
+"Let til svær",
+"Solospil"
+]
+}
+]
+},
+"de": {
+"name": "Quick Wits: Partyspiele",
+"subtitle": "Reflexe & Köpfchen für 2",
+"promo": "86 schnelle Minispiele, solo alle gratis, mit Freunden 25 gratis pro Woche. Gebt ein Handy herum oder spielt online. Dazu jeden Tag eine neue Challenge.",
+"description": "Quick Wits ist die Party für die Hosentasche: 86 schnelle Minispiele für Reflexe, Augen, Gedächtnis und Bauchgefühl.\n\nDREI ARTEN ZU SPIELEN\n• Gib das Handy weiter: ein Handy, alle nacheinander.\n• Online-Raum: per Code oder Link, jeder am eigenen Handy.\n• Solo: schlag deinen Rekord.\n\nKARTE AM KOPF\nDu siehst alle Karten, nur deine eigene nicht. Stell Ja-Nein-Fragen und rate vor den anderen, was du bist.\n\nReflex, Rätsel, Schätzen, Rhythmus und mehr, plus jeden Tag eine neue Tages-Challenge.\n\nWAS GRATIS IST\nSolo alle 86 Spiele und die Tages-Challenge. Mit Freunden 25 Spiele pro Woche für bis zu 4 Spieler. Bei Karte am Kopf 5 Kartenpakete. Keine Werbung, kein Abo.\n\nPARTY-PAKET (Einmalkauf)\nAlle 86 Spiele mit Freunden, alle 15 Kartenpakete, bis zu 8 Spieler an einem Handy und 12 im Online-Raum. Im Raum reicht das Paket des Gastgebers.\n\nhyapps@outlook.com",
+"shots": [
+{
+"headline": [
+"",
+"80+",
+" Partyspiele\nin einer App"
+],
+"chips": [
+"Handy weitergeben",
+"Online-Räume",
+"Keine Werbung"
+]
+},
+{
+"headline": [
+"Was klebt an\n",
+"deiner Stirn",
+"?"
+],
+"chips": [
+"900 Karten",
+"15 Pakete",
+"2 bis 8 Spieler"
+]
+},
+{
+"headline": [
+"Schnelle ",
+"Reflexe",
+",\nkluge Köpfe"
+],
+"chips": [
+"Reflex",
+"Quiz",
+"Rätsel"
+]
+},
+{
+"headline": [
+"Gebt ",
+"ein Handy",
+"\num den Tisch"
+],
+"chips": [
+"Geheime Antworten",
+"Ohne Konto",
+"Faire Züge"
+]
+},
+{
+"headline": [
+"Fragen, die\n",
+"Debatten",
+" starten"
+],
+"chips": [
+"Gedanken lesen",
+"Dilemmas",
+"Viel zu lachen"
+]
+},
+{
+"headline": [
+"Jeder am\n",
+"eigenen Handy",
+""
+],
+"chips": [
+"Raumcode",
+"Einladungslink",
+"Überall spielen"
+]
+},
+{
+"headline": [
+"Jeden Tag\neine neue ",
+"Challenge",
+""
+],
+"chips": [
+"Serien",
+"Weltrangliste",
+"Widgets"
+]
+},
+{
+"headline": [
+"Gedächtnis, Farben,\n",
+"Vorhersage",
+" & mehr"
+],
+"chips": [
+"7 Kategorien",
+"Leicht bis schwer",
+"Solo spielen"
+]
+}
+]
+},
+"es": {
+"name": "Quick Wits: Juegos de fiesta",
+"subtitle": "Reflejos e ingenio para 2",
+"promo": "86 minijuegos rápidos, todos gratis en solitario y 25 gratis cada semana con amigos. Pasad un móvil o jugad online, con un reto nuevo cada día.",
+"description": "Quick Wits es una fiesta en tu bolsillo: 86 minijuegos rápidos para tus reflejos, tu vista, tu memoria y tu intuición.\n\nTRES FORMAS DE JUGAR\n• Pasa el teléfono: un solo móvil, por turnos.\n• Sala online: con un código o enlace, cada uno en el suyo.\n• Solo: supera tu récord.\n\nCARTA EN LA FRENTE\nVes todas las cartas menos la tuya. Haz preguntas de sí o no y adivina qué eres antes que los demás.\n\nReflejos, puzles, cálculo, ritmo y más, con un reto diario nuevo.\n\nQUÉ ES GRATIS\nEn solitario los 86 juegos y el reto diario. Con amigos, 25 juegos por semana hasta 4 jugadores. En Carta en la frente, 5 mazos. Sin anuncios ni suscripción.\n\nPACK FIESTA (compra única)\nLos 86 juegos con amigos, los 15 mazos, 8 jugadores en un móvil y 12 online. En una sala basta con el pack del anfitrión.\n\nhyapps@outlook.com",
+"shots": [
+{
+"headline": [
+"",
+"80+",
+" juegos de fiesta\nen una app"
+],
+"chips": [
+"Pasa el móvil",
+"Salas online",
+"Sin anuncios"
+]
+},
+{
+"headline": [
+"¿Qué llevas en\n",
+"la frente",
+"?"
+],
+"chips": [
+"900 cartas",
+"15 mazos",
+"De 2 a 8"
+]
+},
+{
+"headline": [
+"",
+"Reflejos",
+" rápidos,\nmentes ágiles"
+],
+"chips": [
+"Reflejos",
+"Trivia",
+"Puzles"
+]
+},
+{
+"headline": [
+"Pasad ",
+"un móvil",
+"\npor la mesa"
+],
+"chips": [
+"Respuestas ocultas",
+"Sin cuenta",
+"Turnos justos"
+]
+},
+{
+"headline": [
+"Preguntas que\nabren ",
+"debates",
+""
+],
+"chips": [
+"Leer mentes",
+"Dilemas",
+"Risas"
+]
+},
+{
+"headline": [
+"Cada uno en\nsu ",
+"propio móvil",
+""
+],
+"chips": [
+"Código de sala",
+"Invitación",
+"Juega donde sea"
+]
+},
+{
+"headline": [
+"Un ",
+"reto",
+" nuevo\ncada día"
+],
+"chips": [
+"Rachas",
+"Ranking mundial",
+"Widgets"
+]
+},
+{
+"headline": [
+"Memoria, color,\n",
+"predicción",
+" y más"
+],
+"chips": [
+"7 categorías",
+"Fácil a difícil",
+"Modo solo"
+]
+}
+]
+},
+"fi": {
+"name": "Quick Wits: Hauskat bilepelit",
+"subtitle": "Refleksi ja aivot kahdelle",
+"promo": "86 nopeaa minipeliä, yksin kaikki ilmaiseksi ja kavereiden kanssa 25 viikossa. Kierrätä puhelinta tai pelaa verkossa. Joka päivä uusi haaste.",
+"description": "Quick Wits on bileet taskussasi: 86 nopeaa minipeliä, jotka testaavat refleksejä, silmää, muistia ja vaistoa.\n\nKOLME TAPAA PELATA\n• Anna puhelin eteenpäin: yksi puhelin, vuorotellen.\n• Verkkohuone: koodilla tai linkillä, jokainen omallaan.\n• Yksin: riko ennätyksesi.\n\nKORTTI OTSALLA\nNäet kaikkien kortit paitsi omasi. Kysy kyllä tai ei -kysymyksiä ja arvaa ennen muita, mikä olet.\n\nRefleksejä, pulmia, arvailua, rytmiä ja muuta sekä joka päivä uusi päivän haaste.\n\nILMAISEKSI\nYksin kaikki 86 peliä ja päivän haaste. Kavereiden kanssa 25 peliä viikossa enintään 4 pelaajalle. Kortti otsalla -tilassa 5 korttipakkaa. Ei mainoksia, ei tilausta.\n\nBILEPAKETTI (kertaosto)\nKaikki 86 peliä kavereiden kanssa, kaikki 15 pakkaa, 8 pelaajaa yhdellä puhelimella ja 12 verkossa. Huoneessa isännän paketti riittää.\n\nhyapps@outlook.com",
+"shots": [
+{
+"headline": [
+"",
+"80+",
+" bilepeliä\nyhdessä appissa"
+],
+"chips": [
+"Kierrätä luuria",
+"Verkkohuoneet",
+"Ei mainoksia"
+]
+},
+{
+"headline": [
+"Mitä sinun\n",
+"otsassasi",
+" lukee?"
+],
+"chips": [
+"900 korttia",
+"15 pakkaa",
+"2–8 pelaajaa"
+]
+},
+{
+"headline": [
+"Nopeat ",
+"refleksit",
+",\nterävät aivot"
+],
+"chips": [
+"Refleksit",
+"Tietovisa",
+"Pulmat"
+]
+},
+{
+"headline": [
+"Kierrätä ",
+"puhelinta",
+"\npöydän ympäri"
+],
+"chips": [
+"Piilovastaukset",
+"Ei tiliä",
+"Reilut vuorot"
+]
+},
+{
+"headline": [
+"Kysymyksiä, jotka\nherättävät ",
+"väittelyn",
+""
+],
+"chips": [
+"Ajatustenluku",
+"Pulmatilanteet",
+"Naurua"
+]
+},
+{
+"headline": [
+"Jokainen\n",
+"omalla puhelimella",
+""
+],
+"chips": [
+"Huonekoodi",
+"Kutsulinkki",
+"Pelaa missä vain"
+]
+},
+{
+"headline": [
+"Joka päivä\nuusi ",
+"haaste",
+""
+],
+"chips": [
+"Putket",
+"Maailmanlista",
+"Widgetit"
+]
+},
+{
+"headline": [
+"Muistia, värejä,\n",
+"ennustamista",
+" ym."
+],
+"chips": [
+"7 luokkaa",
+"Helposta vaikeaan",
+"Yksinpeli"
+]
+}
+]
+},
+"fr": {
+"name": "Quick Wits: Jeux de soirée",
+"subtitle": "Réflexes et méninges à 2",
+"promo": "86 mini-jeux express, tous gratuits en solo et 25 gratuits chaque semaine entre amis. Faites tourner un téléphone ou jouez en ligne. Un défi chaque jour.",
+"description": "Quick Wits, c'est la fête dans ta poche : 86 mini-jeux express pour tes réflexes, tes yeux, ta mémoire et ton instinct.\n\nTROIS FAÇONS DE JOUER\n• Passe le téléphone : un seul appareil, chacun son tour.\n• Salon en ligne : un code ou un lien, chacun sur le sien.\n• Solo : bats ton record.\n\nCARTE SUR LA TÊTE\nTu vois toutes les cartes sauf la tienne. Pose des questions oui/non et devine qui tu es avant les autres.\n\nRéflexes, énigmes, estimation, rythme et plus, avec un nouveau défi du jour.\n\nCE QUI EST GRATUIT\nEn solo les 86 jeux et le défi du jour. Entre amis 25 jeux par semaine jusqu'à 4 joueurs. Pour Carte sur la tête, 5 paquets. Sans pub, sans abonnement.\n\nPACK FÊTE (achat unique)\nLes 86 jeux entre amis, les 15 paquets, 8 joueurs sur un téléphone et 12 en ligne. Dans un salon, le pack de l'hôte suffit.\n\nhyapps@outlook.com",
+"shots": [
+{
+"headline": [
+"",
+"80+",
+" jeux de fête\ndans une appli"
+],
+"chips": [
+"Passe le tél",
+"Salons en ligne",
+"Sans pub"
+]
+},
+{
+"headline": [
+"Qu'as-tu sur\n",
+"la tête",
+" ?"
+],
+"chips": [
+"900 cartes",
+"15 paquets",
+"2 à 8 joueurs"
+]
+},
+{
+"headline": [
+"",
+"Réflexes",
+" vifs,\nesprits affûtés"
+],
+"chips": [
+"Réflexes",
+"Quiz",
+"Énigmes"
+]
+},
+{
+"headline": [
+"Passez ",
+"un seul tél",
+"\nautour de la table"
+],
+"chips": [
+"Réponses cachées",
+"Sans compte",
+"Tours équitables"
+]
+},
+{
+"headline": [
+"Des questions qui\nlancent le ",
+"débat",
+""
+],
+"chips": [
+"Lire les pensées",
+"Dilemmes",
+"Fous rires"
+]
+},
+{
+"headline": [
+"Chacun sur\nson ",
+"téléphone",
+""
+],
+"chips": [
+"Code du salon",
+"Lien d'invitation",
+"Jouez partout"
+]
+},
+{
+"headline": [
+"Un nouveau ",
+"défi",
+"\nchaque jour"
+],
+"chips": [
+"Séries",
+"Rang mondial",
+"Widgets"
+]
+},
+{
+"headline": [
+"Mémoire, couleurs,\n",
+"prédiction",
+" et plus"
+],
+"chips": [
+"7 catégories",
+"Facile à corsé",
+"Mode solo"
+]
+}
+]
+},
+"he": {
+"name": "Quick Wits: משחקי מסיבה",
+"subtitle": "רפלקסים וחשיבה לשניים",
+"promo": "86 מיני משחקים מהירים, כולם חינם לבד ו־25 חינם בכל שבוע עם חברים. העבירו טלפון אחד או שחקו אונליין, ואתגר חדש בכל יום.",
+"description": "Quick Wits היא מסיבה בכיס: 86 מיני משחקים מהירים שבוחנים רפלקסים, עין, זיכרון ותחושת בטן.\n\nשלוש דרכים לשחק\n• העבירו את הטלפון: טלפון אחד, לפי תור.\n• חדר אונליין: עם קוד או קישור, כל אחד בטלפון שלו.\n• לבד: שברו את השיא.\n\nקלף על הראש\nרואים את כל הקלפים חוץ מהקלף שלכם. שאלו שאלות של כן או לא ונחשו מי אתם לפני כולם.\n\nרפלקסים, חידות, הערכה, קצב ועוד, עם אתגר יומי חדש.\n\nמה חינם\nלבד כל 86 המשחקים והאתגר היומי. עם חברים 25 משחקים בשבוע עד 4 שחקנים. בקלף על הראש 5 חבילות. בלי פרסומות ובלי מנוי.\n\nחבילת מסיבה (רכישה חד־פעמית)\nכל 86 המשחקים עם חברים, כל 15 החבילות, 8 שחקנים בטלפון אחד ו־12 אונליין. בחדר מספיקה החבילה של המארח.\n\nhyapps@outlook.com",
+"shots": [
+{
+"headline": [
+"",
+"+80",
+" משחקי מסיבה\nבאפליקציה אחת"
+],
+"chips": [
+"מעבירים טלפון",
+"חדרי אונליין",
+"בלי פרסומות"
+]
+},
+{
+"headline": [
+"מה יש לך\n",
+"על הראש",
+"?"
+],
+"chips": [
+"900 קלפים",
+"15 חבילות",
+"2 עד 8 שחקנים"
+]
+},
+{
+"headline": [
+"",
+"רפלקסים",
+" מהירים,\nראש חד"
+],
+"chips": [
+"רפלקסים",
+"טריוויה",
+"חידות"
+]
+},
+{
+"headline": [
+"מעבירים ",
+"טלפון",
+"\nסביב השולחן"
+],
+"chips": [
+"תשובות סודיות",
+"בלי חשבון",
+"תורות הוגנים"
+]
+},
+{
+"headline": [
+"שאלות שמציתות\n",
+"ויכוחים",
+""
+],
+"chips": [
+"קריאת מחשבות",
+"דילמות",
+"צחוקים"
+]
+},
+{
+"headline": [
+"כל אחד\n",
+"בטלפון שלו",
+""
+],
+"chips": [
+"קוד חדר",
+"קישור הזמנה",
+"משחקים מכל מקום"
+]
+},
+{
+"headline": [
+"",
+"אתגר",
+" חדש\nבכל יום"
+],
+"chips": [
+"רצפים",
+"דירוג עולמי",
+"ווידג'טים"
+]
+},
+{
+"headline": [
+"זיכרון, צבע,\n",
+"ניבוי",
+" ועוד"
+],
+"chips": [
+"7 קטגוריות",
+"מקל עד קשה",
+"משחק לבד"
+]
+}
+]
+},
+"hi": {
+"name": "Quick Wits: पार्टी गेम्स",
+"subtitle": "2 के लिए फुर्ती और दिमाग",
+"promo": "86 झटपट मिनी गेम, अकेले सब मुफ़्त और दोस्तों के साथ हर हफ़्ते 25 मुफ़्त। एक फ़ोन घुमाओ या ऑनलाइन खेलो, साथ में रोज़ नया चैलेंज।",
+"description": "Quick Wits तुम्हारी जेब में पार्टी है: 86 झटपट मिनी गेम जो फुर्ती, नज़र, याददाश्त और अंदाज़े को परखते हैं।\n\nखेलने के तीन तरीके\n• फ़ोन आगे बढ़ाओ: एक फ़ोन, बारी-बारी।\n• ऑनलाइन रूम: कोड या लिंक से, सब अपने फ़ोन पर।\n• अकेले: अपना रिकॉर्ड तोड़ो।\n\nमाथे पर कार्ड\nअपना छोड़कर सबके कार्ड दिखते हैं। हाँ या ना वाले सवाल पूछो और सबसे पहले बताओ कि तुम कौन हो।\n\nफुर्ती, पहेली, अंदाज़ा, ताल और बहुत कुछ, साथ में रोज़ नया डेली चैलेंज।\n\nक्या मुफ़्त है\nअकेले सभी 86 गेम और डेली चैलेंज। दोस्तों के साथ हर हफ़्ते 25 गेम, 4 खिलाड़ी तक। माथे पर कार्ड में 5 पैक। न विज्ञापन, न सब्सक्रिप्शन।\n\nपार्टी पैक (एक बार की खरीद)\nदोस्तों के साथ सभी 86 गेम और 15 कार्ड पैक, एक फ़ोन पर 8 और ऑनलाइन 12 खिलाड़ी। रूम में होस्ट का पैक काफ़ी है।\n\nhyapps@outlook.com",
+"shots": [
+{
+"headline": [
+"",
+"80+",
+" पार्टी गेम\nएक ही ऐप में"
+],
+"chips": [
+"फ़ोन घुमाओ",
+"ऑनलाइन रूम",
+"विज्ञापन नहीं"
+]
+},
+{
+"headline": [
+"तुम्हारे\n",
+"माथे पर",
+" क्या है?"
+],
+"chips": [
+"900 कार्ड",
+"15 पैक",
+"2 से 8 खिलाड़ी"
+]
+},
+{
+"headline": [
+"तेज़ ",
+"फुर्ती",
+",\nतेज़ दिमाग"
+],
+"chips": [
+"फुर्ती",
+"क्विज़",
+"पहेली"
+]
+},
+{
+"headline": [
+"",
+"एक फ़ोन",
+"\nसबमें घुमाओ"
+],
+"chips": [
+"छुपे जवाब",
+"अकाउंट नहीं",
+"बराबर बारी"
+]
+},
+{
+"headline": [
+"सवाल जो छेड़ें\n",
+"बहस",
+""
+],
+"chips": [
+"मन पढ़ो",
+"दुविधा",
+"हँसी-ठहाके"
+]
+},
+{
+"headline": [
+"सब अपने\n",
+"अपने फ़ोन",
+" पर"
+],
+"chips": [
+"रूम कोड",
+"न्योता लिंक",
+"कहीं से खेलो"
+]
+},
+{
+"headline": [
+"हर दिन नया\n",
+"चैलेंज",
+""
+],
+"chips": [
+"लगातार जीत",
+"विश्व रैंकिंग",
+"विजेट"
+]
+},
+{
+"headline": [
+"याददाश्त, रंग,\n",
+"अंदाज़ा",
+" और भी"
+],
+"chips": [
+"7 श्रेणियाँ",
+"आसान से कठिन",
+"अकेले खेलो"
+]
+}
+]
+},
+"id": {
+"name": "Quick Wits: Game Pesta Seru",
+"subtitle": "Uji Refleks & Otak Berdua",
+"promo": "86 minigame kilat, semua gratis dimainkan sendiri dan 25 gratis tiap minggu bareng teman. Oper satu HP atau main online, plus tantangan baru tiap hari.",
+"description": "Quick Wits adalah pesta di saku: 86 minigame kilat yang menguji refleks, mata, ingatan, dan firasatmu.\n\nTIGA CARA BERMAIN\n• Oper HP: satu HP, main bergiliran.\n• Ruang online: lewat kode atau tautan, di HP masing-masing.\n• Solo: pecahkan rekormu.\n\nKARTU DI KEPALA\nKamu melihat semua kartu kecuali milikmu. Ajukan pertanyaan ya atau tidak, lalu tebak dirimu sebelum yang lain.\n\nRefleks, teka-teki, tebakan, ritme, dan lainnya, plus tantangan harian baru.\n\nYANG GRATIS\nSolo semua 86 game dan tantangan harian. Bareng teman 25 game per minggu hingga 4 pemain. Di Kartu di Kepala 5 paket kartu. Tanpa iklan, tanpa langganan.\n\nPAKET PESTA (sekali beli)\nSemua 86 game bareng teman, 15 paket kartu, 8 pemain di satu HP dan 12 online. Di ruang, cukup paket milik tuan rumah.\n\nhyapps@outlook.com",
+"shots": [
+{
+"headline": [
+"",
+"80+",
+" game pesta\ndalam satu aplikasi"
+],
+"chips": [
+"Oper HP",
+"Ruang online",
+"Tanpa iklan"
+]
+},
+{
+"headline": [
+"Apa yang ada\ndi ",
+"kepalamu",
+"?"
+],
+"chips": [
+"900 kartu",
+"15 paket",
+"2 sampai 8 pemain"
+]
+},
+{
+"headline": [
+"",
+"Refleks",
+" cepat,\notak tajam"
+],
+"chips": [
+"Refleks",
+"Kuis",
+"Teka-teki"
+]
+},
+{
+"headline": [
+"Oper ",
+"satu HP",
+"\nkeliling meja"
+],
+"chips": [
+"Jawaban rahasia",
+"Tanpa akun",
+"Giliran adil"
+]
+},
+{
+"headline": [
+"Pertanyaan yang\nbikin ",
+"debat",
+""
+],
+"chips": [
+"Baca pikiran",
+"Dilema",
+"Ngakak"
+]
+},
+{
+"headline": [
+"Semua di\n",
+"HP masing-masing",
+""
+],
+"chips": [
+"Kode ruang",
+"Tautan undangan",
+"Main di mana saja"
+]
+},
+{
+"headline": [
+"",
+"Tantangan",
+" baru\nsetiap hari"
+],
+"chips": [
+"Rekor beruntun",
+"Peringkat dunia",
+"Widget"
+]
+},
+{
+"headline": [
+"Ingatan, warna,\n",
+"prediksi",
+" & lainnya"
+],
+"chips": [
+"7 kategori",
+"Mudah ke sulit",
+"Main sendiri"
+]
+}
+]
+},
+"it": {
+"name": "Quick Wits: Giochi di gruppo",
+"subtitle": "Riflessi e ingegno per 2",
+"promo": "86 minigiochi veloci, tutti gratis in solitaria e 25 gratis ogni settimana con gli amici. Passate un telefono o giocate online, con una sfida ogni giorno.",
+"description": "Quick Wits è una festa in tasca: 86 minigiochi veloci per riflessi, occhio, memoria e istinto.\n\nTRE MODI DI GIOCARE\n• Passa il telefono: un solo telefono, a turno.\n• Stanza online: con un codice o un link, ognuno sul suo.\n• Solitaria: batti il tuo record.\n\nCARTA IN FRONTE\nVedi tutte le carte tranne la tua. Fai domande da sì o no e indovina cosa sei prima degli altri.\n\nRiflessi, rompicapi, stime, ritmo e altro, con una nuova sfida del giorno.\n\nCOSA È GRATIS\nIn solitaria tutti gli 86 giochi e la sfida del giorno. Con gli amici 25 giochi a settimana fino a 4 giocatori. In Carta in fronte, 5 mazzi. Niente pubblicità né abbonamenti.\n\nPARTY PACK (acquisto unico)\nTutti gli 86 giochi con gli amici, i 15 mazzi, 8 giocatori su un telefono e 12 online. In una stanza basta il pacchetto di chi ospita.\n\nhyapps@outlook.com",
+"shots": [
+{
+"headline": [
+"",
+"80+",
+" giochi da festa\nin un'app"
+],
+"chips": [
+"Passa il telefono",
+"Stanze online",
+"Senza pubblicità"
+]
+},
+{
+"headline": [
+"Cos'hai sulla\n",
+"tua fronte",
+"?"
+],
+"chips": [
+"900 carte",
+"15 mazzi",
+"Da 2 a 8"
+]
+},
+{
+"headline": [
+"",
+"Riflessi",
+" pronti,\nmenti sveglie"
+],
+"chips": [
+"Riflessi",
+"Quiz",
+"Rompicapi"
+]
+},
+{
+"headline": [
+"Passate ",
+"un telefono",
+"\nintorno al tavolo"
+],
+"chips": [
+"Risposte segrete",
+"Senza account",
+"Turni equi"
+]
+},
+{
+"headline": [
+"Domande che\naccendono ",
+"dibattiti",
+""
+],
+"chips": [
+"Leggi la mente",
+"Dilemmi",
+"Risate"
+]
+},
+{
+"headline": [
+"Ognuno sul\n",
+"suo telefono",
+""
+],
+"chips": [
+"Codice stanza",
+"Link d'invito",
+"Ovunque siate"
+]
+},
+{
+"headline": [
+"Una nuova ",
+"sfida",
+"\nogni giorno"
+],
+"chips": [
+"Serie",
+"Classifica globale",
+"Widget"
+]
+},
+{
+"headline": [
+"Memoria, colori,\n",
+"previsioni",
+" e altro"
+],
+"chips": [
+"7 categorie",
+"Da facile a duro",
+"In solitaria"
+]
+}
+]
+},
+"ja": {
+"name": "Quick Wits: パーティーゲーム",
+"subtitle": "2人で反射神経&脳トレ勝負",
+"promo": "86種のミニゲーム。ソロは全部無料、友達とは毎週25種が無料。1台を回しても、オンラインでも遊べます。毎日新しいチャレンジも。",
+"description": "Quick Witsはポケットの中のパーティー。反射神経、目、記憶力、直感を試す86種のミニゲームです。\n\n3つの遊び方\n• スマホを回して:1台を順番に。\n• オンラインルーム:コードかリンクで、各自のスマホから。\n• ソロ:自己ベストに挑戦。\n\nおでこカード\n自分のカード以外は全部見えます。はい/いいえの質問をして、誰よりも早く自分の正体を当てよう。\n\n反射、パズル、推定、リズムなど。デイリーチャレンジは毎日更新。\n\n無料で遊べる内容\nソロは86ゲームすべてとデイリーチャレンジ。友達とは週25ゲーム、4人まで。おでこカードは5パック。広告もサブスクもありません。\n\nパーティーパック(買い切り)\n友達と86ゲームすべてと15パック、1台で8人、オンラインで12人まで。ルームではホストが持っていればOK。\n\nhyapps@outlook.com",
+"shots": [
+{
+"headline": [
+"",
+"80+",
+"のゲームを\nひとつに"
+],
+"chips": [
+"スマホを回す",
+"オンライン",
+"広告なし"
+]
+},
+{
+"headline": [
+"おでこに\n",
+"何がある",
+"?"
+],
+"chips": [
+"900枚",
+"15パック",
+"2〜8人"
+]
+},
+{
+"headline": [
+"素早い",
+"反射",
+"と\nひらめき"
+],
+"chips": [
+"反射",
+"クイズ",
+"パズル"
+]
+},
+{
+"headline": [
+"",
+"1台",
+"を\nみんなで回す"
+],
+"chips": [
+"答えは秘密",
+"登録不要",
+"公平な順番"
+]
+},
+{
+"headline": [
+"",
+"盛り上がる",
+"\n質問がいっぱい"
+],
+"chips": [
+"心を読む",
+"究極の選択",
+"大笑い"
+]
+},
+{
+"headline": [
+"それぞれの\n",
+"スマホ",
+"で"
+],
+"chips": [
+"ルームコード",
+"招待リンク",
+"どこでも"
+]
+},
+{
+"headline": [
+"毎日届く\n",
+"チャレンジ",
+""
+],
+"chips": [
+"連続記録",
+"世界ランク",
+"ウィジェット"
+]
+},
+{
+"headline": [
+"記憶、色、\n",
+"予想",
+"など"
+],
+"chips": [
+"7カテゴリ",
+"易しい〜難問",
+"ひとりでも"
+]
+}
+]
+},
+"ko": {
+"name": "Quick Wits: 파티 게임 모음",
+"subtitle": "2인 순발력 & 두뇌 게임",
+"promo": "86가지 미니 게임. 혼자 하면 전부 무료, 친구와는 매주 25가지 무료. 휴대폰 한 대를 돌리거나 온라인으로, 매일 새 챌린지까지.",
+"description": "Quick Wits는 주머니 속 파티. 순발력, 눈썰미, 기억력, 직감을 겨루는 86가지 미니 게임입니다.\n\n즐기는 방법 3가지\n• 휴대폰을 넘기세요: 한 대로 차례차례.\n• 온라인 방: 코드나 링크로 각자 휴대폰에서.\n• 혼자: 내 기록에 도전.\n\n머리 위 카드\n내 카드만 빼고 모두 보입니다. 예/아니요 질문으로 남보다 먼저 내 정체를 맞혀 보세요.\n\n순발력, 퍼즐, 어림, 리듬 등, 그리고 매일 새 데일리 챌린지.\n\n무료 범위\n혼자 86가지 전부와 데일리 챌린지. 친구와는 매주 25가지, 4명까지. 머리 위 카드는 5팩. 광고도 구독도 없습니다.\n\n파티 팩 (한 번 구매)\n친구와 86가지 전부와 15팩, 한 대로 8명, 온라인 12명까지. 방에서는 방장만 있으면 됩니다.\n\nhyapps@outlook.com",
+"shots": [
+{
+"headline": [
+"",
+"80+",
+" 파티 게임\n앱 하나에"
+],
+"chips": [
+"휴대폰 돌리기",
+"온라인 방",
+"광고 없음"
+]
+},
+{
+"headline": [
+"내 머리 위엔\n",
+"뭐가 있지",
+"?"
+],
+"chips": [
+"카드 900장",
+"15팩",
+"2~8명"
+]
+},
+{
+"headline": [
+"빠른 ",
+"순발력",
+",\n번뜩이는 두뇌"
+],
+"chips": [
+"순발력",
+"퀴즈",
+"퍼즐"
+]
+},
+{
+"headline": [
+"",
+"휴대폰 한 대",
+"를\n돌려 가며"
+],
+"chips": [
+"비밀 답변",
+"계정 없음",
+"공평한 차례"
+]
+},
+{
+"headline": [
+"",
+"논쟁",
+" 부르는\n질문들"
+],
+"chips": [
+"마음 읽기",
+"양자택일",
+"웃음 폭발"
+]
+},
+{
+"headline": [
+"각자 자기\n",
+"휴대폰",
+"으로"
+],
+"chips": [
+"방 코드",
+"초대 링크",
+"어디서나"
+]
+},
+{
+"headline": [
+"매일 새로운\n",
+"챌린지",
+""
+],
+"chips": [
+"연속 기록",
+"세계 랭킹",
+"위젯"
+]
+},
+{
+"headline": [
+"기억, 색깔,\n",
+"예측",
+" 그 이상"
+],
+"chips": [
+"7개 분야",
+"쉬움~어려움",
+"혼자 하기"
+]
+}
+]
+},
+"nb": {
+"name": "Quick Wits: Morsomme festleker",
+"subtitle": "Refleks og hjernespill for to",
+"promo": "86 raske minispill, alle gratis alene og 25 gratis hver uke med venner. Send rundt én telefon eller spill på nett, pluss en ny utfordring hver dag.",
+"description": "Quick Wits er en fest i lomma: 86 raske minispill for reflekser, øyne, hukommelse og magefølelse.\n\nTRE MÅTER Å SPILLE PÅ\n• Send telefonen videre: én telefon, etter tur.\n• Nettrom: med kode eller lenke, hver på sin egen.\n• Alene: slå rekorden din.\n\nKORT PÅ PANNEN\nDu ser alle kort unntatt ditt eget. Still ja/nei-spørsmål og gjett hva du er før de andre.\n\nRefleks, nøtter, gjetting, rytme og mer, med en ny utfordring hver dag.\n\nDETTE ER GRATIS\nAlene alle 86 spill og dagens utfordring. Med venner 25 spill i uka for opptil 4 spillere. I Kort på pannen 5 kortpakker. Ingen reklame, ikke noe abonnement.\n\nFESTPAKKEN (engangskjøp)\nAlle 86 spill med venner, alle 15 kortpakker, 8 spillere på én telefon og 12 på nett. I et rom holder det med vertens pakke.\n\nhyapps@outlook.com",
+"shots": [
+{
+"headline": [
+"",
+"80+",
+" festleker\ni én app"
+],
+"chips": [
+"Send telefonen",
+"Nettrom",
+"Ingen reklame"
+]
+},
+{
+"headline": [
+"Hva har du på\n",
+"pannen",
+"?"
+],
+"chips": [
+"900 kort",
+"15 pakker",
+"2 til 8 spillere"
+]
+},
+{
+"headline": [
+"Kjappe ",
+"reflekser",
+",\nskarpe hoder"
+],
+"chips": [
+"Refleks",
+"Quiz",
+"Nøtter"
+]
+},
+{
+"headline": [
+"Send ",
+"én telefon",
+"\nrundt bordet"
+],
+"chips": [
+"Skjulte svar",
+"Ingen konto",
+"Rettferdig tur"
+]
+},
+{
+"headline": [
+"Spørsmål som\nstarter ",
+"debatt",
+""
+],
+"chips": [
+"Tankelesing",
+"Dilemmaer",
+"Latter"
+]
+},
+{
+"headline": [
+"Alle på hver\nsin ",
+"telefon",
+""
+],
+"chips": [
+"Romkode",
+"Invitasjonslenke",
+"Spill overalt"
+]
+},
+{
+"headline": [
+"En ny ",
+"utfordring",
+"\nhver dag"
+],
+"chips": [
+"Rekker",
+"Verdensranking",
+"Widgeter"
+]
+},
+{
+"headline": [
+"Hukommelse, farge,\n",
+"forutsigelse",
+" m.m."
+],
+"chips": [
+"7 kategorier",
+"Lett til vanskelig",
+"Spill alene"
+]
+}
+]
+},
+"nl": {
+"name": "Quick Wits: Leuke feestspellen",
+"subtitle": "Reflex & brein voor 2 spelers",
+"promo": "86 snelle minigames, solo allemaal gratis en met vrienden 25 per week gratis. Geef één telefoon door of speel online, plus elke dag een nieuwe uitdaging.",
+"description": "Quick Wits is een feestje in je broekzak: 86 snelle minigames voor je reflexen, ogen, geheugen en gevoel.\n\nDRIE MANIEREN OM TE SPELEN\n• Geef de telefoon door: één toestel, om de beurt.\n• Online kamer: via code of link, ieder op zijn eigen toestel.\n• Solo: verbeter je record.\n\nKAART OP MIJN HOOFD\nJe ziet alle kaarten behalve die van jezelf. Stel ja-neevragen en raad eerder dan de rest wat je bent.\n\nReflex, puzzels, schatten, ritme en meer, met elke dag een nieuwe uitdaging.\n\nWAT IS GRATIS\nSolo alle 86 spellen en de dagelijkse uitdaging. Met vrienden 25 spellen per week voor maximaal 4 spelers. Bij Kaart op mijn hoofd 5 kaartpakken. Geen reclame, geen abonnement.\n\nFEESTPAKKET (eenmalige aankoop)\nAlle 86 spellen met vrienden, alle 15 kaartpakken, 8 spelers op één telefoon en 12 online. In een kamer is het pakket van de host genoeg.\n\nhyapps@outlook.com",
+"shots": [
+{
+"headline": [
+"",
+"80+",
+" feestspellen\nin één app"
+],
+"chips": [
+"Telefoon doorgeven",
+"Online kamers",
+"Geen reclame"
+]
+},
+{
+"headline": [
+"Wat zit er op\n",
+"je hoofd",
+"?"
+],
+"chips": [
+"900 kaarten",
+"15 pakken",
+"2 tot 8 spelers"
+]
+},
+{
+"headline": [
+"Snelle ",
+"reflexen",
+",\nscherpe geesten"
+],
+"chips": [
+"Reflex",
+"Trivia",
+"Puzzels"
+]
+},
+{
+"headline": [
+"Geef ",
+"één telefoon",
+"\nrond de tafel"
+],
+"chips": [
+"Geheime antwoorden",
+"Geen account",
+"Eerlijke beurten"
+]
+},
+{
+"headline": [
+"Vragen die een\n",
+"discussie",
+" starten"
+],
+"chips": [
+"Gedachten lezen",
+"Dilemma's",
+"Lachen"
+]
+},
+{
+"headline": [
+"Iedereen op\nde ",
+"eigen telefoon",
+""
+],
+"chips": [
+"Kamercode",
+"Uitnodigingslink",
+"Speel overal"
+]
+},
+{
+"headline": [
+"Elke dag een\nnieuwe ",
+"uitdaging",
+""
+],
+"chips": [
+"Reeksen",
+"Wereldranglijst",
+"Widgets"
+]
+},
+{
+"headline": [
+"Geheugen, kleur,\n",
+"voorspellen",
+" en meer"
+],
+"chips": [
+"7 categorieën",
+"Licht tot pittig",
+"Solo spelen"
+]
+}
+]
+},
+"pl": {
+"name": "Quick Wits: Gry na imprezę",
+"subtitle": "Refleks i mózg dla 2 graczy",
+"promo": "86 szybkich minigier, solo wszystkie za darmo, ze znajomymi 25 za darmo co tydzień. Podajcie telefon lub grajcie online. Codziennie nowe wyzwanie.",
+"description": "Quick Wits to impreza w kieszeni: 86 szybkich minigier sprawdzających refleks, oko, pamięć i intuicję.\n\nTRZY SPOSOBY GRY\n• Podaj telefon: jeden telefon, po kolei.\n• Pokój online: kodem lub linkiem, każdy na swoim.\n• Solo: pobij swój rekord.\n\nKARTA NA CZOLE\nWidzisz wszystkie karty oprócz swojej. Zadawaj pytania na tak lub nie i zgadnij przed innymi, kim jesteś.\n\nRefleks, łamigłówki, szacowanie, rytm i więcej, a codziennie nowe wyzwanie dnia.\n\nCO JEST ZA DARMO\nSolo wszystkie 86 gier i wyzwanie dnia. Ze znajomymi 25 gier tygodniowo dla maks. 4 graczy. W Karcie na czole 5 talii. Bez reklam i subskrypcji.\n\nPAKIET IMPREZOWY (zakup jednorazowy)\nWszystkie 86 gier ze znajomymi, 15 talii, 8 graczy na jednym telefonie i 12 online. W pokoju wystarczy pakiet gospodarza.\n\nhyapps@outlook.com",
+"shots": [
+{
+"headline": [
+"",
+"80+",
+" gier imprezowych\nw jednej apce"
+],
+"chips": [
+"Podaj telefon",
+"Pokoje online",
+"Bez reklam"
+]
+},
+{
+"headline": [
+"Co masz\n",
+"na czole",
+"?"
+],
+"chips": [
+"900 kart",
+"15 talii",
+"Od 2 do 8 osób"
+]
+},
+{
+"headline": [
+"Szybki ",
+"refleks",
+",\nbystry umysł"
+],
+"chips": [
+"Refleks",
+"Quiz",
+"Łamigłówki"
+]
+},
+{
+"headline": [
+"Podajcie ",
+"telefon",
+"\nwokół stołu"
+],
+"chips": [
+"Ukryte odpowiedzi",
+"Bez konta",
+"Uczciwe kolejki"
+]
+},
+{
+"headline": [
+"Pytania, które\nbudzą ",
+"spory",
+""
+],
+"chips": [
+"Czytanie w myślach",
+"Dylematy",
+"Śmiech"
+]
+},
+{
+"headline": [
+"Każdy na\n",
+"swoim telefonie",
+""
+],
+"chips": [
+"Kod pokoju",
+"Zaproszenie",
+"Graj wszędzie"
+]
+},
+{
+"headline": [
+"Codziennie nowe\n",
+"wyzwanie",
+""
+],
+"chips": [
+"Serie",
+"Ranking świata",
+"Widżety"
+]
+},
+{
+"headline": [
+"Pamięć, kolory,\n",
+"przewidywanie",
+" i więcej"
+],
+"chips": [
+"7 kategorii",
+"Łatwe i trudne",
+"Gra solo"
+]
+}
+]
+},
+"pt-BR": {
+"name": "Quick Wits: Jogos de festa",
+"subtitle": "Reflexo e raciocínio em dupla",
+"promo": "86 minijogos rápidos, todos grátis no solo e 25 grátis por semana com amigos. Passe um celular ou jogue online, com um desafio novo todo dia.",
+"description": "Quick Wits é uma festa no seu bolso: 86 minijogos rápidos para seus reflexos, olhos, memória e intuição.\n\nTRÊS JEITOS DE JOGAR\n• Passe o celular: um só aparelho, um de cada vez.\n• Sala online: por código ou link, cada um no seu.\n• Solo: bata seu recorde.\n\nCARTA NA TESTA\nVocê vê todas as cartas menos a sua. Faça perguntas de sim ou não e adivinhe o que você é antes dos outros.\n\nReflexo, enigmas, palpites, ritmo e mais, com um desafio diário novo.\n\nO QUE É GRÁTIS\nNo solo os 86 jogos e o desafio diário. Com amigos, 25 jogos por semana para até 4 jogadores. Na Carta na Testa, 5 baralhos. Sem anúncios, sem assinatura.\n\nPACOTE FESTA (compra única)\nOs 86 jogos com amigos, os 15 baralhos, 8 jogadores em um celular e 12 online. Na sala, basta o pacote do anfitrião.\n\nhyapps@outlook.com",
+"shots": [
+{
+"headline": [
+"",
+"80+",
+" jogos de festa\nem um só app"
+],
+"chips": [
+"Passe o celular",
+"Salas online",
+"Sem anúncios"
+]
+},
+{
+"headline": [
+"O que tem na\n",
+"sua testa",
+"?"
+],
+"chips": [
+"900 cartas",
+"15 baralhos",
+"2 a 8 jogadores"
+]
+},
+{
+"headline": [
+"",
+"Reflexos",
+" rápidos,\nmentes afiadas"
+],
+"chips": [
+"Reflexo",
+"Quiz",
+"Enigmas"
+]
+},
+{
+"headline": [
+"Passe ",
+"um celular",
+"\npela mesa"
+],
+"chips": [
+"Respostas ocultas",
+"Sem conta",
+"Vez justa"
+]
+},
+{
+"headline": [
+"Perguntas que\ngeram ",
+"debates",
+""
+],
+"chips": [
+"Ler mentes",
+"Dilemas",
+"Risadas"
+]
+},
+{
+"headline": [
+"Cada um no\nseu ",
+"celular",
+""
+],
+"chips": [
+"Código da sala",
+"Link de convite",
+"Jogue de longe"
+]
+},
+{
+"headline": [
+"Um ",
+"desafio",
+" novo\ntodo dia"
+],
+"chips": [
+"Sequências",
+"Ranking mundial",
+"Widgets"
+]
+},
+{
+"headline": [
+"Memória, cores,\n",
+"previsão",
+" e mais"
+],
+"chips": [
+"7 categorias",
+"Fácil a difícil",
+"Modo solo"
+]
+}
+]
+},
+"ru": {
+"name": "Quick Wits: Игры для компании",
+"subtitle": "Реакция и логика на двоих",
+"promo": "86 быстрых мини-игр: в соло все бесплатно, с друзьями 25 бесплатно каждую неделю. Передавайте один телефон или играйте онлайн. Каждый день новое задание.",
+"description": "Quick Wits — вечеринка в кармане: 86 быстрых мини-игр на реакцию, глаз, память и интуицию.\n\nТРИ СПОСОБА ИГРАТЬ\n• Передай телефон: один телефон, по очереди.\n• Онлайн-комната: по коду или ссылке, каждый на своём.\n• Соло: бей свой рекорд.\n\nКАРТА НА ЛБУ\nТы видишь все карты, кроме своей. Задавай вопросы «да или нет» и угадай раньше других, кто ты.\n\nРеакция, головоломки, глазомер, ритм и другое, плюс новое задание дня.\n\nЧТО БЕСПЛАТНО\nВ соло все 86 игр и задание дня. С друзьями 25 игр в неделю до 4 игроков. В режиме «Карта на лбу» 5 наборов карт. Без рекламы и подписки.\n\nНАБОР ДЛЯ ВЕЧЕРИНКИ (разовая покупка)\nВсе 86 игр с друзьями, все 15 наборов, 8 игроков на одном телефоне и 12 онлайн. В комнате достаточно набора у хозяина.\n\nhyapps@outlook.com",
+"shots": [
+{
+"headline": [
+"",
+"80+",
+" игр для компании\nв одном приложении"
+],
+"chips": [
+"Передай телефон",
+"Онлайн-комнаты",
+"Без рекламы"
+]
+},
+{
+"headline": [
+"Что у тебя\n",
+"на лбу",
+"?"
+],
+"chips": [
+"900 карт",
+"15 наборов",
+"От 2 до 8"
+]
+},
+{
+"headline": [
+"Быстрая ",
+"реакция",
+",\nострый ум"
+],
+"chips": [
+"Реакция",
+"Викторина",
+"Головоломки"
+]
+},
+{
+"headline": [
+"Передавайте\n",
+"один телефон",
+" по кругу"
+],
+"chips": [
+"Скрытые ответы",
+"Без аккаунта",
+"Честные ходы"
+]
+},
+{
+"headline": [
+"Вопросы, которые\nрождают ",
+"споры",
+""
+],
+"chips": [
+"Чтение мыслей",
+"Дилеммы",
+"Смех"
+]
+},
+{
+"headline": [
+"Каждый на\n",
+"своём телефоне",
+""
+],
+"chips": [
+"Код комнаты",
+"Приглашение",
+"Играйте где угодно"
+]
+},
+{
+"headline": [
+"Каждый день\nновое ",
+"задание",
+""
+],
+"chips": [
+"Серии",
+"Мировой рейтинг",
+"Виджеты"
+]
+},
+{
+"headline": [
+"Память, цвет,\n",
+"прогнозы",
+" и не только"
+],
+"chips": [
+"7 категорий",
+"Легко и сложно",
+"Соло-игра"
+]
+}
+]
+},
+"sv": {
+"name": "Quick Wits: Roliga festlekar",
+"subtitle": "Reflex och hjärnspel för två",
+"promo": "86 snabba minispel, alla gratis solo och 25 gratis varje vecka med vänner. Skicka runt en mobil eller spela online, plus en ny utmaning varje dag.",
+"description": "Quick Wits är en fest i fickan: 86 snabba minispel för reflexer, ögon, minne och magkänsla.\n\nTRE SÄTT ATT SPELA\n• Skicka mobilen vidare: en mobil, i tur och ordning.\n• Onlinerum: med kod eller länk, alla på sin egen.\n• Solo: slå ditt rekord.\n\nKORT PÅ PANNAN\nDu ser alla kort utom ditt eget. Ställ ja- och nejfrågor och gissa vad du är före de andra.\n\nReflex, pussel, gissningar, rytm och mer, med en ny utmaning varje dag.\n\nDET HÄR ÄR GRATIS\nSolo alla 86 spel och dagens utmaning. Med vänner 25 spel i veckan för upp till 4 spelare. I Kort på pannan 5 kortpaket. Ingen reklam, inget abonnemang.\n\nFESTPAKETET (engångsköp)\nAlla 86 spel med vänner, alla 15 kortpaket, 8 spelare på en mobil och 12 online. I ett rum räcker värdens paket.\n\nhyapps@outlook.com",
+"shots": [
+{
+"headline": [
+"",
+"80+",
+" festlekar\ni en app"
+],
+"chips": [
+"Skicka mobilen",
+"Onlinerum",
+"Ingen reklam"
+]
+},
+{
+"headline": [
+"Vad har du på\n",
+"pannan",
+"?"
+],
+"chips": [
+"900 kort",
+"15 paket",
+"2 till 8 spelare"
+]
+},
+{
+"headline": [
+"Snabba ",
+"reflexer",
+",\nvassa hjärnor"
+],
+"chips": [
+"Reflex",
+"Frågesport",
+"Pussel"
+]
+},
+{
+"headline": [
+"Skicka ",
+"en mobil",
+"\nruntom bordet"
+],
+"chips": [
+"Dolda svar",
+"Inget konto",
+"Rättvisa turer"
+]
+},
+{
+"headline": [
+"Frågor som\nstartar ",
+"debatter",
+""
+],
+"chips": [
+"Tankeläsning",
+"Dilemman",
+"Skratt"
+]
+},
+{
+"headline": [
+"Alla på sin\n",
+"egen mobil",
+""
+],
+"chips": [
+"Rumskod",
+"Inbjudningslänk",
+"Spela överallt"
+]
+},
+{
+"headline": [
+"En ny ",
+"utmaning",
+"\nvarje dag"
+],
+"chips": [
+"Sviter",
+"Världsranking",
+"Widgetar"
+]
+},
+{
+"headline": [
+"Minne, färg,\n",
+"förutsägelse",
+" m.m."
+],
+"chips": [
+"7 kategorier",
+"Lätt till svår",
+"Solospel"
+]
+}
+]
+},
+"th": {
+"name": "Quick Wits: เกมปาร์ตี้สนุก",
+"subtitle": "วัดไหวพริบและสมอง 2 คน",
+"promo": "มินิเกมสั้นๆ 86 เกม เล่นคนเดียวฟรีทุกเกม เล่นกับเพื่อนฟรีสัปดาห์ละ 25 เกม ส่งมือถือต่อกันหรือเล่นออนไลน์ มีชาเลนจ์ใหม่ทุกวัน",
+"description": "Quick Wits คือปาร์ตี้ในกระเป๋า: มินิเกม 86 เกมที่วัดความไว สายตา ความจำ และสัญชาตญาณ\n\nเล่นได้สามแบบ\n• ส่งมือถือต่อ: เครื่องเดียว ผลัดกันเล่น\n• ห้องออนไลน์: เข้าด้วยรหัสหรือลิงก์ ใช้เครื่องใครเครื่องมัน\n• คนเดียว: ทำลายสถิติตัวเอง\n\nการ์ดบนหัว\nคุณเห็นการ์ดทุกใบยกเว้นของตัวเอง ถามคำถามใช่หรือไม่ แล้วทายให้ได้ก่อนใครว่าคุณคืออะไร\n\nมีทั้งความไว ปริศนา กะประมาณ จังหวะ และอื่นๆ พร้อมชาเลนจ์ประจำวันใหม่\n\nส่วนที่ฟรี\nคนเดียวครบ 86 เกมและชาเลนจ์ประจำวัน กับเพื่อนสัปดาห์ละ 25 เกม สูงสุด 4 คน การ์ดบนหัวมี 5 ชุด ไม่มีโฆษณา ไม่มีสมาชิกรายเดือน\n\nปาร์ตี้แพ็ก (ซื้อครั้งเดียว)\nครบ 86 เกมกับเพื่อนและการ์ด 15 ชุด 8 คนในเครื่องเดียว 12 คนออนไลน์ ในห้องแค่เจ้าของห้องมีก็พอ\n\nhyapps@outlook.com",
+"shots": [
+{
+"headline": [
+"",
+"80+",
+" เกมปาร์ตี้\nในแอปเดียว"
+],
+"chips": [
+"ส่งมือถือต่อ",
+"ห้องออนไลน์",
+"ไม่มีโฆษณา"
+]
+},
+{
+"headline": [
+"บนหัวคุณ\n",
+"คืออะไร",
+"?"
+],
+"chips": [
+"การ์ด 900 ใบ",
+"15 ชุด",
+"2 ถึง 8 คน"
+]
+},
+{
+"headline": [
+"",
+"มือไว",
+"\nสมองแล่น"
+],
+"chips": [
+"ความไว",
+"ควิซ",
+"ปริศนา"
+]
+},
+{
+"headline": [
+"ส่ง",
+"มือถือเครื่องเดียว",
+"\nรอบวง"
+],
+"chips": [
+"คำตอบลับ",
+"ไม่ต้องสมัคร",
+"ตาเท่ากัน"
+]
+},
+{
+"headline": [
+"คำถามที่ชวน\n",
+"ถกเถียง",
+""
+],
+"chips": [
+"อ่านใจ",
+"เลือกยาก",
+"ฮาลั่น"
+]
+},
+{
+"headline": [
+"ทุกคนใช้\n",
+"มือถือตัวเอง",
+""
+],
+"chips": [
+"รหัสห้อง",
+"ลิงก์เชิญ",
+"เล่นได้ทุกที่"
+]
+},
+{
+"headline": [
+"",
+"ชาเลนจ์",
+"ใหม่\nทุกวัน"
+],
+"chips": [
+"สถิติต่อเนื่อง",
+"อันดับโลก",
+"วิดเจ็ต"
+]
+},
+{
+"headline": [
+"ความจำ สี\n",
+"การคาดเดา",
+" และอีก"
+],
+"chips": [
+"7 หมวด",
+"ง่ายถึงยาก",
+"เล่นคนเดียว"
+]
+}
+]
+},
+"uk": {
+"name": "Quick Wits: Ігри для компанії",
+"subtitle": "Реакція та логіка на двох",
+"promo": "86 швидких мініігор: соло всі безкоштовно, з друзями 25 безкоштовно щотижня. Передавайте один телефон або грайте онлайн. Щодня новий виклик.",
+"description": "Quick Wits — вечірка в кишені: 86 швидких мініігор на реакцію, око, пам'ять та інтуїцію.\n\nТРИ СПОСОБИ ГРАТИ\n• Передай телефон: один телефон, по черзі.\n• Онлайн-кімната: за кодом чи посиланням, кожен на своєму.\n• Соло: бий свій рекорд.\n\nКАРТКА НА ЛОБІ\nТи бачиш усі картки, крім своєї. Став запитання «так чи ні» й вгадай раніше за інших, хто ти.\n\nРеакція, головоломки, окомір, ритм та інше, плюс новий щоденний виклик.\n\nЩО БЕЗКОШТОВНО\nСоло всі 86 ігор і щоденний виклик. З друзями 25 ігор на тиждень до 4 гравців. У режимі «Картка на лобі» 5 наборів карток. Без реклами й підписки.\n\nВЕЧІРКОВИЙ НАБІР (разова покупка)\nУсі 86 ігор з друзями, усі 15 наборів, 8 гравців на одному телефоні та 12 онлайн. У кімнаті досить набору в господаря.\n\nhyapps@outlook.com",
+"shots": [
+{
+"headline": [
+"",
+"80+",
+" ігор для компанії\nв одному застосунку"
+],
+"chips": [
+"Передай телефон",
+"Онлайн-кімнати",
+"Без реклами"
+]
+},
+{
+"headline": [
+"Що в тебе\n",
+"на лобі",
+"?"
+],
+"chips": [
+"900 карток",
+"15 наборів",
+"Від 2 до 8"
+]
+},
+{
+"headline": [
+"Швидка ",
+"реакція",
+",\nгострий розум"
+],
+"chips": [
+"Реакція",
+"Вікторина",
+"Головоломки"
+]
+},
+{
+"headline": [
+"Передавайте\n",
+"один телефон",
+" по колу"
+],
+"chips": [
+"Таємні відповіді",
+"Без акаунта",
+"Чесні ходи"
+]
+},
+{
+"headline": [
+"Запитання, що\nпочинають ",
+"суперечки",
+""
+],
+"chips": [
+"Читання думок",
+"Дилеми",
+"Сміх"
+]
+},
+{
+"headline": [
+"Кожен на\n",
+"своєму телефоні",
+""
+],
+"chips": [
+"Код кімнати",
+"Запрошення",
+"Грайте будь-де"
+]
+},
+{
+"headline": [
+"Щодня\nновий ",
+"виклик",
+""
+],
+"chips": [
+"Серії",
+"Світовий рейтинг",
+"Віджети"
+]
+},
+{
+"headline": [
+"Пам'ять, колір,\n",
+"передбачення",
+" та інше"
+],
+"chips": [
+"7 категорій",
+"Легко і складно",
+"Соло-гра"
+]
+}
+]
+},
+"vi": {
+"name": "Quick Wits: Trò Chơi Tiệc Vui",
+"subtitle": "Phản xạ & đấu trí cho 2 người",
+"promo": "86 trò chơi nhỏ tốc độ, chơi một mình miễn phí tất cả, với bạn bè miễn phí 25 trò mỗi tuần. Chuyền điện thoại hoặc chơi online, mỗi ngày một thử thách.",
+"description": "Quick Wits là bữa tiệc trong túi bạn: 86 trò chơi nhỏ tốc độ thử phản xạ, đôi mắt, trí nhớ và linh cảm.\n\nBA CÁCH CHƠI\n• Chuyền điện thoại: một máy, chơi lần lượt.\n• Phòng online: vào bằng mã hoặc liên kết, mỗi người một máy.\n• Một mình: phá kỷ lục của bạn.\n\nTHẺ TRÊN ĐẦU\nBạn thấy mọi thẻ trừ thẻ của mình. Hỏi câu có hoặc không và đoán ra mình là gì trước người khác.\n\nPhản xạ, câu đố, ước đoán, nhịp điệu và hơn nữa, cùng thử thách mới mỗi ngày.\n\nPHẦN MIỄN PHÍ\nMột mình: cả 86 trò và thử thách hằng ngày. Với bạn bè: 25 trò mỗi tuần, tối đa 4 người. Thẻ Trên Đầu có 5 bộ thẻ. Không quảng cáo, không thuê bao.\n\nGÓI TIỆC TÙNG (mua một lần)\nCả 86 trò với bạn bè, đủ 15 bộ thẻ, 8 người trên một máy và 12 người online. Trong phòng chỉ cần chủ phòng có gói.\n\nhyapps@outlook.com",
+"shots": [
+{
+"headline": [
+"",
+"80+",
+" trò tiệc vui\ntrong một app"
+],
+"chips": [
+"Chuyền máy",
+"Phòng online",
+"Không quảng cáo"
+]
+},
+{
+"headline": [
+"Trên ",
+"đầu bạn",
+"\nlà gì?"
+],
+"chips": [
+"900 thẻ",
+"15 bộ thẻ",
+"2 đến 8 người"
+]
+},
+{
+"headline": [
+"",
+"Phản xạ",
+" nhanh,\nđầu óc sắc"
+],
+"chips": [
+"Phản xạ",
+"Đố vui",
+"Câu đố"
+]
+},
+{
+"headline": [
+"Chuyền ",
+"một máy",
+"\nquanh bàn"
+],
+"chips": [
+"Đáp án kín",
+"Không tài khoản",
+"Lượt công bằng"
+]
+},
+{
+"headline": [
+"Câu hỏi khiến\ncả bàn ",
+"tranh cãi",
+""
+],
+"chips": [
+"Đọc suy nghĩ",
+"Khó xử",
+"Cười bể bụng"
+]
+},
+{
+"headline": [
+"Mỗi người một\n",
+"điện thoại",
+""
+],
+"chips": [
+"Mã phòng",
+"Liên kết mời",
+"Chơi mọi nơi"
+]
+},
+{
+"headline": [
+"Mỗi ngày một\n",
+"thử thách",
+" mới"
+],
+"chips": [
+"Chuỗi ngày",
+"BXH thế giới",
+"Tiện ích"
+]
+},
+{
+"headline": [
+"Trí nhớ, màu sắc,\n",
+"dự đoán",
+" và hơn thế"
+],
+"chips": [
+"7 thể loại",
+"Dễ đến khó",
+"Chơi một mình"
+]
+}
+]
+},
+"zh-Hans": {
+"name": "Quick Wits: 聚会小游戏",
+"subtitle": "双人反应与脑力对决",
+"promo": "86款快节奏小游戏，单人全部免费，和朋友每周25款免费。一部手机轮流玩，或线上对战，每天还有新挑战。",
+"description": "Quick Wits是装在口袋里的派对：86款快节奏小游戏，考验你的反应、眼力、记忆和直觉。\n\n三种玩法\n• 传手机：一部手机轮流玩。\n• 线上房间：用房间码或链接，各用各的手机。\n• 单人：挑战自己的纪录。\n\n猜头牌\n你能看到所有人的牌，唯独看不到自己的。问是非题，抢先猜出自己是什么。\n\n反应、解谜、估算、节奏等，每日挑战天天更新。\n\n免费内容\n单人86款游戏全部和每日挑战。和朋友每周25款，最多4人。猜头牌含5个牌包。无广告，无订阅。\n\n派对包（一次性购买）\n和朋友畅玩全部86款游戏和15个牌包，一部手机最多8人，线上最多12人。房间里房主有就够了。\n\nhyapps@outlook.com",
+"shots": [
+{
+"headline": [
+"",
+"80+",
+"款游戏\n一个就够"
+],
+"chips": [
+"传手机",
+"线上房间",
+"无广告"
+]
+},
+{
+"headline": [
+"你头上\n",
+"是什么",
+"？"
+],
+"chips": [
+"900张牌",
+"15个牌包",
+"2到8人"
+]
+},
+{
+"headline": [
+"",
+"反应",
+"要快\n脑子要灵"
+],
+"chips": [
+"反应",
+"问答",
+"解谜"
+]
+},
+{
+"headline": [
+"",
+"一部手机",
+"\n全桌轮着玩"
+],
+"chips": [
+"答案保密",
+"无需账号",
+"轮流公平"
+]
+},
+{
+"headline": [
+"一问就\n",
+"吵起来",
+""
+],
+"chips": [
+"读心",
+"两难选择",
+"爆笑"
+]
+},
+{
+"headline": [
+"每人用\n",
+"自己的手机",
+""
+],
+"chips": [
+"房间码",
+"邀请链接",
+"随处可玩"
+]
+},
+{
+"headline": [
+"每天一个\n",
+"新挑战",
+""
+],
+"chips": [
+"连胜",
+"全球排名",
+"小组件"
+]
+},
+{
+"headline": [
+"记忆、颜色\n",
+"预测",
+"等等"
+],
+"chips": [
+"7大类别",
+"由易到难",
+"单人游玩"
+]
+}
+]
+},
+"zh-Hant": {
+"name": "Quick Wits: 派對小遊戲",
+"subtitle": "雙人反應與腦力對決",
+"promo": "86款快節奏小遊戲，單人全部免費，和朋友每週25款免費。一支手機輪流玩，或線上對戰，每天還有新挑戰。",
+"description": "Quick Wits是裝在口袋裡的派對：86款快節奏小遊戲，考驗你的反應、眼力、記憶和直覺。\n\n三種玩法\n• 傳手機：一支手機輪流玩。\n• 線上房間：用房號或連結，各用各的手機。\n• 單人：挑戰自己的紀錄。\n\n額頭猜牌\n你看得到所有人的牌，就是看不到自己的。問是非題，搶先猜出自己是什麼。\n\n反應、解謎、估算、節奏等，每日挑戰天天更新。\n\n免費內容\n單人86款遊戲全部和每日挑戰。和朋友每週25款，最多4人。額頭猜牌含5個牌組。無廣告，無訂閱。\n\n派對包（一次性購買）\n和朋友暢玩全部86款遊戲和15個牌組，一支手機最多8人，線上最多12人。房間裡房主有就夠了。\n\nhyapps@outlook.com",
+"shots": [
+{
+"headline": [
+"",
+"80+",
+"款遊戲\n一個就夠"
+],
+"chips": [
+"傳手機",
+"線上房間",
+"無廣告"
+]
+},
+{
+"headline": [
+"你頭上\n",
+"是什麼",
+"？"
+],
+"chips": [
+"900張牌",
+"15個牌組",
+"2到8人"
+]
+},
+{
+"headline": [
+"",
+"反應",
+"要快\n腦筋要靈"
+],
+"chips": [
+"反應",
+"問答",
+"解謎"
+]
+},
+{
+"headline": [
+"",
+"一支手機",
+"\n全桌輪著玩"
+],
+"chips": [
+"答案保密",
+"免註冊",
+"輪流公平"
+]
+},
+{
+"headline": [
+"一問就\n",
+"吵起來",
+""
+],
+"chips": [
+"讀心",
+"兩難抉擇",
+"爆笑"
+]
+},
+{
+"headline": [
+"每人用\n",
+"自己的手機",
+""
+],
+"chips": [
+"房號",
+"邀請連結",
+"隨處可玩"
+]
+},
+{
+"headline": [
+"每天一個\n",
+"新挑戰",
+""
+],
+"chips": [
+"連勝",
+"全球排名",
+"小工具"
+]
+},
+{
+"headline": [
+"記憶、顏色\n",
+"預測",
+"等等"
+],
+"chips": [
+"7大類別",
+"由易到難",
+"單人遊玩"
+]
+}
+]
+}
+}
+}

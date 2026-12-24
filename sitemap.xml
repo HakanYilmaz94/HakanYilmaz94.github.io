@@ -1,17 +1,661 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  <url><loc>https://hyapps.app/</loc><lastmod>2026-12-23</lastmod>
+  <url><loc>https://hyapps.app/</loc><lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://hyapps.app/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://hyapps.app/tr/"/></url>
-  <url><loc>https://hyapps.app/tr/</loc><lastmod>2026-12-23</lastmod>
+  <url><loc>https://hyapps.app/tr/</loc><lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://hyapps.app/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://hyapps.app/tr/"/></url>
-  <url><loc>https://hyapps.app/quickwits/</loc><lastmod>2026-12-05</lastmod>
+  <url><loc>https://hyapps.app/quickwits/</loc><lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://hyapps.app/quickwits/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://hyapps.app/quickwits/tr/"/></url>
-  <url><loc>https://hyapps.app/quickwits/tr/</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://hyapps.app/quickwits/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hyapps.app/quickwits/ar/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://hyapps.app/quickwits/da/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hyapps.app/quickwits/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hyapps.app/quickwits/es/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://hyapps.app/quickwits/fi/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hyapps.app/quickwits/fr/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://hyapps.app/quickwits/he/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://hyapps.app/quickwits/hi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hyapps.app/quickwits/id/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://hyapps.app/quickwits/it/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://hyapps.app/quickwits/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://hyapps.app/quickwits/ko/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://hyapps.app/quickwits/nb/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://hyapps.app/quickwits/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://hyapps.app/quickwits/pl/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hyapps.app/quickwits/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://hyapps.app/quickwits/ru/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://hyapps.app/quickwits/sv/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://hyapps.app/quickwits/th/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://hyapps.app/quickwits/uk/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hyapps.app/quickwits/vi/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hyapps.app/quickwits/zh-hans/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://hyapps.app/quickwits/zh-hant/"/></url>
+  <url><loc>https://hyapps.app/quickwits/tr/</loc><lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://hyapps.app/quickwits/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://hyapps.app/quickwits/tr/"/></url>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://hyapps.app/quickwits/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hyapps.app/quickwits/ar/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://hyapps.app/quickwits/da/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hyapps.app/quickwits/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hyapps.app/quickwits/es/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://hyapps.app/quickwits/fi/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hyapps.app/quickwits/fr/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://hyapps.app/quickwits/he/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://hyapps.app/quickwits/hi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hyapps.app/quickwits/id/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://hyapps.app/quickwits/it/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://hyapps.app/quickwits/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://hyapps.app/quickwits/ko/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://hyapps.app/quickwits/nb/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://hyapps.app/quickwits/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://hyapps.app/quickwits/pl/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hyapps.app/quickwits/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://hyapps.app/quickwits/ru/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://hyapps.app/quickwits/sv/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://hyapps.app/quickwits/th/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://hyapps.app/quickwits/uk/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hyapps.app/quickwits/vi/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hyapps.app/quickwits/zh-hans/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://hyapps.app/quickwits/zh-hant/"/></url>
+  <url><loc>https://hyapps.app/quickwits/ar/</loc><lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hyapps.app/quickwits/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://hyapps.app/quickwits/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hyapps.app/quickwits/ar/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://hyapps.app/quickwits/da/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hyapps.app/quickwits/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hyapps.app/quickwits/es/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://hyapps.app/quickwits/fi/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hyapps.app/quickwits/fr/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://hyapps.app/quickwits/he/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://hyapps.app/quickwits/hi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hyapps.app/quickwits/id/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://hyapps.app/quickwits/it/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://hyapps.app/quickwits/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://hyapps.app/quickwits/ko/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://hyapps.app/quickwits/nb/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://hyapps.app/quickwits/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://hyapps.app/quickwits/pl/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hyapps.app/quickwits/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://hyapps.app/quickwits/ru/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://hyapps.app/quickwits/sv/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://hyapps.app/quickwits/th/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://hyapps.app/quickwits/uk/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hyapps.app/quickwits/vi/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hyapps.app/quickwits/zh-hans/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://hyapps.app/quickwits/zh-hant/"/></url>
+  <url><loc>https://hyapps.app/quickwits/da/</loc><lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hyapps.app/quickwits/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://hyapps.app/quickwits/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hyapps.app/quickwits/ar/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://hyapps.app/quickwits/da/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hyapps.app/quickwits/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hyapps.app/quickwits/es/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://hyapps.app/quickwits/fi/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hyapps.app/quickwits/fr/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://hyapps.app/quickwits/he/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://hyapps.app/quickwits/hi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hyapps.app/quickwits/id/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://hyapps.app/quickwits/it/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://hyapps.app/quickwits/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://hyapps.app/quickwits/ko/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://hyapps.app/quickwits/nb/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://hyapps.app/quickwits/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://hyapps.app/quickwits/pl/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hyapps.app/quickwits/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://hyapps.app/quickwits/ru/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://hyapps.app/quickwits/sv/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://hyapps.app/quickwits/th/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://hyapps.app/quickwits/uk/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hyapps.app/quickwits/vi/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hyapps.app/quickwits/zh-hans/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://hyapps.app/quickwits/zh-hant/"/></url>
+  <url><loc>https://hyapps.app/quickwits/de/</loc><lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hyapps.app/quickwits/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://hyapps.app/quickwits/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hyapps.app/quickwits/ar/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://hyapps.app/quickwits/da/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hyapps.app/quickwits/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hyapps.app/quickwits/es/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://hyapps.app/quickwits/fi/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hyapps.app/quickwits/fr/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://hyapps.app/quickwits/he/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://hyapps.app/quickwits/hi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hyapps.app/quickwits/id/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://hyapps.app/quickwits/it/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://hyapps.app/quickwits/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://hyapps.app/quickwits/ko/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://hyapps.app/quickwits/nb/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://hyapps.app/quickwits/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://hyapps.app/quickwits/pl/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hyapps.app/quickwits/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://hyapps.app/quickwits/ru/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://hyapps.app/quickwits/sv/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://hyapps.app/quickwits/th/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://hyapps.app/quickwits/uk/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hyapps.app/quickwits/vi/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hyapps.app/quickwits/zh-hans/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://hyapps.app/quickwits/zh-hant/"/></url>
+  <url><loc>https://hyapps.app/quickwits/es/</loc><lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hyapps.app/quickwits/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://hyapps.app/quickwits/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hyapps.app/quickwits/ar/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://hyapps.app/quickwits/da/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hyapps.app/quickwits/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hyapps.app/quickwits/es/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://hyapps.app/quickwits/fi/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hyapps.app/quickwits/fr/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://hyapps.app/quickwits/he/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://hyapps.app/quickwits/hi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hyapps.app/quickwits/id/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://hyapps.app/quickwits/it/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://hyapps.app/quickwits/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://hyapps.app/quickwits/ko/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://hyapps.app/quickwits/nb/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://hyapps.app/quickwits/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://hyapps.app/quickwits/pl/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hyapps.app/quickwits/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://hyapps.app/quickwits/ru/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://hyapps.app/quickwits/sv/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://hyapps.app/quickwits/th/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://hyapps.app/quickwits/uk/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hyapps.app/quickwits/vi/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hyapps.app/quickwits/zh-hans/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://hyapps.app/quickwits/zh-hant/"/></url>
+  <url><loc>https://hyapps.app/quickwits/fi/</loc><lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hyapps.app/quickwits/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://hyapps.app/quickwits/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hyapps.app/quickwits/ar/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://hyapps.app/quickwits/da/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hyapps.app/quickwits/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hyapps.app/quickwits/es/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://hyapps.app/quickwits/fi/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hyapps.app/quickwits/fr/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://hyapps.app/quickwits/he/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://hyapps.app/quickwits/hi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hyapps.app/quickwits/id/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://hyapps.app/quickwits/it/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://hyapps.app/quickwits/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://hyapps.app/quickwits/ko/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://hyapps.app/quickwits/nb/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://hyapps.app/quickwits/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://hyapps.app/quickwits/pl/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hyapps.app/quickwits/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://hyapps.app/quickwits/ru/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://hyapps.app/quickwits/sv/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://hyapps.app/quickwits/th/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://hyapps.app/quickwits/uk/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hyapps.app/quickwits/vi/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hyapps.app/quickwits/zh-hans/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://hyapps.app/quickwits/zh-hant/"/></url>
+  <url><loc>https://hyapps.app/quickwits/fr/</loc><lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hyapps.app/quickwits/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://hyapps.app/quickwits/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hyapps.app/quickwits/ar/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://hyapps.app/quickwits/da/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hyapps.app/quickwits/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hyapps.app/quickwits/es/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://hyapps.app/quickwits/fi/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hyapps.app/quickwits/fr/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://hyapps.app/quickwits/he/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://hyapps.app/quickwits/hi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hyapps.app/quickwits/id/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://hyapps.app/quickwits/it/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://hyapps.app/quickwits/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://hyapps.app/quickwits/ko/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://hyapps.app/quickwits/nb/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://hyapps.app/quickwits/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://hyapps.app/quickwits/pl/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hyapps.app/quickwits/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://hyapps.app/quickwits/ru/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://hyapps.app/quickwits/sv/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://hyapps.app/quickwits/th/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://hyapps.app/quickwits/uk/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hyapps.app/quickwits/vi/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hyapps.app/quickwits/zh-hans/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://hyapps.app/quickwits/zh-hant/"/></url>
+  <url><loc>https://hyapps.app/quickwits/he/</loc><lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hyapps.app/quickwits/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://hyapps.app/quickwits/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hyapps.app/quickwits/ar/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://hyapps.app/quickwits/da/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hyapps.app/quickwits/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hyapps.app/quickwits/es/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://hyapps.app/quickwits/fi/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hyapps.app/quickwits/fr/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://hyapps.app/quickwits/he/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://hyapps.app/quickwits/hi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hyapps.app/quickwits/id/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://hyapps.app/quickwits/it/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://hyapps.app/quickwits/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://hyapps.app/quickwits/ko/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://hyapps.app/quickwits/nb/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://hyapps.app/quickwits/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://hyapps.app/quickwits/pl/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hyapps.app/quickwits/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://hyapps.app/quickwits/ru/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://hyapps.app/quickwits/sv/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://hyapps.app/quickwits/th/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://hyapps.app/quickwits/uk/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hyapps.app/quickwits/vi/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hyapps.app/quickwits/zh-hans/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://hyapps.app/quickwits/zh-hant/"/></url>
+  <url><loc>https://hyapps.app/quickwits/hi/</loc><lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hyapps.app/quickwits/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://hyapps.app/quickwits/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hyapps.app/quickwits/ar/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://hyapps.app/quickwits/da/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hyapps.app/quickwits/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hyapps.app/quickwits/es/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://hyapps.app/quickwits/fi/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hyapps.app/quickwits/fr/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://hyapps.app/quickwits/he/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://hyapps.app/quickwits/hi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hyapps.app/quickwits/id/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://hyapps.app/quickwits/it/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://hyapps.app/quickwits/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://hyapps.app/quickwits/ko/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://hyapps.app/quickwits/nb/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://hyapps.app/quickwits/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://hyapps.app/quickwits/pl/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hyapps.app/quickwits/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://hyapps.app/quickwits/ru/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://hyapps.app/quickwits/sv/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://hyapps.app/quickwits/th/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://hyapps.app/quickwits/uk/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hyapps.app/quickwits/vi/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hyapps.app/quickwits/zh-hans/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://hyapps.app/quickwits/zh-hant/"/></url>
+  <url><loc>https://hyapps.app/quickwits/id/</loc><lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hyapps.app/quickwits/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://hyapps.app/quickwits/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hyapps.app/quickwits/ar/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://hyapps.app/quickwits/da/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hyapps.app/quickwits/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hyapps.app/quickwits/es/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://hyapps.app/quickwits/fi/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hyapps.app/quickwits/fr/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://hyapps.app/quickwits/he/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://hyapps.app/quickwits/hi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hyapps.app/quickwits/id/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://hyapps.app/quickwits/it/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://hyapps.app/quickwits/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://hyapps.app/quickwits/ko/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://hyapps.app/quickwits/nb/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://hyapps.app/quickwits/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://hyapps.app/quickwits/pl/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hyapps.app/quickwits/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://hyapps.app/quickwits/ru/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://hyapps.app/quickwits/sv/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://hyapps.app/quickwits/th/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://hyapps.app/quickwits/uk/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hyapps.app/quickwits/vi/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hyapps.app/quickwits/zh-hans/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://hyapps.app/quickwits/zh-hant/"/></url>
+  <url><loc>https://hyapps.app/quickwits/it/</loc><lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hyapps.app/quickwits/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://hyapps.app/quickwits/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hyapps.app/quickwits/ar/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://hyapps.app/quickwits/da/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hyapps.app/quickwits/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hyapps.app/quickwits/es/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://hyapps.app/quickwits/fi/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hyapps.app/quickwits/fr/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://hyapps.app/quickwits/he/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://hyapps.app/quickwits/hi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hyapps.app/quickwits/id/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://hyapps.app/quickwits/it/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://hyapps.app/quickwits/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://hyapps.app/quickwits/ko/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://hyapps.app/quickwits/nb/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://hyapps.app/quickwits/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://hyapps.app/quickwits/pl/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hyapps.app/quickwits/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://hyapps.app/quickwits/ru/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://hyapps.app/quickwits/sv/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://hyapps.app/quickwits/th/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://hyapps.app/quickwits/uk/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hyapps.app/quickwits/vi/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hyapps.app/quickwits/zh-hans/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://hyapps.app/quickwits/zh-hant/"/></url>
+  <url><loc>https://hyapps.app/quickwits/ja/</loc><lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hyapps.app/quickwits/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://hyapps.app/quickwits/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hyapps.app/quickwits/ar/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://hyapps.app/quickwits/da/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hyapps.app/quickwits/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hyapps.app/quickwits/es/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://hyapps.app/quickwits/fi/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hyapps.app/quickwits/fr/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://hyapps.app/quickwits/he/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://hyapps.app/quickwits/hi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hyapps.app/quickwits/id/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://hyapps.app/quickwits/it/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://hyapps.app/quickwits/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://hyapps.app/quickwits/ko/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://hyapps.app/quickwits/nb/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://hyapps.app/quickwits/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://hyapps.app/quickwits/pl/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hyapps.app/quickwits/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://hyapps.app/quickwits/ru/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://hyapps.app/quickwits/sv/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://hyapps.app/quickwits/th/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://hyapps.app/quickwits/uk/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hyapps.app/quickwits/vi/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hyapps.app/quickwits/zh-hans/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://hyapps.app/quickwits/zh-hant/"/></url>
+  <url><loc>https://hyapps.app/quickwits/ko/</loc><lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hyapps.app/quickwits/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://hyapps.app/quickwits/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hyapps.app/quickwits/ar/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://hyapps.app/quickwits/da/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hyapps.app/quickwits/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hyapps.app/quickwits/es/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://hyapps.app/quickwits/fi/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hyapps.app/quickwits/fr/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://hyapps.app/quickwits/he/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://hyapps.app/quickwits/hi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hyapps.app/quickwits/id/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://hyapps.app/quickwits/it/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://hyapps.app/quickwits/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://hyapps.app/quickwits/ko/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://hyapps.app/quickwits/nb/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://hyapps.app/quickwits/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://hyapps.app/quickwits/pl/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hyapps.app/quickwits/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://hyapps.app/quickwits/ru/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://hyapps.app/quickwits/sv/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://hyapps.app/quickwits/th/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://hyapps.app/quickwits/uk/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hyapps.app/quickwits/vi/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hyapps.app/quickwits/zh-hans/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://hyapps.app/quickwits/zh-hant/"/></url>
+  <url><loc>https://hyapps.app/quickwits/nb/</loc><lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hyapps.app/quickwits/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://hyapps.app/quickwits/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hyapps.app/quickwits/ar/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://hyapps.app/quickwits/da/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hyapps.app/quickwits/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hyapps.app/quickwits/es/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://hyapps.app/quickwits/fi/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hyapps.app/quickwits/fr/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://hyapps.app/quickwits/he/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://hyapps.app/quickwits/hi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hyapps.app/quickwits/id/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://hyapps.app/quickwits/it/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://hyapps.app/quickwits/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://hyapps.app/quickwits/ko/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://hyapps.app/quickwits/nb/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://hyapps.app/quickwits/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://hyapps.app/quickwits/pl/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hyapps.app/quickwits/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://hyapps.app/quickwits/ru/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://hyapps.app/quickwits/sv/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://hyapps.app/quickwits/th/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://hyapps.app/quickwits/uk/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hyapps.app/quickwits/vi/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hyapps.app/quickwits/zh-hans/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://hyapps.app/quickwits/zh-hant/"/></url>
+  <url><loc>https://hyapps.app/quickwits/nl/</loc><lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hyapps.app/quickwits/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://hyapps.app/quickwits/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hyapps.app/quickwits/ar/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://hyapps.app/quickwits/da/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hyapps.app/quickwits/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hyapps.app/quickwits/es/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://hyapps.app/quickwits/fi/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hyapps.app/quickwits/fr/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://hyapps.app/quickwits/he/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://hyapps.app/quickwits/hi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hyapps.app/quickwits/id/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://hyapps.app/quickwits/it/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://hyapps.app/quickwits/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://hyapps.app/quickwits/ko/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://hyapps.app/quickwits/nb/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://hyapps.app/quickwits/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://hyapps.app/quickwits/pl/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hyapps.app/quickwits/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://hyapps.app/quickwits/ru/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://hyapps.app/quickwits/sv/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://hyapps.app/quickwits/th/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://hyapps.app/quickwits/uk/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hyapps.app/quickwits/vi/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hyapps.app/quickwits/zh-hans/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://hyapps.app/quickwits/zh-hant/"/></url>
+  <url><loc>https://hyapps.app/quickwits/pl/</loc><lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hyapps.app/quickwits/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://hyapps.app/quickwits/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hyapps.app/quickwits/ar/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://hyapps.app/quickwits/da/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hyapps.app/quickwits/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hyapps.app/quickwits/es/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://hyapps.app/quickwits/fi/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hyapps.app/quickwits/fr/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://hyapps.app/quickwits/he/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://hyapps.app/quickwits/hi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hyapps.app/quickwits/id/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://hyapps.app/quickwits/it/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://hyapps.app/quickwits/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://hyapps.app/quickwits/ko/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://hyapps.app/quickwits/nb/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://hyapps.app/quickwits/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://hyapps.app/quickwits/pl/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hyapps.app/quickwits/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://hyapps.app/quickwits/ru/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://hyapps.app/quickwits/sv/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://hyapps.app/quickwits/th/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://hyapps.app/quickwits/uk/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hyapps.app/quickwits/vi/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hyapps.app/quickwits/zh-hans/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://hyapps.app/quickwits/zh-hant/"/></url>
+  <url><loc>https://hyapps.app/quickwits/pt-br/</loc><lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hyapps.app/quickwits/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://hyapps.app/quickwits/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hyapps.app/quickwits/ar/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://hyapps.app/quickwits/da/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hyapps.app/quickwits/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hyapps.app/quickwits/es/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://hyapps.app/quickwits/fi/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hyapps.app/quickwits/fr/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://hyapps.app/quickwits/he/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://hyapps.app/quickwits/hi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hyapps.app/quickwits/id/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://hyapps.app/quickwits/it/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://hyapps.app/quickwits/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://hyapps.app/quickwits/ko/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://hyapps.app/quickwits/nb/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://hyapps.app/quickwits/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://hyapps.app/quickwits/pl/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hyapps.app/quickwits/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://hyapps.app/quickwits/ru/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://hyapps.app/quickwits/sv/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://hyapps.app/quickwits/th/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://hyapps.app/quickwits/uk/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hyapps.app/quickwits/vi/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hyapps.app/quickwits/zh-hans/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://hyapps.app/quickwits/zh-hant/"/></url>
+  <url><loc>https://hyapps.app/quickwits/ru/</loc><lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hyapps.app/quickwits/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://hyapps.app/quickwits/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hyapps.app/quickwits/ar/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://hyapps.app/quickwits/da/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hyapps.app/quickwits/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hyapps.app/quickwits/es/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://hyapps.app/quickwits/fi/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hyapps.app/quickwits/fr/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://hyapps.app/quickwits/he/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://hyapps.app/quickwits/hi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hyapps.app/quickwits/id/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://hyapps.app/quickwits/it/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://hyapps.app/quickwits/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://hyapps.app/quickwits/ko/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://hyapps.app/quickwits/nb/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://hyapps.app/quickwits/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://hyapps.app/quickwits/pl/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hyapps.app/quickwits/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://hyapps.app/quickwits/ru/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://hyapps.app/quickwits/sv/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://hyapps.app/quickwits/th/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://hyapps.app/quickwits/uk/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hyapps.app/quickwits/vi/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hyapps.app/quickwits/zh-hans/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://hyapps.app/quickwits/zh-hant/"/></url>
+  <url><loc>https://hyapps.app/quickwits/sv/</loc><lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hyapps.app/quickwits/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://hyapps.app/quickwits/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hyapps.app/quickwits/ar/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://hyapps.app/quickwits/da/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hyapps.app/quickwits/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hyapps.app/quickwits/es/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://hyapps.app/quickwits/fi/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hyapps.app/quickwits/fr/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://hyapps.app/quickwits/he/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://hyapps.app/quickwits/hi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hyapps.app/quickwits/id/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://hyapps.app/quickwits/it/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://hyapps.app/quickwits/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://hyapps.app/quickwits/ko/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://hyapps.app/quickwits/nb/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://hyapps.app/quickwits/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://hyapps.app/quickwits/pl/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hyapps.app/quickwits/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://hyapps.app/quickwits/ru/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://hyapps.app/quickwits/sv/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://hyapps.app/quickwits/th/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://hyapps.app/quickwits/uk/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hyapps.app/quickwits/vi/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hyapps.app/quickwits/zh-hans/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://hyapps.app/quickwits/zh-hant/"/></url>
+  <url><loc>https://hyapps.app/quickwits/th/</loc><lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hyapps.app/quickwits/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://hyapps.app/quickwits/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hyapps.app/quickwits/ar/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://hyapps.app/quickwits/da/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hyapps.app/quickwits/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hyapps.app/quickwits/es/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://hyapps.app/quickwits/fi/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hyapps.app/quickwits/fr/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://hyapps.app/quickwits/he/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://hyapps.app/quickwits/hi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hyapps.app/quickwits/id/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://hyapps.app/quickwits/it/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://hyapps.app/quickwits/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://hyapps.app/quickwits/ko/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://hyapps.app/quickwits/nb/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://hyapps.app/quickwits/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://hyapps.app/quickwits/pl/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hyapps.app/quickwits/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://hyapps.app/quickwits/ru/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://hyapps.app/quickwits/sv/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://hyapps.app/quickwits/th/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://hyapps.app/quickwits/uk/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hyapps.app/quickwits/vi/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hyapps.app/quickwits/zh-hans/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://hyapps.app/quickwits/zh-hant/"/></url>
+  <url><loc>https://hyapps.app/quickwits/uk/</loc><lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hyapps.app/quickwits/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://hyapps.app/quickwits/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hyapps.app/quickwits/ar/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://hyapps.app/quickwits/da/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hyapps.app/quickwits/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hyapps.app/quickwits/es/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://hyapps.app/quickwits/fi/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hyapps.app/quickwits/fr/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://hyapps.app/quickwits/he/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://hyapps.app/quickwits/hi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hyapps.app/quickwits/id/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://hyapps.app/quickwits/it/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://hyapps.app/quickwits/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://hyapps.app/quickwits/ko/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://hyapps.app/quickwits/nb/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://hyapps.app/quickwits/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://hyapps.app/quickwits/pl/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hyapps.app/quickwits/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://hyapps.app/quickwits/ru/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://hyapps.app/quickwits/sv/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://hyapps.app/quickwits/th/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://hyapps.app/quickwits/uk/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hyapps.app/quickwits/vi/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hyapps.app/quickwits/zh-hans/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://hyapps.app/quickwits/zh-hant/"/></url>
+  <url><loc>https://hyapps.app/quickwits/vi/</loc><lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hyapps.app/quickwits/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://hyapps.app/quickwits/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hyapps.app/quickwits/ar/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://hyapps.app/quickwits/da/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hyapps.app/quickwits/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hyapps.app/quickwits/es/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://hyapps.app/quickwits/fi/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hyapps.app/quickwits/fr/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://hyapps.app/quickwits/he/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://hyapps.app/quickwits/hi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hyapps.app/quickwits/id/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://hyapps.app/quickwits/it/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://hyapps.app/quickwits/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://hyapps.app/quickwits/ko/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://hyapps.app/quickwits/nb/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://hyapps.app/quickwits/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://hyapps.app/quickwits/pl/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hyapps.app/quickwits/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://hyapps.app/quickwits/ru/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://hyapps.app/quickwits/sv/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://hyapps.app/quickwits/th/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://hyapps.app/quickwits/uk/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hyapps.app/quickwits/vi/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hyapps.app/quickwits/zh-hans/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://hyapps.app/quickwits/zh-hant/"/></url>
+  <url><loc>https://hyapps.app/quickwits/zh-hans/</loc><lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hyapps.app/quickwits/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://hyapps.app/quickwits/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hyapps.app/quickwits/ar/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://hyapps.app/quickwits/da/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hyapps.app/quickwits/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hyapps.app/quickwits/es/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://hyapps.app/quickwits/fi/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hyapps.app/quickwits/fr/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://hyapps.app/quickwits/he/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://hyapps.app/quickwits/hi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hyapps.app/quickwits/id/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://hyapps.app/quickwits/it/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://hyapps.app/quickwits/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://hyapps.app/quickwits/ko/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://hyapps.app/quickwits/nb/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://hyapps.app/quickwits/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://hyapps.app/quickwits/pl/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hyapps.app/quickwits/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://hyapps.app/quickwits/ru/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://hyapps.app/quickwits/sv/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://hyapps.app/quickwits/th/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://hyapps.app/quickwits/uk/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hyapps.app/quickwits/vi/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hyapps.app/quickwits/zh-hans/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://hyapps.app/quickwits/zh-hant/"/></url>
+  <url><loc>https://hyapps.app/quickwits/zh-hant/</loc><lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hyapps.app/quickwits/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://hyapps.app/quickwits/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://hyapps.app/quickwits/ar/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://hyapps.app/quickwits/da/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hyapps.app/quickwits/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hyapps.app/quickwits/es/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://hyapps.app/quickwits/fi/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hyapps.app/quickwits/fr/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://hyapps.app/quickwits/he/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://hyapps.app/quickwits/hi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://hyapps.app/quickwits/id/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://hyapps.app/quickwits/it/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://hyapps.app/quickwits/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://hyapps.app/quickwits/ko/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://hyapps.app/quickwits/nb/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://hyapps.app/quickwits/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://hyapps.app/quickwits/pl/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://hyapps.app/quickwits/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://hyapps.app/quickwits/ru/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://hyapps.app/quickwits/sv/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://hyapps.app/quickwits/th/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://hyapps.app/quickwits/uk/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://hyapps.app/quickwits/vi/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://hyapps.app/quickwits/zh-hans/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://hyapps.app/quickwits/zh-hant/"/></url>
   <url><loc>https://hyapps.app/quickwits/privacy.html</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://hyapps.app/brickhaven/</loc><lastmod>2026-11-30</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://hyapps.app/brickhaven/"/>
@@ -69,10 +713,10 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://hyapps.app/birbdoku/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://hyapps.app/birbdoku/tr/"/></url>
   <url><loc>https://hyapps.app/birbdoku/privacy.html</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://hyapps.app/press/</loc><lastmod>2026-12-23</lastmod>
+  <url><loc>https://hyapps.app/press/</loc><lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://hyapps.app/press/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://hyapps.app/tr/press/"/></url>
-  <url><loc>https://hyapps.app/tr/press/</loc><lastmod>2026-12-23</lastmod>
+  <url><loc>https://hyapps.app/tr/press/</loc><lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://hyapps.app/press/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://hyapps.app/tr/press/"/></url>
   <url><loc>https://hyapps.app/besmele/</loc><lastmod>2026-11-30</lastmod>
@@ -949,18 +1593,72 @@
   <url><loc>https://hyapps.app/piecefully/tr/baslangic-rehberi/</loc><lastmod>2026-11-30</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://hyapps.app/piecefully/beginners-guide/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://hyapps.app/piecefully/tr/baslangic-rehberi/"/></url>
-  <url><loc>https://hyapps.app/quickwits/faq/</loc><lastmod>2026-12-05</lastmod>
+  <url><loc>https://hyapps.app/quickwits/faq/</loc><lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://hyapps.app/quickwits/faq/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://hyapps.app/quickwits/tr/sss/"/></url>
-  <url><loc>https://hyapps.app/quickwits/tr/sss/</loc><lastmod>2026-12-05</lastmod>
+  <url><loc>https://hyapps.app/quickwits/tr/sss/</loc><lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://hyapps.app/quickwits/faq/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://hyapps.app/quickwits/tr/sss/"/></url>
-  <url><loc>https://hyapps.app/quickwits/best-party-games-iphone/</loc><lastmod>2026-12-05</lastmod>
+  <url><loc>https://hyapps.app/quickwits/best-party-games-iphone/</loc><lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://hyapps.app/quickwits/best-party-games-iphone/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://hyapps.app/quickwits/tr/en-iyi-parti-oyunlari/"/></url>
-  <url><loc>https://hyapps.app/quickwits/tr/en-iyi-parti-oyunlari/</loc><lastmod>2026-12-05</lastmod>
+  <url><loc>https://hyapps.app/quickwits/tr/en-iyi-parti-oyunlari/</loc><lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://hyapps.app/quickwits/best-party-games-iphone/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://hyapps.app/quickwits/tr/en-iyi-parti-oyunlari/"/></url>
+  <url><loc>https://hyapps.app/quickwits/who-am-i-game/</loc><lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hyapps.app/quickwits/who-am-i-game/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://hyapps.app/quickwits/tr/ben-kimim-oyunu/"/></url>
+  <url><loc>https://hyapps.app/quickwits/tr/ben-kimim-oyunu/</loc><lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hyapps.app/quickwits/who-am-i-game/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://hyapps.app/quickwits/tr/ben-kimim-oyunu/"/></url>
+  <url><loc>https://hyapps.app/quickwits/yes-or-no-questions-who-am-i/</loc><lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hyapps.app/quickwits/yes-or-no-questions-who-am-i/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://hyapps.app/quickwits/tr/ben-kimim-oyunu-sorulari/"/></url>
+  <url><loc>https://hyapps.app/quickwits/tr/ben-kimim-oyunu-sorulari/</loc><lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hyapps.app/quickwits/yes-or-no-questions-who-am-i/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://hyapps.app/quickwits/tr/ben-kimim-oyunu-sorulari/"/></url>
+  <url><loc>https://hyapps.app/quickwits/games-like-heads-up/</loc><lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hyapps.app/quickwits/games-like-heads-up/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://hyapps.app/quickwits/tr/heads-up-nebuu-benzeri-oyunlar/"/></url>
+  <url><loc>https://hyapps.app/quickwits/tr/heads-up-nebuu-benzeri-oyunlar/</loc><lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hyapps.app/quickwits/games-like-heads-up/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://hyapps.app/quickwits/tr/heads-up-nebuu-benzeri-oyunlar/"/></url>
+  <url><loc>https://hyapps.app/quickwits/games-to-play-on-facetime/</loc><lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hyapps.app/quickwits/games-to-play-on-facetime/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://hyapps.app/quickwits/tr/goruntulu-konusurken-oynanacak-oyunlar/"/></url>
+  <url><loc>https://hyapps.app/quickwits/tr/goruntulu-konusurken-oynanacak-oyunlar/</loc><lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hyapps.app/quickwits/games-to-play-on-facetime/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://hyapps.app/quickwits/tr/goruntulu-konusurken-oynanacak-oyunlar/"/></url>
+  <url><loc>https://hyapps.app/quickwits/party-games-by-number-of-players/</loc><lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hyapps.app/quickwits/party-games-by-number-of-players/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://hyapps.app/quickwits/tr/evde-oynanacak-oyunlar-kac-kisilik/"/></url>
+  <url><loc>https://hyapps.app/quickwits/tr/evde-oynanacak-oyunlar-kac-kisilik/</loc><lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hyapps.app/quickwits/party-games-by-number-of-players/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://hyapps.app/quickwits/tr/evde-oynanacak-oyunlar-kac-kisilik/"/></url>
+  <url><loc>https://hyapps.app/quickwits/party-games-no-equipment/</loc><lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hyapps.app/quickwits/party-games-no-equipment/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://hyapps.app/quickwits/tr/malzemesiz-parti-oyunlari/"/></url>
+  <url><loc>https://hyapps.app/quickwits/tr/malzemesiz-parti-oyunlari/</loc><lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hyapps.app/quickwits/party-games-no-equipment/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://hyapps.app/quickwits/tr/malzemesiz-parti-oyunlari/"/></url>
+  <url><loc>https://hyapps.app/quickwits/new-years-eve-party-games/</loc><lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hyapps.app/quickwits/new-years-eve-party-games/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://hyapps.app/quickwits/tr/yilbasinda-oynanacak-oyunlar/"/></url>
+  <url><loc>https://hyapps.app/quickwits/tr/yilbasinda-oynanacak-oyunlar/</loc><lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hyapps.app/quickwits/new-years-eve-party-games/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://hyapps.app/quickwits/tr/yilbasinda-oynanacak-oyunlar/"/></url>
+  <url><loc>https://hyapps.app/quickwits/icebreaker-games-for-small-groups/</loc><lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hyapps.app/quickwits/icebreaker-games-for-small-groups/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://hyapps.app/quickwits/tr/tanisma-oyunlari/"/></url>
+  <url><loc>https://hyapps.app/quickwits/tr/tanisma-oyunlari/</loc><lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hyapps.app/quickwits/icebreaker-games-for-small-groups/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://hyapps.app/quickwits/tr/tanisma-oyunlari/"/></url>
+  <url><loc>https://hyapps.app/quickwits/all-mini-games/</loc><lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hyapps.app/quickwits/all-mini-games/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://hyapps.app/quickwits/tr/tum-oyunlar/"/></url>
+  <url><loc>https://hyapps.app/quickwits/tr/tum-oyunlar/</loc><lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hyapps.app/quickwits/all-mini-games/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://hyapps.app/quickwits/tr/tum-oyunlar/"/></url>
   <url><loc>https://hyapps.app/petshopboss/faq/</loc><lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://hyapps.app/petshopboss/faq/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://hyapps.app/petshopboss/tr/sss/"/></url>

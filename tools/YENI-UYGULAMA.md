@@ -119,3 +119,13 @@ Rehberler `tools/antvale_guides.py`: SSS, "en iyi karınca oyunları" karşıla�
 hatırlatmalar; llms.txt satırı ve rehberleri. IndexNow gönderildi; **Bing URL Submission yapılmadı** (Hakan'ın Chrome'u gerekir). Onay gelince: `build_antvale.py`
 `LIVE = True` → antvale + press + guides + llms; llms.txt ve ana sayfalardaki "Coming soon/Yakında" elle kaldırılır. Denge değişirse süre (2,5 saat), yenilgi kuralı
 ve başarım sayısı (14) SSS, rehber, tanıtım ve llms.txt'te güncellenir.
+
+### Quick Wits 2026-12-24 (1.2 onayından önce, Hakan istedi)
+- Kart modu (Alnımda Ne Var?) tanıtımda, SSS'de, karşılaştırmada, llms.txt'de, basında ve ana sayfalarda; "1.2 ile geliyor" notuyla.
+- 9 yeni rehber × EN/TR (`tools/quickwits_guides.py`): Ben Kimim (tarayıcıda çalışan kelime kartları + 360 kelime), evet/hayır soruları (kart verisinden
+  ölçülmüş), Heads Up/Nebuu benzerleri, görüntülü konuşma, kişi sayısı, malzemesiz, yılbaşı, tanışma, 87 oyunun listesi. Konular Google arama önerilerinden seçildi.
+- 23 dilde tanıtım sayfası `/quickwits/<dil>/` (`tools/quickwits_langs.py`, metinler mağaza metinlerinden).
+- Veri `tools/quickwits_data.json` ← `python3 -I tools/export_quickwits.py` (oyun, kart ya da mağaza metni değişince yeniden çalıştır).
+- **1.2 yayınlanınca:** `python3 -I tools/quickwits_release.py` (sürümü App Store'dan denetler, "geliyor" notlarını kaldırır, yeniden üretir) → push → yazdırdığı indexnow komutu.
+- Bing URL Submission yapılmadı (Hakan'ın Chrome'u gerekir).
+- Yılbaşı rehberi her yıl kasımda gözden geçirilsin.
