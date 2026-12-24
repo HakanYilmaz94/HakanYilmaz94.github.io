@@ -129,3 +129,8 @@ ve başarım sayısı (14) SSS, rehber, tanıtım ve llms.txt'te güncellenir.
 - **1.2 haline 2026-12-24'te onaydan önce çevrildi** (Hakan istedi; onayda yapılacak iş yok, ret gelirse `v12_live` false + llms.txt notu). Kullanılan betik: `python3 -I tools/quickwits_release.py --force` (sürümü App Store'dan denetler, "geliyor" notlarını kaldırır, yeniden üretir) → push → yazdırdığı indexnow komutu.
 - Bing URL Submission 2026-12-24: 53 adres (hepsi). Kutu form doldurmayı kabul etmiyor, klavyeyle yazmak gerekiyor.
 - Yılbaşı rehberi her yıl kasımda gözden geçirilsin.
+
+### Quick Wits: "Stuck On Me" araması 2026-12-25
+Stuck On Me, Flintfeather'ın Steam'deki (yalnız Windows, 10 Aralık 2026) alın kartı oyunu. `/quickwits/games-like-stuck-on-me/` +
+`/quickwits/tr/stuck-on-me-benzeri-oyunlar/` (karşılaştırma, `quickwits_guides.py` "stuckonme"), SSS'ye birer soru, llms.txt. Bilgiler
+Steam sayfasından; telefona/Mac'e çıkarsa "yalnız Windows" cümlelerini güncelle. Bing URL Submission henüz yapılmadı.

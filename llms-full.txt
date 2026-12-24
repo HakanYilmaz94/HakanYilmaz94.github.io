@@ -741,6 +741,9 @@ A: Yes. Reaction times are measured on each player's own phone, and every phone 
 Q: What kinds of games are there?
 A: Reflex duels (Quick Draw, Balloon Pop, Colour Trap), visual games (Dot Flash, Odd Shade), predictions (Will It Fall?, Billiards, What Year?, Map Pin), memory (Chimp Test, Where Was It?), rhythm and sound (Keep the Beat, Blow!), little cases (Detective, Code Breaker) and group games where your score depends on the others.
 
+Q: Is there a game like Stuck On Me for iPhone?
+A: Yes: Card on My Head in Quick Wits. Stuck On Me is a separate Windows game on Steam by another developer; ours uses the same forehead card idea on iPhone and iPad. Comparison: https://hyapps.app/quickwits/games-like-stuck-on-me/
+
 Q: Which card packs are free?
 A: Animals, Food, Jobs, At home and Countries are free for up to 4 players, and so is practice against the computer. The Party Pack opens all 15 packs and up to 8 players; in a room the host's pack is enough.
 

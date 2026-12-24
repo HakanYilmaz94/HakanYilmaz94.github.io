@@ -1800,13 +1800,13 @@
 "published": "2026-12-18"
 },
 "/quickwits/": {
-"hash": "d22591c5f8112318",
-"modified": "2026-12-24",
+"hash": "093380fae42218a7",
+"modified": "2026-12-25",
 "published": "2026-10-24"
 },
 "/quickwits/all-mini-games/": {
-"hash": "183c21b85f36a0a0",
-"modified": "2026-12-24",
+"hash": "5fd9131bcc909c62",
+"modified": "2026-12-25",
 "published": "2026-12-24"
 },
 "/quickwits/ar/": {
@@ -1815,8 +1815,8 @@
 "published": "2026-12-24"
 },
 "/quickwits/best-party-games-iphone/": {
-"hash": "3b721617cbb5b2b4",
-"modified": "2026-12-24",
+"hash": "42d8318373b5ec16",
+"modified": "2026-12-25",
 "published": "2026-12-05"
 },
 "/quickwits/da/": {
@@ -1835,8 +1835,8 @@
 "published": "2026-12-24"
 },
 "/quickwits/faq/": {
-"hash": "07e1e253fb5e8562",
-"modified": "2026-12-24",
+"hash": "e7b67ca580bdcdaf",
+"modified": "2026-12-25",
 "published": "2026-12-05"
 },
 "/quickwits/fi/": {
@@ -1850,13 +1850,18 @@
 "published": "2026-12-24"
 },
 "/quickwits/games-like-heads-up/": {
-"hash": "8430934feea0b7ea",
-"modified": "2026-12-24",
+"hash": "29c987ab6597eb14",
+"modified": "2026-12-25",
 "published": "2026-12-24"
 },
+"/quickwits/games-like-stuck-on-me/": {
+"hash": "3b3910a5aad45f0f",
+"modified": "2026-12-25",
+"published": "2026-12-25"
+},
 "/quickwits/games-to-play-on-facetime/": {
-"hash": "f1ee0cae18ce6202",
-"modified": "2026-12-24",
+"hash": "12641041b66ddf8d",
+"modified": "2026-12-25",
 "published": "2026-12-24"
 },
 "/quickwits/games-to-play-with-friends-on-one-phone/": {
@@ -1880,8 +1885,8 @@
 "published": "2026-12-24"
 },
 "/quickwits/icebreaker-games-for-small-groups/": {
-"hash": "d067169acaaabe04",
-"modified": "2026-12-24",
+"hash": "b7d80a809b99619b",
+"modified": "2026-12-25",
 "published": "2026-12-24"
 },
 "/quickwits/id/": {
@@ -1910,8 +1915,8 @@
 "published": "2026-12-24"
 },
 "/quickwits/new-years-eve-party-games/": {
-"hash": "bf6b67262245da9b",
-"modified": "2026-12-24",
+"hash": "5a812161de8482b0",
+"modified": "2026-12-25",
 "published": "2026-12-24"
 },
 "/quickwits/nl/": {
@@ -1920,13 +1925,13 @@
 "published": "2026-12-24"
 },
 "/quickwits/party-games-by-number-of-players/": {
-"hash": "e4d02fa077db6496",
-"modified": "2026-12-24",
+"hash": "fbbfcc0a2670c96d",
+"modified": "2026-12-25",
 "published": "2026-12-24"
 },
 "/quickwits/party-games-no-equipment/": {
-"hash": "e0e3a04ec3599619",
-"modified": "2026-12-24",
+"hash": "b5c20e541d96a666",
+"modified": "2026-12-25",
 "published": "2026-12-24"
 },
 "/quickwits/pl/": {
@@ -1965,43 +1970,43 @@
 "published": "2026-12-24"
 },
 "/quickwits/tr/": {
-"hash": "90e7ae679b686c25",
-"modified": "2026-12-24",
+"hash": "291cec80fd09fd3f",
+"modified": "2026-12-25",
 "published": "2026-10-24"
 },
 "/quickwits/tr/ben-kimim-oyunu-sorulari/": {
-"hash": "7da83e647dc84b91",
-"modified": "2026-12-24",
+"hash": "c96609777bd5320a",
+"modified": "2026-12-25",
 "published": "2026-12-24"
 },
 "/quickwits/tr/ben-kimim-oyunu/": {
-"hash": "4427560986aa44ff",
-"modified": "2026-12-24",
+"hash": "e0f58f0a141b911d",
+"modified": "2026-12-25",
 "published": "2026-12-24"
 },
 "/quickwits/tr/en-iyi-parti-oyunlari/": {
-"hash": "4f9a748877d67c39",
-"modified": "2026-12-24",
+"hash": "f8a33e2da2a795db",
+"modified": "2026-12-25",
 "published": "2026-12-05"
 },
 "/quickwits/tr/evde-oynanacak-oyunlar-kac-kisilik/": {
-"hash": "a77ad52896b2aac5",
-"modified": "2026-12-24",
+"hash": "e6bfdba16699f50e",
+"modified": "2026-12-25",
 "published": "2026-12-24"
 },
 "/quickwits/tr/goruntulu-konusurken-oynanacak-oyunlar/": {
-"hash": "a58f0f93168fce92",
-"modified": "2026-12-24",
+"hash": "1760e197c51d804e",
+"modified": "2026-12-25",
 "published": "2026-12-24"
 },
 "/quickwits/tr/heads-up-nebuu-benzeri-oyunlar/": {
-"hash": "99bca55a7d1e8136",
-"modified": "2026-12-24",
+"hash": "1d3a8e4f587c63b7",
+"modified": "2026-12-25",
 "published": "2026-12-24"
 },
 "/quickwits/tr/malzemesiz-parti-oyunlari/": {
-"hash": "e4f6d7371d3a6ce2",
-"modified": "2026-12-24",
+"hash": "9f54f1cbc6e396a0",
+"modified": "2026-12-25",
 "published": "2026-12-24"
 },
 "/quickwits/tr/oyun-gecesi-grup-oyunlari/": {
@@ -2015,13 +2020,18 @@
 "published": "2026-10-29"
 },
 "/quickwits/tr/sss/": {
-"hash": "07261d27b5898c61",
-"modified": "2026-12-24",
+"hash": "3465cb151b34970b",
+"modified": "2026-12-25",
 "published": "2026-12-05"
 },
+"/quickwits/tr/stuck-on-me-benzeri-oyunlar/": {
+"hash": "355d85e736f4be6a",
+"modified": "2026-12-25",
+"published": "2026-12-25"
+},
 "/quickwits/tr/tanisma-oyunlari/": {
-"hash": "55a9a5eec412cd83",
-"modified": "2026-12-24",
+"hash": "be776cde827bcc74",
+"modified": "2026-12-25",
 "published": "2026-12-24"
 },
 "/quickwits/tr/tek-telefonla-oynanan-oyunlar/": {
@@ -2030,13 +2040,13 @@
 "published": "2026-10-29"
 },
 "/quickwits/tr/tum-oyunlar/": {
-"hash": "87cf0f1ff8ad46a5",
-"modified": "2026-12-24",
+"hash": "8d82493e222539a6",
+"modified": "2026-12-25",
 "published": "2026-12-24"
 },
 "/quickwits/tr/yilbasinda-oynanacak-oyunlar/": {
-"hash": "27263622829650ae",
-"modified": "2026-12-24",
+"hash": "25eac40ac4b41d56",
+"modified": "2026-12-25",
 "published": "2026-12-24"
 },
 "/quickwits/uk/": {
@@ -2050,13 +2060,13 @@
 "published": "2026-12-24"
 },
 "/quickwits/who-am-i-game/": {
-"hash": "39cee0b86da2c439",
-"modified": "2026-12-24",
+"hash": "d18638aef7e6fffe",
+"modified": "2026-12-25",
 "published": "2026-12-24"
 },
 "/quickwits/yes-or-no-questions-who-am-i/": {
-"hash": "bc55bd0a3cad2851",
-"modified": "2026-12-24",
+"hash": "1c52d17a298e2dfd",
+"modified": "2026-12-25",
 "published": "2026-12-24"
 },
 "/quickwits/zh-hans/": {
