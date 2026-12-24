@@ -126,6 +126,6 @@ ve başarım sayısı (14) SSS, rehber, tanıtım ve llms.txt'te güncellenir.
   ölçülmüş), Heads Up/Nebuu benzerleri, görüntülü konuşma, kişi sayısı, malzemesiz, yılbaşı, tanışma, 87 oyunun listesi. Konular Google arama önerilerinden seçildi.
 - 23 dilde tanıtım sayfası `/quickwits/<dil>/` (`tools/quickwits_langs.py`, metinler mağaza metinlerinden).
 - Veri `tools/quickwits_data.json` ← `python3 -I tools/export_quickwits.py` (oyun, kart ya da mağaza metni değişince yeniden çalıştır).
-- **1.2 yayınlanınca:** `python3 -I tools/quickwits_release.py` (sürümü App Store'dan denetler, "geliyor" notlarını kaldırır, yeniden üretir) → push → yazdırdığı indexnow komutu.
+- **1.2 haline 2026-12-24'te onaydan önce çevrildi** (Hakan istedi; onayda yapılacak iş yok, ret gelirse `v12_live` false + llms.txt notu). Kullanılan betik: `python3 -I tools/quickwits_release.py --force` (sürümü App Store'dan denetler, "geliyor" notlarını kaldırır, yeniden üretir) → push → yazdırdığı indexnow komutu.
 - Bing URL Submission yapılmadı (Hakan'ın Chrome'u gerekir).
 - Yılbaşı rehberi her yıl kasımda gözden geçirilsin.
