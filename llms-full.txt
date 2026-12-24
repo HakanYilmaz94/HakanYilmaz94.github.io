@@ -554,7 +554,7 @@ Q: What does Deluxe add?
 A: Deluxe includes the Whole Town plus supporter extras: four special brick colors for the Architect's Table (gold, marble, midnight blue and moss), a dog or cat companion that follows you around, and Rose's Garden decorations such as a gazebo, greenhouse, fountain and rose arch. If you already own the Whole Town you can upgrade to Deluxe.
 
 Q: Does Brickhaven have ads?
-A: Only in the free part: the two free buildings may show a short ad between sections, and the Brick Magnet can be extended with an optional rewarded video. The Whole Town (a one-time purchase) removes all ads. There are no energy bars and no timers that make you wait.
+A: Only in the free part: the two free buildings may show a short ad between sections. The Whole Town (a one-time purchase) removes all ads. There are no energy bars and no timers that make you wait.
 
 Q: Does it work without internet?
 A: Yes. Brickhaven plays fully offline, so it works on a plane, on the subway or anywhere without signal. Purchases, iCloud sync and Game Center use the internet when it is there.
