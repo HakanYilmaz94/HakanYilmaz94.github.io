@@ -74,6 +74,11 @@ genişletildi; ana sayfalarda "Coming soon/Yakında" yerine "No ads/Reklamsız";
 Bing URL Submission 2026-12-05: 15 adres (tanıtım EN/TR, SSS EN/TR, karşılaştırma EN/TR, 3+3 rehber, llms.txt ve Besmele'nin
 kalan iki isim sayfası 98–99). Bing'de toplam ~327; gönderilmeyen yalnız gizlilik/destek sayfaları (gerekmez).
 
+### Million Lemons + Antvale yayında 2026-12-25
+İkisi de 1.0 (mağaza yayın tarihi 2026-12-24). İki builder `LIVE = True` (şemaya `datePublished`, `softwareVersion`), SSS'de
+"ne zaman çıkıyor" yerine "nereden indirilir", llms.txt ve ana sayfalardaki "Coming soon/Yakında" kaldırıldı. **Bing URL
+Submission yapılmadı** (Hakan'ın Chrome'u gerekir).
+
 ## Site dışı (Hakan)
 - [ ] AlternativeTo, Product Hunt, ilgili Reddit toplulukları (önce yorumlarla karma biriktir; haftalık self-promotion
       başlıkları), basın kitiyle küçük bloglar.

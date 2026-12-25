@@ -15,7 +15,7 @@ ANALYTICS = ("<!-- Cloudflare Web Analytics --><script type='module' src='https:
 NAME = "Million Lemons: Lemonade Stand"
 SHORT = "Million Lemons"
 MAIL = '<a href="mailto:hyapps@outlook.com?subject=Million%20Lemons">hyapps@outlook.com</a>'
-LIVE = False
+LIVE = True
 APP_ID = "6850410668"
 
 PRIVACY = {
@@ -158,7 +158,7 @@ T = {
         support_h="Support",
         contact="A bug, an idea or a question? Write to us at {mail}. Please include your device model and iOS version. We read every message.",
         faq=[
-            ("When does it come out?", "Million Lemons is coming soon to the App Store for iPhone and iPad (iOS 18 or later)."),
+            ("Where can I get it?", "Million Lemons is on the App Store for iPhone and iPad (iOS 18 or later)."),
             ("Does it have ads?", "No. The game has no ads."),
             ("Is there a trial?", "Yes. The first part of the game is the trial and has no time limit: roughly the first half "
              "hour at the stand, all by hand. A one-time purchase unlocks the full game with all its machines. There is no subscription."),
@@ -219,7 +219,7 @@ T = {
         support_h="Destek",
         contact="Bir hata, bir fikir ya da bir soru mu var? {mail} adresine yaz. Lütfen cihaz modelini ve iOS sürümünü de ekle. Her mesajı okuyoruz.",
         faq=[
-            ("Ne zaman çıkıyor?", "Million Lemons yakında iPhone ve iPad için App Store'da (iOS 18 ve sonrası)."),
+            ("Nereden indirilir?", "Million Lemons, iPhone ve iPad için App Store'da (iOS 18 ve sonrası)."),
             ("Reklam var mı?", "Hayır. Oyunda reklam yok."),
             ("Deneme sürümü var mı?", "Evet. Oyunun ilk bölümü denemedir ve süre sınırı yoktur: tezgâhta her işi elle yaptığın ilk yarım saat kadar. "
              "Tek seferlik bir satın alma, bütün makineleriyle tam oyunu açar. Abonelik yoktur."),
@@ -282,6 +282,8 @@ def page(t):
     }
     if LIVE:
         app_ld["installUrl"] = t["store"]
+        app_ld["datePublished"] = "2026-12-24"
+        app_ld["softwareVersion"] = "1.0"
         app_ld["sameAs"] = [f"https://apps.apple.com/app/id{APP_ID}"]
     faq_ld = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
         {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": plain(a)}} for q, a in t["faq"]]}

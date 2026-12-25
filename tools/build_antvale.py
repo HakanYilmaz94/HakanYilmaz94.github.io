@@ -15,7 +15,7 @@ ANALYTICS = ("<!-- Cloudflare Web Analytics --><script type='module' src='https:
 NAME = "Antvale: Ant Colony Wars"
 SHORT = "Antvale"
 MAIL = '<a href="mailto:hyapps@outlook.com?subject=Antvale">hyapps@outlook.com</a>'
-LIVE = False
+LIVE = True
 APP_ID = "6850902170"
 LANGS = ["en", "tr", "de", "fr", "es", "it", "pt-BR", "nl", "sv", "da", "nb", "fi", "pl", "ru", "ja", "ko", "zh-Hans", "zh-Hant", "ar", "he", "id", "vi", "th"]
 
@@ -165,7 +165,7 @@ T = {
         support_h="Support",
         contact="A bug, an idea or a question? Write to us at {mail}. Please include your device model and iOS version. We read every message.",
         faq=[
-            ("When does it come out?", "Antvale is coming soon to the App Store for iPhone and iPad (iOS 18 or later)."),
+            ("Where can I get it?", "Antvale is on the App Store for iPhone and iPad (iOS 18 or later)."),
             ("Is it free?", "The first land is free to play, with no time limit. One purchase, The Whole Valley, opens the remaining "
              "three lands, the other bosses and the finale. Deluxe adds colors, hats and nests for the colony; they change only the look. You pay once and keep it. There is no subscription."),
             ("How do I restore my purchase?", "Open Settings in the game and choose Restore purchase. Use the same Apple Account you bought it with."),
@@ -220,7 +220,7 @@ T = {
         support_h="Destek",
         contact="Bir hata, bir fikir ya da bir soru mu var? {mail} adresine yaz. Lütfen cihaz modelini ve iOS sürümünü de ekle. Her mesajı okuyoruz.",
         faq=[
-            ("Ne zaman çıkıyor?", "Antvale yakında iPhone ve iPad için App Store'da (iOS 18 ve sonrası)."),
+            ("Nereden indirilir?", "Antvale, iPhone ve iPad için App Store'da (iOS 18 ve sonrası)."),
             ("Ücretsiz mi?", "İlk bölge ücretsiz oynanır ve süre sınırı yoktur. Bir satın alma, Tüm Vadi, kalan üç bölgeyi, öteki boss'ları ve "
              "finali açar. Deluxe koloniye renkler, şapkalar ve yuvalar ekler; yalnız görünüşü değiştirir. Bir kez ödersin, hep senin olur. Abonelik yoktur."),
             ("Satın alımımı nasıl geri yüklerim?", "Oyunda Ayarlar'ı aç ve Satın alımı geri yükle'yi seç. Satın aldığın Apple Hesabı ile giriş yapmış olmalısın."),
@@ -281,6 +281,8 @@ def page(t):
     }
     if LIVE:
         app_ld["installUrl"] = t["store"]
+        app_ld["datePublished"] = "2026-12-24"
+        app_ld["softwareVersion"] = "1.0"
         app_ld["sameAs"] = [f"https://apps.apple.com/app/id{APP_ID}"]
     faq_ld = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
         {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": plain(a)}} for q, a in t["faq"]]}

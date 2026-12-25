@@ -1,12 +1,12 @@
 {
 "/": {
-"hash": "c9834d5481419a0a",
-"modified": "2026-12-24",
+"hash": "5d768870d5fd074e",
+"modified": "2026-12-25",
 "published": "2026-10-11"
 },
 "/antvale/": {
-"hash": "2d3870f2f08be891",
-"modified": "2026-12-23",
+"hash": "1eacdbac011ef00c",
+"modified": "2026-12-25",
 "published": "2026-12-23"
 },
 "/antvale/beginners-guide/": {
@@ -30,8 +30,8 @@
 "published": "2026-12-23"
 },
 "/antvale/tr/": {
-"hash": "7478cd8a647c3a49",
-"modified": "2026-12-23",
+"hash": "536f8fb318b0424e",
+"modified": "2026-12-25",
 "published": "2026-12-23"
 },
 "/antvale/tr/baslangic-rehberi/": {
@@ -1495,8 +1495,8 @@
 "published": "2026-11-21"
 },
 "/millionlemons/": {
-"hash": "353e57603be8d2aa",
-"modified": "2026-12-23",
+"hash": "f404bdb348c30212",
+"modified": "2026-12-25",
 "published": "2026-12-22"
 },
 "/millionlemons/all-upgrades/": {
@@ -1530,8 +1530,8 @@
 "published": "2026-12-22"
 },
 "/millionlemons/tr/": {
-"hash": "184797ebfb05bdec",
-"modified": "2026-12-23",
+"hash": "20039aaf2da261da",
+"modified": "2026-12-25",
 "published": "2026-12-22"
 },
 "/millionlemons/tr/baslangic-rehberi/": {
@@ -1720,8 +1720,8 @@
 "published": "2026-11-30"
 },
 "/press/": {
-"hash": "311cf22cbe2119db",
-"modified": "2026-12-24",
+"hash": "f639d9aab0a7fcb4",
+"modified": "2026-12-25",
 "published": "2026-11-21"
 },
 "/pyramidcraft/": {
@@ -2080,13 +2080,13 @@
 "published": "2026-12-24"
 },
 "/tr/": {
-"hash": "a334352da0311ec7",
-"modified": "2026-12-24",
+"hash": "8e646f198735ef64",
+"modified": "2026-12-25",
 "published": "2026-10-20"
 },
 "/tr/press/": {
-"hash": "98277071d4470656",
-"modified": "2026-12-24",
+"hash": "5431ac2d987536d9",
+"modified": "2026-12-25",
 "published": "2026-11-21"
 }
 }
