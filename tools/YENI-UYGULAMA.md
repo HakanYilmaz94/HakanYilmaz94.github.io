@@ -145,4 +145,4 @@ Steam sayfasından; telefona/Mac'e çıkarsa "yalnız Windows" cümlelerini gün
 - Referans oyunun adı yalnız karşılaştırma sayfası, SSS ve llms.txt'de; tanıtım sayfası App Store destek adresi olduğu için orada ne adı ne bağlantısı var.
 - Loudbox telefon sürümü duyurursa ya da App Store'daki aynı adlı uygulama (başka satıcı, 2026-12-23 çıkışlı) değişirse karşılaştırmayı güncelle.
 - Oyun yayına girince `LIVE = True` rehberlerdeki "henüz çıkmadı"yı da çevirir; `build_press.py` ve `llms.txt`'deki "Coming soon/Yakında" elle.
-- Bing URL Submission henüz yapılmadı.
+- Bing URL Submission 2026-12-27: 10 adres (tanıtım EN/TR + 8 rehber).
