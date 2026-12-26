@@ -1,7 +1,7 @@
 {
 "/": {
-"hash": "5d768870d5fd074e",
-"modified": "2026-12-25",
+"hash": "9411a190dff36986",
+"modified": "2026-12-27",
 "published": "2026-10-11"
 },
 "/antvale/": {
@@ -1720,8 +1720,8 @@
 "published": "2026-11-30"
 },
 "/press/": {
-"hash": "f639d9aab0a7fcb4",
-"modified": "2026-12-25",
+"hash": "3477d5a3c93d017e",
+"modified": "2026-12-27",
 "published": "2026-11-21"
 },
 "/pyramidcraft/": {
@@ -2080,13 +2080,28 @@
 "published": "2026-12-24"
 },
 "/tr/": {
-"hash": "8e646f198735ef64",
-"modified": "2026-12-25",
+"hash": "06f31b6d25f7b341",
+"modified": "2026-12-27",
 "published": "2026-10-20"
 },
 "/tr/press/": {
-"hash": "5431ac2d987536d9",
-"modified": "2026-12-25",
+"hash": "c49c919740903ce4",
+"modified": "2026-12-27",
 "published": "2026-11-21"
+},
+"/untanglethecables/": {
+"hash": "199c02ab3bf3d344",
+"modified": "2026-12-27",
+"published": "2026-12-27"
+},
+"/untanglethecables/privacy.html": {
+"hash": "2dcebbaa00449827",
+"modified": "2026-12-27",
+"published": "2026-12-27"
+},
+"/untanglethecables/tr/": {
+"hash": "4c56b45b4344a244",
+"modified": "2026-12-27",
+"published": "2026-12-27"
 }
 }

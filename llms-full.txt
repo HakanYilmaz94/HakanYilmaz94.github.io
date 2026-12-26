@@ -222,6 +222,68 @@ Q: How do I contact you?
 A: Write to hyapps@outlook.com. The developer reads every message.
 
 
+## Untangle the Cables
+
+- Page: https://hyapps.app/untanglethecables/
+- Privacy policy: https://hyapps.app/untanglethecables/privacy.html
+- Title: Untangle the Cables: a First-Person Cable Game for iPhone and iPad
+- Platform: iOS 18 or later
+
+A storm left 900 telephone cables in a heap. Pull them out, read the tags, plug them in and light up the city again. Offline, no ads, with a real ending.
+
+Features:
+- Real heaps of cable: Every cable lies in a pile and comes out metre by metre as you walk away with it.
+- Find the socket yourself: The tag names a board and a number. The way there is up to you: 60 boards in 5 wings, all open from the start.
+- The city wakes up: Each finished line lights a few more windows behind the glass.
+- Knots, repairs and fuses: Work a knot loose, join the loose wires of a faulty board and change a blown fuse.
+- 17 upgrades: Better shoes, a cable belt, a rake that coils cables up, and a ceiling carriage that lays them for you.
+- A real ending, then a new night: When all 900 cables are in, the city says good morning. The next night has new wiring and your time to beat.
+- Game Center: Two leaderboards and ten achievements.
+- Go on anywhere: The save moves between your iPhone and iPad through your own iCloud.
+- Offline, no ads: No account, no connection and no ads.
+
+Questions and answers:
+
+Q: Where can I get it?
+A: It is not out yet. Untangle the Cables is coming to the App Store for iPhone and iPad (iOS 18 or later).
+
+Q: Does it have ads?
+A: No.
+
+Q: Is there a trial?
+A: Yes. The first 60 cables are the trial and have no time limit. A one-time purchase opens the whole city. There is no subscription.
+
+Q: What is in Deluxe?
+A: The whole city plus extras: a cat or a dog that comes along, three more halls, cable cloths and plugs, more music on the radio and a brass plate with your name. They are only for looks and sound and give no advantage. If you already own the full game, you can upgrade.
+
+Q: How do I restore my purchase?
+A: Open the pause screen and choose Restore purchase.
+
+Q: Does it work offline?
+A: Yes. Only iCloud, Game Center and purchases need a connection.
+
+Q: Does the game have an end?
+A: Yes. It ends when all 900 cables are connected. After that you can stroll through the bright hall or begin a new night with other cables.
+
+Q: Will my progress move to a new device?
+A: Yes, through your own iCloud, when you sign in with the same Apple Account. If both devices have a night of their own, the game asks which one to keep.
+
+Q: I cannot find the other end of a cable.
+A: It stays where it lay in the heap until the cable is finished. The tag shows the number of the socket for the end in your hand.
+
+Q: The game moves too much for me.
+A: Turn on Reduce Motion in the iOS Settings app under Accessibility; the view then stays still while walking. The look speed can be changed on the pause screen.
+
+Q: How do I start over?
+A: Open the pause screen and choose Start over. Your best time is kept.
+
+Q: Which languages does it speak?
+A: English and Turkish now; more languages are planned.
+
+Q: What data does it collect?
+A: Only anonymous usage statistics and crash reports; no account and no tracking. Everything is in the privacy policy.
+
+
 ## Pet Shop Boss: Store Tycoon
 
 - Page: https://hyapps.app/petshopboss/
