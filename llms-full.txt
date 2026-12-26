@@ -122,7 +122,7 @@ A: Write to hyapps@outlook.com. The developer reads every message.
 - Title: Million Lemons: a First-Person Lemonade Stand Game for iPhone and iPad
 - Platform: iOS 18 or later
 
-A hill of 1,000,000 lemons and one lemonade stand. Squeeze and sell by hand, then build the machines that clear the beach. Offline, no ads, with a real ending.
+A hill of 1,000,000 lemons and one lemonade stand. Squeeze and sell by hand, then build the machines that clear the beach. Offline, no pop-up ads, with a real ending.
 
 Features:
 - A pile that really shrinks: Every lemon you take comes off the mountain. Dig in and watch the slopes slide down.
@@ -133,7 +133,7 @@ Features:
 - 13 milestones: Fireworks and a bonus on the way from the first thousand lemons to the last one.
 - A real ending: When the last lemon is gone the beach throws a party, and you can start over to beat your time.
 - World ranking: Compare your fastest finish and the lemons you have picked on Game Center.
-- Offline, no ads: No account and no connection needed. There are no ads.
+- Offline, no pop-up ads: No account and no connection needed. No ad ever interrupts you.
 
 Questions and answers:
 
@@ -141,7 +141,7 @@ Q: Where can I get it?
 A: Million Lemons is on the App Store for iPhone and iPad (iOS 18 or later).
 
 Q: Does it have ads?
-A: No. The game has no ads.
+A: No pop-up or video ads, and no ad networks. During the trial a small tile shows our own other games; with the full game it is only in the main menu.
 
 Q: Is there a trial?
 A: Yes. The first part of the game is the trial and has no time limit: roughly the first half hour at the stand, all by hand. A one-time purchase unlocks the full game with all its machines. There is no subscription.

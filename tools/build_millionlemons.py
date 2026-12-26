@@ -20,7 +20,7 @@ APP_ID = "6850410668"
 
 PRIVACY = {
     "en": dict(h="Privacy Policy", date=f"{NAME} · Effective December 23, 2026", sections=[
-        (None, "Million Lemons is a first-person lemonade stand game for iPhone and iPad. It needs no account, shows no ads and does "
+        (None, "Million Lemons is a first-person lemonade stand game for iPhone and iPad. It needs no account, shows no pop-up ads and does "
                "not track you. This page explains in plain words what the game stores, what leaves your device, and why."),
         ("No account", "You do not need an account to play. We never ask for your name, e-mail address, contacts or location."),
         ("Stored on your device", "Your beach, money, upgrades, statistics and settings are stored on your device. Deleting the app "
@@ -38,7 +38,7 @@ PRIVACY = {
          "derives an approximate location such as your country or city from the IP address. We use them only to make the game "
          "better. They contain no name, e-mail or advertising identifier, are not linked to you and are not used for advertising. "
          "Google processes them under the <a href=\"https://firebase.google.com/support/privacy\">Firebase privacy terms</a>."),
-        ("No ads, no tracking", "The game contains no advertising, does not use the advertising identifier and does not follow you "
+        ("No ad networks, no tracking", "The game contains no third-party advertising. A small tile shows our own other games and opens their App Store page. The game does not use the advertising identifier and does not follow you "
          "across other apps or websites."),
         ("Purchases", "Purchases are handled entirely by Apple through the App Store. We never see your payment details; the game "
          "only learns which of its own purchases are active. A completed purchase is also counted in the anonymous statistics above "
@@ -52,7 +52,7 @@ PRIVACY = {
          "Questions: " + MAIL + "."),
     ]),
     "tr": dict(h="Gizlilik Politikası", date=f"{NAME} · Yürürlük: 23 Aralık 2026", sections=[
-        (None, "Million Lemons, iPhone ve iPad için birinci şahıs bir limonata tezgâhı oyunudur. Hesap gerektirmez, reklam göstermez ve "
+        (None, "Million Lemons, iPhone ve iPad için birinci şahıs bir limonata tezgâhı oyunudur. Hesap gerektirmez, araya reklam sokmaz ve "
                "seni izlemez. Bu sayfa oyunun neyi sakladığını, cihazından neyin çıktığını ve nedenini sade bir dille anlatır."),
         ("Hesap yok", "Oynamak için hesap gerekmez. Adını, e-posta adresini, kişilerini ya da konumunu hiçbir zaman istemeyiz."),
         ("Cihazında saklananlar", "Kumsalın, paran, yükseltmelerin, istatistiklerin ve ayarların cihazında saklanır. Uygulamayı "
@@ -70,7 +70,7 @@ PRIVACY = {
          "da şehir gibi yaklaşık bir konum çıkarır. Yalnız oyunu iyileştirmek için kullanırız. Ad, e-posta ya da reklam kimliği "
          "içermez, sana bağlanmaz, reklam için kullanılmaz. Google bunları <a "
          "href=\"https://firebase.google.com/support/privacy\">Firebase gizlilik koşulları</a> kapsamında işler."),
-        ("Reklam yok, izleme yok", "Oyunda reklam yoktur; oyun reklam kimliğini kullanmaz ve seni başka uygulama ya da sitelerde "
+        ("Reklam ağı yok, izleme yok", "Oyunda üçüncü taraf reklamı yoktur. Küçük bir kare kendi diğer oyunlarımızı gösterir ve App Store sayfalarını açar. Oyun reklam kimliğini kullanmaz ve seni başka uygulama ya da sitelerde "
          "takip etmez."),
         ("Satın almalar", "Satın almaları tamamen Apple, App Store üzerinden yürütür. Ödeme bilgilerini hiçbir zaman görmeyiz; oyun "
          "yalnız kendi ürünlerinden hangilerinin açık olduğunu öğrenir. Tamamlanan bir satın alma, seni tanıtan hiçbir bilgi olmadan "
@@ -103,7 +103,7 @@ def privacy():
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Million Lemons Privacy Policy · Gizlilik Politikası</title>
-  <meta name="description" content="Million Lemons privacy policy: no account, no ads, no tracking; anonymous Firebase statistics, iCloud save, optional Game Center.">
+  <meta name="description" content="Million Lemons privacy policy: no account, no ad networks, no tracking; anonymous Firebase statistics, iCloud save, optional Game Center.">
   <link rel="canonical" href="https://hyapps.app/millionlemons/privacy.html">
   <link rel="icon" href="/millionlemons/img/icon.png">
   <link rel="stylesheet" href="/millionlemons/millionlemons.css">
@@ -124,7 +124,7 @@ T = {
         lang="en", path="/millionlemons/", img="img/", other_href="tr/", other_label="Türkçe", privacy_href="privacy.html",
         store=f"https://apps.apple.com/app/apple-store/id{APP_ID}?pt=129592179&ct=web&mt=8",
         title="Million Lemons: a First-Person Lemonade Stand Game for iPhone and iPad",
-        desc="A hill of 1,000,000 lemons and one lemonade stand. Squeeze and sell by hand, then build the machines that clear the beach. Offline, no ads, with a real ending.",
+        desc="A hill of 1,000,000 lemons and one lemonade stand. Squeeze and sell by hand, then build the machines that clear the beach. Offline, no pop-up ads, with a real ending.",
         eyebrow="A first-person lemonade stand game",
         h1="One stand. <em>A million lemons.</em>",
         lead="Someone left a mountain of lemons on the beach. Squeeze them by hand, sell the lemonade, buy better gear and keep going "
@@ -143,7 +143,7 @@ T = {
             ("🎆", "13 milestones", "Fireworks and a bonus on the way from the first thousand lemons to the last one."),
             ("🏁", "A real ending", "When the last lemon is gone the beach throws a party, and you can start over to beat your time."),
             ("🏆", "World ranking", "Compare your fastest finish and the lemons you have picked on Game Center."),
-            ("📴", "Offline, no ads", "No account and no connection needed. There are no ads."),
+            ("📴", "Offline, no pop-up ads", "No account and no connection needed. No ad ever interrupts you."),
         ],
         gallery_h="Pictures from the game", guides_h="Guides",
         guides=[("/millionlemons/faq/", "Million Lemons FAQ"), ("/millionlemons/beginners-guide/", "Beginner's guide: 10 tips"), ("/millionlemons/all-upgrades/", "All 52 upgrades"),
@@ -159,7 +159,7 @@ T = {
         contact="A bug, an idea or a question? Write to us at {mail}. Please include your device model and iOS version. We read every message.",
         faq=[
             ("Where can I get it?", "Million Lemons is on the App Store for iPhone and iPad (iOS 18 or later)."),
-            ("Does it have ads?", "No. The game has no ads."),
+            ("Does it have ads?", "No pop-up or video ads, and no ad networks. During the trial a small tile shows our own other games; with the full game it is only in the main menu."),
             ("Is there a trial?", "Yes. The first part of the game is the trial and has no time limit: roughly the first half "
              "hour at the stand, all by hand. A one-time purchase unlocks the full game with all its machines. There is no subscription."),
             ("What is in Deluxe?", "The full game plus a dog and a parrot that come along, golden presses and cart paints. These extras "
@@ -185,7 +185,7 @@ T = {
         lang="tr", path="/millionlemons/tr/", img="../img/", other_href="../", other_label="English", privacy_href="../privacy.html#tr",
         store=f"https://apps.apple.com/tr/app/apple-store/id{APP_ID}?pt=129592179&ct=web&mt=8",
         title="Million Lemons: iPhone ve iPad için Birinci Şahıs Limonata Tezgâhı Oyunu",
-        desc="1.000.000 limonluk bir yığın ve tek bir limonata tezgâhı. Elinle sık ve sat, sonra kumsalı temizleyecek makineleri kur. İnternetsiz, reklamsız, sonu olan bir oyun.",
+        desc="1.000.000 limonluk bir yığın ve tek bir limonata tezgâhı. Elinle sık ve sat, sonra kumsalı temizleyecek makineleri kur. İnternetsiz, araya reklam girmeyen, sonu olan bir oyun.",
         eyebrow="Birinci şahıs limonata tezgâhı oyunu",
         h1="Tek tezgâh. <em>Bir milyon limon.</em>",
         lead="Biri kumsala bir limon dağı bırakmış. Limonları elinle sık, limonatayı sat, daha iyi ekipman al ve son limon bitene kadar "
@@ -204,7 +204,7 @@ T = {
             ("🎆", "13 hedef", "İlk bin limondan son limona kadar havai fişek ve ödül."),
             ("🏁", "Gerçek bir son", "Son limon bitince kumsalda kutlama başlar; istersen baştan başlayıp süreni geçmeye çalışırsın."),
             ("🏆", "Dünya sıralaması", "En hızlı bitirişini ve topladığın limonları Game Center'da karşılaştır."),
-            ("📴", "İnternetsiz, reklamsız", "Hesap ya da bağlantı gerekmez. Oyunda reklam yok."),
+            ("📴", "İnternetsiz, kesintisiz", "Hesap ya da bağlantı gerekmez. Araya reklam girmez."),
         ],
         gallery_h="Oyundan görüntüler", guides_h="Rehberler",
         guides=[("/millionlemons/tr/sss/", "Million Lemons SSS"), ("/millionlemons/tr/baslangic-rehberi/", "Başlangıç rehberi: 10 ipucu"), ("/millionlemons/tr/tum-yukseltmeler/", "52 yükseltmenin tamamı"),
@@ -220,7 +220,7 @@ T = {
         contact="Bir hata, bir fikir ya da bir soru mu var? {mail} adresine yaz. Lütfen cihaz modelini ve iOS sürümünü de ekle. Her mesajı okuyoruz.",
         faq=[
             ("Nereden indirilir?", "Million Lemons, iPhone ve iPad için App Store'da (iOS 18 ve sonrası)."),
-            ("Reklam var mı?", "Hayır. Oyunda reklam yok."),
+            ("Reklam var mı?", "Araya giren ya da video reklam yok, reklam ağı da yok. Ücretsiz sürümde küçük bir kare kendi diğer oyunlarımızı gösterir; tam oyunda bu yalnız ana menüde durur."),
             ("Deneme sürümü var mı?", "Evet. Oyunun ilk bölümü denemedir ve süre sınırı yoktur: tezgâhta her işi elle yaptığın ilk yarım saat kadar. "
              "Tek seferlik bir satın alma, bütün makineleriyle tam oyunu açar. Abonelik yoktur."),
             ("Deluxe'te ne var?", "Tam oyuna ek olarak seninle gelen bir köpek ve bir papağan, altın presler ve tezgâh renkleri. Bu "
@@ -274,8 +274,8 @@ def page(t):
         "description": t["desc"], "url": canonical, "inLanguage": lang, "availableLanguage": ["en", "ar", "zh-Hans", "zh-Hant", "da", "nl", "fi", "fr", "de", "he", "id", "it", "ja", "ko", "nb", "pl", "pt-BR", "ru", "es", "sv", "th", "tr", "vi"],
         "image": "https://hyapps.app/millionlemons/img/icon.png",
         "gamePlatform": ["iPhone", "iPad"], "playMode": "SinglePlayer", "numberOfPlayers": {"@type": "QuantitativeValue", "value": 1},
-        "keywords": ("lemonade stand game, lemon game, first-person incremental game, satisfying game, automation, factory, offline game, no ads"
-                     if lang == "en" else "limonata oyunu, limon oyunu, birinci şahıs incremental oyun, rahatlatıcı oyun, otomasyon, fabrika, internetsiz oyun, reklamsız"),
+        "keywords": ("lemonade stand game, lemon game, first-person incremental game, satisfying game, automation, factory, offline game, no pop-up ads"
+                     if lang == "en" else "limonata oyunu, limon oyunu, birinci şahıs incremental oyun, rahatlatıcı oyun, otomasyon, fabrika, internetsiz oyun, araya reklam girmeyen oyun"),
         "featureList": [f"{f[1]}: {f[2]}" for f in t["features"]],
         "author": {"@type": "Organization", "name": "HY Apps", "url": "https://hyapps.app/"},
         "publisher": {"@type": "Organization", "name": "HY Apps", "url": "https://hyapps.app/", "email": "hyapps@outlook.com"},
