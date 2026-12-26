@@ -76,8 +76,8 @@ kalan iki isim sayfası 98–99). Bing'de toplam ~327; gönderilmeyen yalnız gi
 
 ### Million Lemons + Antvale yayında 2026-12-25
 İkisi de 1.0 (mağaza yayın tarihi 2026-12-24). İki builder `LIVE = True` (şemaya `datePublished`, `softwareVersion`), SSS'de
-"ne zaman çıkıyor" yerine "nereden indirilir", llms.txt ve ana sayfalardaki "Coming soon/Yakında" kaldırıldı. **Bing URL
-Submission yapılmadı** (Hakan'ın Chrome'u gerekir).
+"ne zaman çıkıyor" yerine "nereden indirilir", llms.txt ve ana sayfalardaki "Coming soon/Yakında" kaldırıldı.
+Bing URL Submission 2026-12-26: 24 adres (iki oyunun gizlilik hariç tüm sayfaları, ana sayfalar, basın EN/TR).
 
 ## Site dışı (Hakan)
 - [ ] AlternativeTo, Product Hunt, ilgili Reddit toplulukları (önce yorumlarla karma biriktir; haftalık self-promotion
@@ -121,7 +121,7 @@ eklenirse gizlilik politikası güncellenir.
 
 ### Antvale 2026-12-23
 Rehberler `tools/antvale_guides.py`: SSS, "en iyi karınca oyunları" karşılaştırması, başlangıç rehberi (EN + TR, 6 sayfa); gizlilik politikasına Game Center ve
-hatırlatmalar; llms.txt satırı ve rehberleri. IndexNow gönderildi; **Bing URL Submission yapılmadı** (Hakan'ın Chrome'u gerekir). Onay gelince: `build_antvale.py`
+hatırlatmalar; llms.txt satırı ve rehberleri. IndexNow gönderildi; Bing URL Submission 2026-12-26'da yapıldı. Onay gelince: `build_antvale.py`
 `LIVE = True` → antvale + press + guides + llms; llms.txt ve ana sayfalardaki "Coming soon/Yakında" elle kaldırılır. Denge değişirse süre (2,5 saat), yenilgi kuralı
 ve başarım sayısı (14) SSS, rehber, tanıtım ve llms.txt'te güncellenir.
 
