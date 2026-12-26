@@ -1,0 +1,19 @@
+/* Untangle the Cables theme for the guide pages, on top of /assets/app.css: cream paper, enamel green, brass and walnut. */
+:root {
+  --bg: #f6efdc;
+  --card: #fffaf0;
+  --ink: #2a1a12;
+  --muted: #665348;
+  --line: #d9c596;
+  --gold: #8a5a10;
+  --gold-hi: #e0b45a;
+  --night: #1b5146;
+  --night-2: #2a6f60;
+  --on-night: #fffaf0;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #17120e; --card: #241b15; --ink: #f3e9d4; --muted: #b9a893; --line: #473729; --gold: #e0b45a; }
+}
+.bar { background: rgba(27, 81, 70, .82); }
+.foot { background: #1f1510; }
+.article .shot { width: 100%; height: auto; border-radius: 18px; margin: 8px 0 24px; }

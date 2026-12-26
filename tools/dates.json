@@ -1720,7 +1720,7 @@
 "published": "2026-11-30"
 },
 "/press/": {
-"hash": "3477d5a3c93d017e",
+"hash": "eaf97d00bfe9d469",
 "modified": "2026-12-27",
 "published": "2026-11-21"
 },
@@ -2085,12 +2085,32 @@
 "published": "2026-10-20"
 },
 "/tr/press/": {
-"hash": "c49c919740903ce4",
+"hash": "f808a17abccb889d",
 "modified": "2026-12-27",
 "published": "2026-11-21"
 },
 "/untanglethecables/": {
-"hash": "199c02ab3bf3d344",
+"hash": "1883a73d04787467",
+"modified": "2026-12-27",
+"published": "2026-12-27"
+},
+"/untanglethecables/beginners-guide/": {
+"hash": "fe13f775488df481",
+"modified": "2026-12-27",
+"published": "2026-12-27"
+},
+"/untanglethecables/best-cable-and-tidying-games-iphone/": {
+"hash": "ad00b3c50f37ac48",
+"modified": "2026-12-27",
+"published": "2026-12-27"
+},
+"/untanglethecables/faq/": {
+"hash": "75665cbbf270f7f8",
+"modified": "2026-12-27",
+"published": "2026-12-27"
+},
+"/untanglethecables/games-like-untangle-the-internet/": {
+"hash": "fa25c91695f1ad9f",
 "modified": "2026-12-27",
 "published": "2026-12-27"
 },
@@ -2100,7 +2120,27 @@
 "published": "2026-12-27"
 },
 "/untanglethecables/tr/": {
-"hash": "4c56b45b4344a244",
+"hash": "b4d5ab84b9d60e34",
+"modified": "2026-12-27",
+"published": "2026-12-27"
+},
+"/untanglethecables/tr/baslangic-rehberi/": {
+"hash": "1de5c62bf2aefd91",
+"modified": "2026-12-27",
+"published": "2026-12-27"
+},
+"/untanglethecables/tr/kablo-ve-duzenleme-oyunlari/": {
+"hash": "164d01b58f5a9159",
+"modified": "2026-12-27",
+"published": "2026-12-27"
+},
+"/untanglethecables/tr/sss/": {
+"hash": "d26405d3161eb24f",
+"modified": "2026-12-27",
+"published": "2026-12-27"
+},
+"/untanglethecables/tr/untangle-the-internet-benzeri-oyunlar/": {
+"hash": "cdebf4029c3de420",
 "modified": "2026-12-27",
 "published": "2026-12-27"
 }

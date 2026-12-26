@@ -283,6 +283,36 @@ A: English and Turkish now; more languages are planned.
 Q: What data does it collect?
 A: Only anonymous usage statistics and crash reports; no account and no tracking. Everything is in the privacy policy.
 
+Q: What do you do in Untangle the Cables?
+A: You pull a cable out of a heap, read the tag in your hand, find that board and socket, plug it in, then go back for the other end. A finished line earns money and lights a few more windows in the city.
+
+Q: Is there an Android or PC version?
+A: No. Untangle the Cables is made for iPhone and iPad.
+
+Q: Can I play offline?
+A: Yes. Only iCloud, Game Center and purchases need a connection.
+
+Q: How does the trial work?
+A: The first 60 cables are the trial, with the whole hall open and no time limit. A one-time purchase connects the rest, and your cables, money and upgrades stay.
+
+Q: Does the game end?
+A: Yes. When all 900 cables are connected the city says good morning. Then you can stroll through the bright hall or begin a new night with other wiring and your best time to beat.
+
+Q: Is it a puzzle game where you drag lines apart?
+A: No. It is a first-person game: you walk through a hall, carry real lengths of cable and look for the right socket. Knots are a small job on the side.
+
+Q: Can I play with friends?
+A: No, it is a single-player game. You can compare your fastest night and your cables on Game Center.
+
+Q: What are the upgrades?
+A: 17 of them: softer shoes, a cable belt to carry more, a rake that coils up cables of one wing, a lamp that lights the right socket, roller skates and a ceiling carriage that lays cables by itself, among others.
+
+Q: Is it the same game as Untangle the Internet?
+A: No. Untangle The Internet is a PC game by Loudbox. Untangle the Cables is a separate single-player game by HY Apps for iPhone and iPad, set in a 1950s telephone exchange. The two are not connected.
+
+Q: How do I contact you?
+A: Write to hyapps@outlook.com. The developer reads every message.
+
 
 ## Pet Shop Boss: Store Tycoon
 

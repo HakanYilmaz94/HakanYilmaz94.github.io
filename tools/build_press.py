@@ -26,6 +26,10 @@ def live(app):
 
 # (builder, App Store id, name, page en, page tr, icon, screenshots folder, facts en, facts tr)
 APPS = [
+    ("untanglethecables", "6852549989", "Untangle the Cables", "/untanglethecables/", "/untanglethecables/tr/", "/untanglethecables/img/icon.png",
+     ["/untanglethecables/img/pile.jpg", "/untanglethecables/img/lit.jpg"],
+     "First-person cable game for iPhone and iPad: after a storm, 900 telephone cables lie in heaps on the floor of a 1950s exchange. Pull them out, read the tags, find the sockets on 60 boards and light up the city again. 17 upgrades, knots, repairs and fuses, a real ending, Game Center. Plays offline, no ads. The first 60 cables are the trial, one purchase opens the rest. English and Turkish. Coming soon.",
+     "iPhone ve iPad için birinci şahıs kablo oyunu: fırtınadan sonra 900 telefon kablosu 1950'lerden bir santralin zemininde yığın halinde. Çek, etiketini oku, 60 panoda yuvasını bul, şehrin ışıklarını yeniden yak. 17 yükseltme, düğüm, onarım ve sigortalar, gerçek bir son, Game Center. İnternetsiz oynanır, reklamsız. İlk 60 kablo deneme, tek satın alma kalanını açar. Türkçe ve İngilizce. Yakında."),
     ("antvale", "6850902170", "Antvale: Ant Colony Wars", "/antvale/", "/antvale/tr/", "/antvale/img/icon.png",
      ["/antvale/img/nest.jpg", "/antvale/img/antlion.jpg"],
      "Ant colony game for iPhone: grow a handful of ants into a swarm of more than 10,000, draw scent lines, dig six underground rooms and beat giants, from a stag beetle to the tribute-hungry antlion. 23 languages, plays offline, no ads. First land free, one purchase opens the rest.",

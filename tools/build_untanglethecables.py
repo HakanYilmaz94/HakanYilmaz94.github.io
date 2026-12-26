@@ -5,6 +5,7 @@ Run: python3 -I tools/build_untanglethecables.py   (then build_guides.py for the
 Until the app is on the App Store, LIVE is False: a "coming soon" badge instead of the store button, no Smart App Banner.
 When Apple approves it: LIVE = True, set LIVE_SINCE, rerun, update llms.txt, build_press.py and the studio home pages (remove "Coming soon/Yakında").
 Pictures: simulator frames of the game (-picture YES -at x,z,yaw,pitch), scaled to 1200 px; img/hero.jpg is 1800 px.
+This page is the App Store support page: do not name or link the "games like ..." guide here (it is linked from the other guides and llms.txt).
 No prices here. The privacy policy must match App/Services/Report.swift, Cloud.swift, GameCenter.swift and Updates.swift.
 """
 import html, json, os
@@ -144,7 +145,9 @@ T = {
             ("☁️", "Go on anywhere", "The save moves between your iPhone and iPad through your own iCloud."),
             ("📴", "Offline, no ads", "No account, no connection and no ads."),
         ],
-        gallery_h="Pictures from the game",
+        gallery_h="Pictures from the game", guides_h="Guides",
+        guides=[("/untanglethecables/faq/", "Untangle the Cables FAQ"), ("/untanglethecables/beginners-guide/", "Beginner's guide: 10 tips"),
+                ("/untanglethecables/best-cable-and-tidying-games-iphone/", "Cable and tidying games: how to choose")],
         gallery=[("pile", "One of ten heaps"), ("wing", "A wing with twelve boards"), ("coil", "Cables coiled up with the rake"), ("lit", "Hundreds of lines connected"),
                  ("en-repair", "Repairing a faulty board"), ("en-shop", "The mail order catalogue"), ("snow", "The snowy night hall from Deluxe")],
         day_kicker="How it plays", day_h="From one plug to a whole city.",
@@ -200,7 +203,9 @@ T = {
             ("☁️", "Her cihazda devam et", "Kaydın kendi iCloud'un üzerinden iPhone ve iPad arasında geçer."),
             ("📴", "İnternetsiz, reklamsız", "Hesap, bağlantı ve reklam yok."),
         ],
-        gallery_h="Oyundan görüntüler",
+        gallery_h="Oyundan görüntüler", guides_h="Rehberler",
+        guides=[("/untanglethecables/tr/sss/", "Untangle the Cables SSS"), ("/untanglethecables/tr/baslangic-rehberi/", "Başlangıç rehberi: 10 ipucu"),
+                ("/untanglethecables/tr/kablo-ve-duzenleme-oyunlari/", "Kablo ve düzenleme oyunları: nasıl seçilir")],
         gallery=[("pile", "On yığından biri"), ("wing", "On iki panolu bir kanat"), ("coil", "Tırmıkla sarmal yapılmış kablolar"), ("lit", "Bağlanmış yüzlerce hat"),
                  ("tr-repair", "Arızalı pano onarımı"), ("tr-shop", "Sipariş kataloğu"), ("snow", "Deluxe'ten karlı gece salonu")],
         day_kicker="Nasıl oynanır", day_h="Bir fişten koca bir şehre.",
@@ -251,6 +256,7 @@ def page(t):
     steps = "".join(f"<div><b>{n}. {e(h)}</b><span>{e(d)}</span></div>" for n, (h, d) in enumerate(t["steps"], 1))
     faq = "".join(f"<details><summary>{e(q)}</summary><p>{a}</p></details>" for q, a in t["faq"])
     shots = "".join(f'<figure><img src="{i}{n}.jpg" alt="{e(c)}" width="1200" height="552" loading="lazy"><figcaption>{e(c)}</figcaption></figure>' for n, c in t["gallery"])
+    guides = "".join(f'<a href="{h}">{e(n)} →</a>' for h, n in t["guides"])
     plain = lambda a: html.unescape(__import__("re").sub(r"<[^>]+>", "", a))
     canonical = f"https://hyapps.app{t['path']}"
     desc = meta_desc(t["desc"])
@@ -338,6 +344,11 @@ def page(t):
   <section class="shots-sec">
     <h2>{e(t["gallery_h"])}</h2>
     <div class="shots wide">{shots}</div>
+  </section>
+
+  <section class="guides-sec">
+    <h2>{e(t["guides_h"])}</h2>
+    <div class="guides-links">{guides}</div>
   </section>
 
   <section class="support" id="support">

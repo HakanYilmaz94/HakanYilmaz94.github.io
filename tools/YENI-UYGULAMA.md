@@ -139,3 +139,10 @@ ve başarım sayısı (14) SSS, rehber, tanıtım ve llms.txt'te güncellenir.
 Stuck On Me, Flintfeather'ın Steam'deki (yalnız Windows, 10 Aralık 2026) alın kartı oyunu. `/quickwits/games-like-stuck-on-me/` +
 `/quickwits/tr/stuck-on-me-benzeri-oyunlar/` (karşılaştırma, `quickwits_guides.py` "stuckonme"), SSS'ye birer soru, llms.txt. Bilgiler
 Steam sayfasından; telefona/Mac'e çıkarsa "yalnız Windows" cümlelerini güncelle. Bing URL Submission 2026-12-25: bu iki adres gönderildi.
+
+### Untangle the Cables rehberleri 2026-12-27
+`tools/untanglethecables_guides.py`: SSS, "games like Untangle the Internet", tür seçme rehberi, başlangıç rehberi (EN + TR, 8 sayfa); llms.txt, basın sayfası.
+- Referans oyunun adı yalnız karşılaştırma sayfası, SSS ve llms.txt'de; tanıtım sayfası App Store destek adresi olduğu için orada ne adı ne bağlantısı var.
+- Loudbox telefon sürümü duyurursa ya da App Store'daki aynı adlı uygulama (başka satıcı, 2026-12-23 çıkışlı) değişirse karşılaştırmayı güncelle.
+- Oyun yayına girince `LIVE = True` rehberlerdeki "henüz çıkmadı"yı da çevirir; `build_press.py` ve `llms.txt`'deki "Coming soon/Yakında" elle.
+- Bing URL Submission henüz yapılmadı.
