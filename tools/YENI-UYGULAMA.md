@@ -146,3 +146,9 @@ Steam sayfasından; telefona/Mac'e çıkarsa "yalnız Windows" cümlelerini gün
 - Loudbox telefon sürümü duyurursa ya da App Store'daki aynı adlı uygulama (başka satıcı, 2026-12-23 çıkışlı) değişirse karşılaştırmayı güncelle.
 - Oyun yayına girince `LIVE = True` rehberlerdeki "henüz çıkmadı"yı da çevirir; `build_press.py` ve `llms.txt`'deki "Coming soon/Yakında" elle.
 - Bing URL Submission 2026-12-27: 10 adres (tanıtım EN/TR + 8 rehber).
+
+### Outspin 2026-12-27
+"Yakında" ile eklendi (tanıtım EN/TR = destek sayfası, gizlilik, ana sayfa, basın, llms, OG, `version.json`). Görseller oyundan (`Topac/Tools/shot.py`, arenalar `-nohud`).
+Oyunun klasörü, bundle id'si ve oda sunucusu `topac`, site adresi `/outspin/`. **Kalan:** SSS/karşılaştırma/başlangıç rehberleri, Bing URL Submission; çeviriler bitince
+SSS'deki dil cevabı, şemadaki `availableLanguage`, basın ve llms.txt satırı. Onay gelince `build_outspin.py` `LIVE = True` + `LIVE_SINCE` → outspin + press + guides + llms;
+ana sayfalar ve llms.txt'de "Coming soon/Yakında" elle kaldırılır; push + indexnow. "Let it fly/rip" gibi sloganlar kullanılmaz (Beyblade'e yakın).

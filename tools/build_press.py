@@ -26,6 +26,10 @@ def live(app):
 
 # (builder, App Store id, name, page en, page tr, icon, screenshots folder, facts en, facts tr)
 APPS = [
+    ("outspin", "6851887543", "Outspin", "/outspin/", "/outspin/tr/", "/outspin/img/icon.png",
+     ["/outspin/img/market.jpg", "/outspin/img/ice.jpg"],
+     "Spinning top battle game for iPhone and iPad: build a top from 113 parts, pull back and launch it on the count, then dash, parry and use one of 16 special powers. Eight arenas, 20 rivals, two players on one device, friend rooms for up to four, Game Center. No ads, no loot boxes. The first chapter is free to play, one-time packs open the rest. English and Turkish. Coming soon.",
+     "iPhone ve iPad için topaç savaşı oyunu: 113 parçadan topacını kur, geri çekip sayım bitince fırlat, sonra atıl, savuştur ve 16 özel güçten birini kullan. Sekiz arena, 20 rakip, aynı cihazda iki kişi, dört kişiye kadar arkadaş odası, Game Center. Reklam ve rastgele kutu yok. İlk bölüm ücretsiz, tek seferlik paketler kalanını açar. Türkçe ve İngilizce. Yakında."),
     ("untanglethecables", "6852549989", "Untangle the Cables", "/untanglethecables/", "/untanglethecables/tr/", "/untanglethecables/img/icon.png",
      ["/untanglethecables/img/pile.jpg", "/untanglethecables/img/lit.jpg"],
      "First-person cable game for iPhone and iPad: after a storm, 900 telephone cables lie in heaps on the floor of a 1950s exchange. Pull them out, read the tags, find the sockets on 60 boards and light up the city again. 17 upgrades, knots, repairs and fuses, a real ending, Game Center. Plays offline, no ads. The first 60 cables are the trial, one purchase opens the rest. English and Turkish. Coming soon.",
