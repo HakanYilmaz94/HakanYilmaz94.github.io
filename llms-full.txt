@@ -229,15 +229,15 @@ A: Write to hyapps@outlook.com. The developer reads every message.
 - Title: Untangle the Cables: a First-Person Cable Game for iPhone and iPad
 - Platform: iOS 18 or later
 
-A storm left 900 telephone cables in a heap. Pull them out, read the tags, plug them in and light up the city again. Offline, no ads, with a real ending.
+A storm left 1,500 telephone cables in a heap. Pull them out, read the tags, plug them in and light up the city again. Offline, no ads, with a real ending.
 
 Features:
 - Real heaps of cable: Every cable lies in a pile and comes out metre by metre as you walk away with it.
-- Find the socket yourself: The tag names a board and a number. The way there is up to you: 60 boards in 5 wings, all open from the start.
+- Find the socket yourself: The tag names a board and a number. The way there is up to you: 100 boards in 5 wings, all open from the start.
 - The city wakes up: Each finished line lights a few more windows behind the glass.
 - Knots, repairs and fuses: Work a knot loose, join the loose wires of a faulty board and change a blown fuse.
-- 17 upgrades: Better shoes, a cable belt, a rake that coils cables up, and a ceiling carriage that lays them for you.
-- A real ending, then a new night: When all 900 cables are in, the city says good morning. The next night has new wiring and your time to beat.
+- 28 upgrades: Better shoes, a cable belt, a rake that coils cables up, and a ceiling carriage that lays them for you.
+- A real ending, then a new night: When all 1,500 cables are in, the city says good morning. The next night has new wiring and your time to beat.
 - Game Center: Two leaderboards and ten achievements.
 - Go on anywhere: The save moves between your iPhone and iPad through your own iCloud.
 - Offline, no ads: No account, no connection and no ads.
@@ -263,7 +263,7 @@ Q: Does it work offline?
 A: Yes. Only iCloud, Game Center and purchases need a connection.
 
 Q: Does the game have an end?
-A: Yes. It ends when all 900 cables are connected. After that you can stroll through the bright hall or begin a new night with other cables.
+A: Yes. It ends when all 1,500 cables are connected. After that you can stroll through the bright hall or begin a new night with other cables.
 
 Q: Will my progress move to a new device?
 A: Yes, through your own iCloud, when you sign in with the same Apple Account. If both devices have a night of their own, the game asks which one to keep.
@@ -278,7 +278,7 @@ Q: How do I start over?
 A: Open the pause screen and choose Start over. Your best time is kept.
 
 Q: Which languages does it speak?
-A: English and Turkish now; more languages are planned.
+A: 25, among them English, Turkish, German, French, Spanish, Italian, Portuguese, Japanese, Korean and Chinese.
 
 Q: What data does it collect?
 A: Only anonymous usage statistics and crash reports; no account and no tracking. Everything is in the privacy policy.
@@ -296,7 +296,7 @@ Q: How does the trial work?
 A: The first 60 cables are the trial, with the whole hall open and no time limit. A one-time purchase connects the rest, and your cables, money and upgrades stay.
 
 Q: Does the game end?
-A: Yes. When all 900 cables are connected the city says good morning. Then you can stroll through the bright hall or begin a new night with other wiring and your best time to beat.
+A: Yes. When all 1,500 cables are connected the city says good morning. Then you can stroll through the bright hall or begin a new night with other wiring and your best time to beat.
 
 Q: Is it a puzzle game where you drag lines apart?
 A: No. It is a first-person game: you walk through a hall, carry real lengths of cable and look for the right socket. Knots are a small job on the side.
@@ -305,7 +305,7 @@ Q: Can I play with friends?
 A: No, it is a single-player game. You can compare your fastest night and your cables on Game Center.
 
 Q: What are the upgrades?
-A: 17 of them: softer shoes, a cable belt to carry more, a rake that coils up cables of one wing, a lamp that lights the right socket, roller skates and a ceiling carriage that lays cables by itself, among others.
+A: 28 of them: softer shoes, a cable belt to carry more, a rake that coils up cables of one wing, a lamp that lights the right socket, roller skates and a ceiling carriage that lays cables by itself, among others.
 
 Q: Is it the same game as Untangle the Internet?
 A: No. Untangle The Internet is a PC game by Loudbox. Untangle the Cables is a separate single-player game by HY Apps for iPhone and iPad, set in a 1950s telephone exchange. The two are not connected.

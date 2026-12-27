@@ -76,7 +76,7 @@ APPS = {
     "untanglethecables": dict(id="6852549989", css=["/untanglethecables/guide.css"], theme="#f6efdc", icon="/untanglethecables/img/icon.png",
                               name={"en": "Untangle the Cables", "tr": "Untangle the Cables"}, home={"en": "/untanglethecables/", "tr": "/untanglethecables/tr/"},
                               og={"en": "/assets/og/untanglethecables-en.jpg", "tr": "/assets/og/untanglethecables-tr.jpg"},
-                              cta_h={"en": "900 cables. One long night.", "tr": "900 kablo. Uzun bir gece."},
+                              cta_h={"en": "1,500 cables. One long night.", "tr": "1500 kablo. Uzun bir gece."},
                               cta_p={"en": "Untangle the Cables: a first-person cable game for iPhone and iPad. Pull cables out of the heap, find their sockets and light up a city. Plays offline, no ads.",
                                      "tr": "Untangle the Cables: iPhone ve iPad için birinci şahıs kablo oyunu. Kabloları yığından çek, yuvalarını bul, şehrin ışıklarını yak. İnternetsiz, reklamsız."}),
     "antvale": dict(id="6850902170", css=["/antvale/guide.css"], theme="#f6f4e4", icon="/antvale/img/icon.png",
