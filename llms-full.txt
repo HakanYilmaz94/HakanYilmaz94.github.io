@@ -325,13 +325,13 @@ Build a spinning top part by part, launch it by hand and outfight your rival wit
 
 Features:
 - A launch you can feel: Pull back, wait for the count and let go at the right moment. A perfect release starts the fight in your favor.
-- You steer the fight: Swipe to dash, hold for a heavier blow, tap to parry. Hit a rival who is aiming and it is critical.
-- 113 parts: Cap, ring, body and tip: each part changes how the top moves, hits and holds. There are 16 special powers and secret recipes to find.
+- You steer the fight: Swipe to dash, hold for a heavier blow, press the shield button to parry. Hit a rival who is aiming and it is critical.
+- 226 parts: Cap, ring, body and tip: each part changes how the top moves, hits and holds. There are 16 special powers and secret recipes to find.
 - Eight arenas: Ice that slides, a forge that burns, a rooftop with wind. Every arena has its own shape and its own trick.
-- 20 rivals: Travel through five chapters, learn how each rival fights and take on the bosses.
+- 50 rivals: Travel through five chapters, learn how each rival fights and take on the bosses.
 - With friends: Two players on one device, or a friend room for up to four, opened with a short code.
-- Choose your reward: Beat a rival and pick one of three parts. No loot boxes.
-- Coins are earned: You win coins by playing and spend them on parts and repairs. They are never sold for money.
+- Choose your reward: Beat a rival and pick one of three parts. The chances are shown on the screen.
+- Coins for the shop: You win coins by playing and spend them on parts and repairs. If you want more, you can also buy them.
 - No ads, no account: Solo and same-device matches work offline. There is no subscription.
 
 Questions and answers:
@@ -340,7 +340,7 @@ Q: Where can I get it?
 A: It is not out yet. Outspin is coming to the App Store for iPhone and iPad (iOS 18 or later).
 
 Q: Is it free?
-A: The first chapter, 25 parts, the daily battle, same-device matches and friend rooms for two are free to play, with no time limit. The Full pack adds 88 more parts for the shop, four more chapters, the endless arena and hosting rooms for three or four. You pay once; there is no subscription.
+A: The first chapter, 40 parts, the daily battle, same-device matches and friend rooms for two are free to play, with no time limit. The Full pack adds 186 more parts for the shop, four more chapters, the endless arena and hosting rooms for three or four. You pay once; there is no subscription.
 
 Q: What is in Deluxe?
 A: Everything in the Full pack, parts that never wear out or break, and all colors, finishes and trails. If you own the Full pack, you can upgrade.
@@ -361,7 +361,7 @@ Q: The room says our versions differ.
 A: Everyone in a room needs the same version of the game. Update Outspin on all devices and try again.
 
 Q: My part broke. Is it gone?
-A: No. You can repair it in the shop with coins, and glue in your pocket saves a part from breaking. Starter parts never break.
+A: No. You can mend it with glue or repair it in the shop with coins. Starter parts never break.
 
 Q: Launching is hard for me.
 A: Turn on Easy launch in Settings; you then have more time to let go. You can also play the tutorial again from there.
