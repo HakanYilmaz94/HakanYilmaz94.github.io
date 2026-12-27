@@ -40,7 +40,7 @@ APPS = [
      "iPhone için karınca kolonisi oyunu: bir avuç karıncadan 10.000'i aşan bir sürü kur, koku çizgileri çiz, yer altına altı oda kaz, geyik böceğinden haraç isteyen karınca aslanına kadar devleri yen. 23 dil, internetsiz oynanır, reklamsız. İlk bölge ücretsiz, tek satın alma kalanını açar."),
     ("millionlemons", "6850410668", "Million Lemons", "/millionlemons/", "/millionlemons/tr/", "/millionlemons/img/icon.png",
      ["/millionlemons/img/hill.jpg", "/millionlemons/img/belts.jpg"],
-     "First-person lemonade stand game for iPhone and iPad: a mountain of 1,000,000 lemons on the beach. Pick, cut, squeeze and sell by hand, then build conveyors, presses, a bucket wheel and a lemonade tanker until the last lemon is gone, in two to three hours. 52 upgrades, 23 languages, Game Center rankings, iCloud save, plays offline, no pop-up ads.",
+     "First-person lemonade stand game for iPhone and iPad: a mountain of 1,000,000 lemons on the beach. Pick, cut, squeeze and sell by hand, then build conveyors, presses, a bucket wheel and a lemonade tanker until the last lemon is gone, in two to three hours. 52 upgrades, 23 languages, Game Center rankings, iCloud save, plays offline.",
      "iPhone ve iPad için birinci şahıs limonata tezgâhı oyunu: kumsalda 1.000.000 limonluk bir dağ. Elle topla, kes, sık ve sat; sonra bant, pres, kepçe çarkı ve tankerle iki üç saatte son limona kadar bitir. 52 yükseltme, 23 dil, Game Center sıralamaları, iCloud kaydı, internetsiz oynanır, araya reklam girmeden."),
     ("petshopboss", "6846612245", "Pet Shop Boss: Store Tycoon", "/petshopboss/", "/petshopboss/tr/", "/petshopboss/img/icon.png",
      ["/petshopboss/img/shot1.jpg"],
