@@ -31,6 +31,22 @@
             "comment": "Same, without the trailing slash"
           }
         ]
+      },
+      {
+        "appIDs": [
+          "25BD3YA96V.com.hakanyilmaz94.topac",
+          "25BD3YA96V.com.hakanyilmaz94.topac.dev"
+        ],
+        "components": [
+          {
+            "/": "/outspin/join/*",
+            "comment": "Outspin room invites: /outspin/join/?code=ABCDE"
+          },
+          {
+            "/": "/outspin/join",
+            "comment": "Same, without the trailing slash"
+          }
+        ]
       }
     ]
   }

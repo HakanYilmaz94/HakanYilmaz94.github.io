@@ -355,7 +355,7 @@ Q: Does it work offline?
 A: Yes, solo and same-device matches do. Friend rooms, purchases, iCloud and Game Center need a connection.
 
 Q: How do I play with a friend?
-A: Open Friends and create a room, then share the code. Your friend enters it in the same place. Joining never needs a purchase.
+A: Open Friends and create a room, then share the code or the invitation link. Your friend taps the link or enters the code in the same place. Joining never needs a purchase.
 
 Q: The room says our versions differ.
 A: Everyone in a room needs the same version of the game. Update Outspin on all devices and try again.
@@ -373,7 +373,7 @@ Q: Will my progress move to a new device?
 A: Yes, if iCloud sync is on in the game's settings and you use the same Apple Account.
 
 Q: Which languages does it speak?
-A: English and Turkish now; more languages are planned.
+A: 25: English, Turkish, Arabic, Danish, Dutch, Finnish, French, German, Hebrew, Hindi, Indonesian, Italian, Japanese, Korean, Norwegian, Polish, Portuguese (Brazil), Russian, Simplified and Traditional Chinese, Spanish, Swedish, Thai, Ukrainian and Vietnamese.
 
 Q: What data does it collect?
 A: Only anonymous usage statistics and crash reports; no account and no tracking. Everything is in the privacy policy.

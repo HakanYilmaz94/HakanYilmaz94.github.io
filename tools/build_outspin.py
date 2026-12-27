@@ -3,7 +3,7 @@
 
 Run: python3 -I tools/build_outspin.py   (then build_press.py, build_guides.py and build_llms.py)
 Until the app is on the App Store, LIVE is False: a "coming soon" badge instead of the store button, no Smart App Banner.
-When Apple approves it: LIVE = True + LIVE_SINCE, rerun this and the others, update llms.txt + the studio home pages (remove "Coming soon/Yakında").
+When Apple approves it: LIVE = True + LIVE_SINCE, rerun this and the others, put the store links into outspin/join/index.html, update llms.txt + the studio home pages (remove "Coming soon/Yakında").
 Pictures: img/*.jpg are screens of the game (Topac/Tools/shot.py), hero.jpg is its opening picture; icon.png is the app icon.
 No prices here. The privacy policy must match Topac/App/Track.swift, Room.swift, News.swift, Store.swift, PrivacyInfo.xcprivacy and Topac/Server/src/index.ts.
 The game's folder, bundle id and room server are still called topac. version.json: tools/set_version.py outspin.
@@ -167,13 +167,13 @@ T = {
             ("How do I restore my purchase?", "Open Settings in the game and choose Restore purchases. Use the same Apple Account you bought it with."),
             ("Does it have ads?", "No."),
             ("Does it work offline?", "Yes, solo and same-device matches do. Friend rooms, purchases, iCloud and Game Center need a connection."),
-            ("How do I play with a friend?", "Open Friends and create a room, then share the code. Your friend enters it in the same place. Joining never needs a purchase."),
+            ("How do I play with a friend?", "Open Friends and create a room, then share the code or the invitation link. Your friend taps the link or enters the code in the same place. Joining never needs a purchase."),
             ("The room says our versions differ.", "Everyone in a room needs the same version of the game. Update Outspin on all devices and try again."),
             ("My part broke. Is it gone?", "No. You can mend it with glue or repair it in the shop with coins. Starter parts never break."),
             ("Launching is hard for me.", "Turn on Easy launch in Settings; you then have more time to let go. You can also play the tutorial again from there."),
             ("The effects are too much for me.", "Settings has switches for shake, flashes, slow motion and a color-blind friendly look."),
             ("Will my progress move to a new device?", "Yes, if iCloud sync is on in the game's settings and you use the same Apple Account."),
-            ("Which languages does it speak?", "English and Turkish now; more languages are planned."),
+            ("Which languages does it speak?", "25: English, Turkish, Arabic, Danish, Dutch, Finnish, French, German, Hebrew, Hindi, Indonesian, Italian, Japanese, Korean, Norwegian, Polish, Portuguese (Brazil), Russian, Simplified and Traditional Chinese, Spanish, Swedish, Thai, Ukrainian and Vietnamese."),
             ("What data does it collect?", "Only anonymous usage statistics and crash reports; no account and no tracking. Everything is in the <a href=\"privacy.html\">privacy policy</a>."),
         ],
         made="Made with care by an independent developer.", footer_privacy="Privacy policy",
@@ -219,13 +219,13 @@ T = {
             ("Satın alımımı nasıl geri yüklerim?", "Oyunda Ayarlar'ı aç ve Satın alımları geri yükle'yi seç. Satın aldığın Apple Hesabı ile giriş yapmış olmalısın."),
             ("Reklam var mı?", "Hayır."),
             ("İnternetsiz oynanır mı?", "Evet, tek kişilik ve aynı cihazdaki maçlar oynanır. Arkadaş odası, satın alma, iCloud ve Game Center bağlantı ister."),
-            ("Arkadaşımla nasıl oynarım?", "Arkadaşlar sekmesinden bir oda aç ve kodu paylaş. Arkadaşın kodu aynı yere yazar. Katılmak için satın alma gerekmez."),
+            ("Arkadaşımla nasıl oynarım?", "Arkadaşlar sekmesinden bir oda aç, kodu ya da davet bağlantısını paylaş. Arkadaşın bağlantıya dokunur ya da kodu aynı yere yazar. Katılmak için satın alma gerekmez."),
             ("Oda, sürümlerimizin farklı olduğunu söylüyor.", "Odadaki herkesin aynı sürümü kullanması gerekir. Bütün cihazlarda Outspin'i güncelleyip yeniden deneyin."),
             ("Parçam kırıldı, gitti mi?", "Hayır. Tutkalla yapıştırabilir ya da dükkânda jetonla tamir edebilirsin. Başlangıç parçaları hiç kırılmaz."),
             ("Fırlatmakta zorlanıyorum.", "Ayarlar'dan Kolay fırlatma'yı aç; bırakmak için daha çok zamanın olur. Öğreticiyi de oradan yeniden oynayabilirsin."),
             ("Efektler bana fazla geliyor.", "Ayarlar'da sarsıntı, parlama, yavaş çekim ve renk körü dostu görünüm için seçenekler var."),
             ("İlerlemem yeni cihaza geçer mi?", "Evet, oyunun ayarlarında iCloud eşitlemesi açıksa ve aynı Apple Hesabı'nı kullanıyorsan geçer."),
-            ("Hangi dilleri destekliyor?", "Şimdilik Türkçe ve İngilizce; başka diller planlanıyor."),
+            ("Hangi dilleri destekliyor?", "25 dil: Türkçe, İngilizce, Almanca, Arapça, Basitleştirilmiş ve Geleneksel Çince, Danca, Endonezce, Fince, Fransızca, Hintçe, Hollandaca, İbranice, İspanyolca, İsveççe, İtalyanca, Japonca, Korece, Lehçe, Norveççe, Portekizce (Brezilya), Rusça, Tayca, Ukraynaca ve Vietnamca."),
             ("Hangi verileri topluyor?", "Yalnız anonim kullanım istatistikleri ve çökme raporları; hesap ve izleme yok. Hepsi <a href=\"../privacy.html#tr\">gizlilik politikasında</a>."),
         ],
         made="Bağımsız bir geliştirici tarafından özenle yapıldı.", footer_privacy="Gizlilik politikası",
@@ -258,7 +258,7 @@ def page(t):
         "operatingSystem": "iOS 18 or later",
         "applicationCategory": "GameApplication", "applicationSubCategory": "Action", "genre": ["Action", "Strategy"], "softwareVersion": "1.0", "contentRating": "9+",
         "screenshot": [f"https://hyapps.app/outspin/img/{n}.jpg" for n, _ in t["gallery"]],
-        "description": t["desc"], "url": canonical, "inLanguage": lang, "availableLanguage": ["en", "tr"],
+        "description": t["desc"], "url": canonical, "inLanguage": lang, "availableLanguage": ["en", "tr", "ar", "da", "de", "es", "fi", "fr", "he", "hi", "id", "it", "ja", "ko", "nb", "nl", "pl", "pt-BR", "ru", "sv", "th", "uk", "vi", "zh-Hans", "zh-Hant"],
         "image": "https://hyapps.app/outspin/img/icon.png",
         "gamePlatform": ["iPhone", "iPad"], "playMode": ["SinglePlayer", "MultiPlayer"], "numberOfPlayers": {"@type": "QuantitativeValue", "minValue": 1, "maxValue": 4},
         "keywords": ("spinning top game, top battle game, build a top, two player game, friend room, offline game, no ads"

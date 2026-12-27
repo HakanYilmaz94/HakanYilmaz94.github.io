@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <!-- When Outspin is on the App Store: put the store links (id6851887543) back here and add the apple-itunes-app meta; see quickwits/join. -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Join an Outspin room</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#1e2448">
+  <link rel="icon" href="/outspin/img/icon.png">
+  <style>
+    body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #1e2448; color: #fff;
+      font: 17px/1.45 ui-rounded, -apple-system, system-ui, sans-serif; text-align: center; }
+    main { padding: 32px 20px; max-width: 420px; }
+    img { border-radius: 22px; }
+    h1 { font-size: 26px; margin: 18px 0 6px; }
+    p { color: #b9bde0; margin: 0 0 14px; }
+    .code { font-size: 56px; font-weight: 900; letter-spacing: 10px; color: #f0b33c; margin: 8px 0 18px; }
+    a.open, .store { display: block; padding: 16px; border-radius: 18px; font-weight: 800; text-decoration: none; margin: 10px 0; }
+    a.open { background: #f0b33c; color: #1e2448; }
+    .store { background: rgba(255,255,255,.1); color: #fff; }
+    .off { opacity: .6; }
+    [data-lang] { display: none; }
+    html[lang=en] [data-lang=en], html[lang=tr] [data-lang=tr] { display: block; }
+  </style>
+</head>
+<body>
+<main>
+  <img src="/outspin/img/icon.png" alt="" width="88" height="88">
+  <div data-lang="en"><h1>You're invited to an Outspin battle</h1><p>Room code</p></div>
+  <div data-lang="tr"><h1>Outspin kapışmasına davetlisin</h1><p>Oda kodu</p></div>
+  <div class="code" id="code">·····</div>
+  <div data-lang="en">
+    <a class="open" id="open-en" href="topac://join">Open in Outspin</a>
+    <span class="store off">Coming soon to the App Store</span>
+    <p>No game yet? Install Outspin, open Friends, tap Friend room and enter the code. Joining needs no purchase.</p>
+  </div>
+  <div data-lang="tr">
+    <a class="open" id="open-tr" href="topac://join">Outspin'de aç</a>
+    <span class="store off">Yakında App Store'da</span>
+    <p>Oyun yok mu? Outspin'i yükle, Arkadaşlar'ı aç, Arkadaş odası'na dokun ve kodu gir. Katılmak için satın alma gerekmez.</p>
+  </div>
+</main>
+<script>
+  const code = (new URLSearchParams(location.search).get("code") || "").toUpperCase().replace(/[^A-Z0-9]/g, "").slice(0, 5);
+  if ((navigator.language || "").toLowerCase().startsWith("tr")) document.documentElement.lang = "tr";
+  if (code.length === 5) {
+    document.getElementById("code").textContent = code;
+    for (const id of ["open-en", "open-tr"]) document.getElementById(id).href = "topac://join?code=" + code;
+  }
+</script>
+  <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "89e9ceae59114244a972f60af4a20851"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
