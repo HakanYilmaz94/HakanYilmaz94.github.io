@@ -19,7 +19,7 @@ LIVE = True
 APP_ID = "6850410668"
 
 PRIVACY = {
-    "en": dict(h="Privacy Policy", date=f"{NAME} · Effective December 23, 2026", sections=[
+    "en": dict(h="Privacy Policy", date=f"{NAME} · Effective December 27, 2026", sections=[
         (None, "Million Lemons is a first-person lemonade stand game for iPhone and iPad. It needs no account, shows no pop-up ads and does "
                "not track you. This page explains in plain words what the game stores, what leaves your device, and why."),
         ("No account", "You do not need an account to play. We never ask for your name, e-mail address, contacts or location."),
@@ -33,8 +33,8 @@ PRIVACY = {
         ("Evening reminder", "If you allow notifications, your device itself schedules a reminder for the evenings after you last played. "
          "Nothing is sent to us or anyone else for this. You can turn it off in the game's settings or in the iOS Settings app."),
         ("Anonymous usage statistics (Firebase)", "Copies installed from the App Store send anonymous events to Google Analytics for "
-         "Firebase, for example the first lemonade sold, an upgrade bought with game money, how many lemons are gone, or a setting "
-         "changed. They carry a random app-instance identifier and basic device information (model, iOS version), and Google "
+         "Firebase, for example the first lemonade sold, an upgrade bought with game money, how many lemons are gone, a setting "
+         "changed, or how smoothly the game runs (frames per second). They carry a random app-instance identifier and basic device information (model, iOS version), and Google "
          "derives an approximate location such as your country or city from the IP address. We use them only to make the game "
          "better. They contain no name, e-mail or advertising identifier, are not linked to you and are not used for advertising. "
          "Google processes them under the <a href=\"https://firebase.google.com/support/privacy\">Firebase privacy terms</a>."),
@@ -51,7 +51,7 @@ PRIVACY = {
         ("Changes and contact", "If a future version changes any of this, this page will say so, with a new date. "
          "Questions: " + MAIL + "."),
     ]),
-    "tr": dict(h="Gizlilik Politikası", date=f"{NAME} · Yürürlük: 23 Aralık 2026", sections=[
+    "tr": dict(h="Gizlilik Politikası", date=f"{NAME} · Yürürlük: 27 Aralık 2026", sections=[
         (None, "Million Lemons, iPhone ve iPad için birinci şahıs bir limonata tezgâhı oyunudur. Hesap gerektirmez, araya reklam sokmaz ve "
                "seni izlemez. Bu sayfa oyunun neyi sakladığını, cihazından neyin çıktığını ve nedenini sade bir dille anlatır."),
         ("Hesap yok", "Oynamak için hesap gerekmez. Adını, e-posta adresini, kişilerini ya da konumunu hiçbir zaman istemeyiz."),
@@ -65,7 +65,7 @@ PRIVACY = {
         ("Akşam hatırlatması", "Bildirimlere izin verirsen, son oynadığın günden sonraki akşamlar için hatırlatmayı cihazının kendisi "
          "kurar. Bunun için bize ya da başkasına hiçbir şey gönderilmez. Oyunun ayarlarından ya da iOS Ayarlar uygulamasından kapatabilirsin."),
         ("Anonim kullanım istatistikleri (Firebase)", "App Store'dan kurulan kopyalar Google Analytics for Firebase'e anonim olaylar "
-         "gönderir; örneğin satılan ilk limonata, oyun parasıyla alınan bir yükseltme, kaç limonun bittiği ya da değişen bir ayar. "
+         "gönderir; örneğin satılan ilk limonata, oyun parasıyla alınan bir yükseltme, kaç limonun bittiği, değişen bir ayar ya da oyunun ne kadar akıcı çalıştığı (saniyedeki kare sayısı). "
          "Bunlar rastgele bir uygulama örneği kimliği ve temel cihaz bilgisi (model, iOS sürümü) taşır; Google, IP adresinden ülke ya "
          "da şehir gibi yaklaşık bir konum çıkarır. Yalnız oyunu iyileştirmek için kullanırız. Ad, e-posta ya da reklam kimliği "
          "içermez, sana bağlanmaz, reklam için kullanılmaz. Google bunları <a "
