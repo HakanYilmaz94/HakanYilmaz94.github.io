@@ -95,7 +95,7 @@ GUIDES = [
                     ["Players", "1 to 6, online co-op", "Single-player, Game Center leaderboards"],
                     ["Setting", "A huge data center", "A 1950s telephone exchange on a stormy night"],
                     ["The job", "Thousands of cables, to bring the internet back", "1,500 cables on 100 boards, to light up a city"],
-                    ["Growing", "Tools and upgrades", "28 upgrades, from soft shoes to a ceiling carriage"],
+                    ["Growing", "Tools and upgrades", "34 upgrades, from soft shoes to a ceiling carriage"],
                     ["Languages", "10, listed on Steam", "25, English and Turkish included"]]}),
                 ("Pick Untangle The Internet if", {"list": [
                     "You play on a Windows PC.",
@@ -130,7 +130,7 @@ GUIDES = [
                     ["Oyuncu sayısı", "1–6 kişi, çevrimiçi birlikte", "Tek kişilik, Game Center sıralaması"],
                     ["Mekân", "Dev bir veri merkezi", "Fırtınalı bir gecede 1950'lerden bir telefon santrali"],
                     ["İş", "İnterneti geri getirmek için binlerce kablo", "Bir şehri aydınlatmak için 100 panoda 1500 kablo"],
-                    ["Büyüme", "Aletler ve yükseltmeler", "Rahat ayakkabıdan tavan arabasına 28 yükseltme"],
+                    ["Büyüme", "Aletler ve yükseltmeler", "Rahat ayakkabıdan tavan arabasına 34 yükseltme"],
                     ["Diller", "Steam'de 10 dil yazıyor, Türkçe listede yok", "Türkçe dahil 25 dil"]]}),
                 ("Untangle The Internet'i seç", {"list": ["Windows bilgisayarda oynuyorsan.", "Yığını arkadaşlarınla birlikte temizlemek istiyorsan."]}),
                 ("Untangle the Cables'ı seç", {"list": ["iPhone ya da iPad'de, internetsiz ve hesapsız oynamak istiyorsan.", "Sonu olan net bir hedef, ardından kabloları değişen yeni bir gece seviyorsan.", "Sunucu dolapları yerine pirinç, ahşap ve eski telefonlar sana daha yakınsa."]}),
@@ -166,7 +166,7 @@ GUIDES = [
                     ["To do it with friends", "A co-op PC game"]]}),
                 ("Where Untangle the Cables fits", [
                     "Untangle the Cables is our own game, so take this as one honest option, not a ranking. " + OUT_EN,
-                    "You stand in a 1950s telephone exchange with 1,500 cables in fifteen heaps on the floor. You pull one out, read its tag, find the socket and go back for the other end. 28 upgrades take over parts of the walking and searching. It has no ads and no timer, and it plays offline."]),
+                    "You stand in a 1950s telephone exchange with 1,500 cables in fifteen heaps on the floor. You pull one out, read its tag, find the socket and go back for the other end. 34 upgrades take over parts of the walking and searching. It has no ads and no timer, and it plays offline."]),
                 ("Who should pick something else", ["If you want levels of a minute each, choose a knot puzzle. If you do not enjoy looking for things, choose a puzzle on one screen: finding the right board is the heart of our game."])],
             faq=[("Is there a first-person cable game for iPhone?", "Untangle the Cables is one, for iPhone and iPad. " + OUT_EN),
                  ("Is there a cable game without ads?", "Untangle the Cables has no ads and no subscription. The first 60 cables are the trial and a one-time purchase opens the rest."),
@@ -195,7 +195,7 @@ GUIDES = [
                     ["Bunu arkadaşlarla yapmak", "Birlikte oynanan bir PC oyunu"]]}),
                 ("Untangle the Cables'ın yeri", [
                     "Untangle the Cables bizim oyunumuz; bunu bir sıralama değil, dürüst bir seçenek olarak oku. " + OUT_TR,
-                    "1950'lerden bir telefon santralindesin, zeminde on beş yığın halinde 1500 kablo var. Birini çeker, etiketini okur, yuvasını bulur, öbür ucu için geri dönersin. 28 yükseltme yürümenin ve aramanın bir kısmını üstlenir. Reklam ve süre yok, internetsiz oynanır."]),
+                    "1950'lerden bir telefon santralindesin, zeminde on beş yığın halinde 1500 kablo var. Birini çeker, etiketini okur, yuvasını bulur, öbür ucu için geri dönersin. 34 yükseltme yürümenin ve aramanın bir kısmını üstlenir. Reklam ve süre yok, internetsiz oynanır."]),
                 ("Kim başka oyun seçmeli", ["Birer dakikalık bölümler istiyorsan düğüm bulmacası seç. Bir şey aramayı sevmiyorsan tek ekranlık bir bulmaca seç: doğru panoyu bulmak bizim oyunun özü."])],
             faq=[("iPhone'da birinci şahıs kablo oyunu var mı?", "Untangle the Cables böyle bir oyun; iPhone ve iPad için. " + OUT_TR),
                  ("Reklamsız kablo oyunu var mı?", "Untangle the Cables'ta reklam ve abonelik yok. İlk 60 kablo denemedir, tek seferlik satın alma kalanını açar."),

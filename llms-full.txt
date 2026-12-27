@@ -236,7 +236,7 @@ Features:
 - Find the socket yourself: The tag names a board and a number. The way there is up to you: 100 boards in 5 wings, all open from the start.
 - The city wakes up: Each finished line lights a few more windows behind the glass.
 - Knots, repairs and fuses: Work a knot loose, join the loose wires of a faulty board and change a blown fuse.
-- 28 upgrades: Better shoes, a cable belt, a rake that coils cables up, and a ceiling carriage that lays them for you.
+- 34 upgrades: Better shoes, a cart you push and load, an apprentice who hangs cables on hooks, and a ceiling carriage that lays them for you.
 - A real ending, then a new night: When all 1,500 cables are in, the city says good morning. The next night has new wiring and your time to beat.
 - Game Center: Two leaderboards and ten achievements.
 - Go on anywhere: The save moves between your iPhone and iPad through your own iCloud.
