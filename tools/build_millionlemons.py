@@ -38,6 +38,8 @@ PRIVACY = {
          "derives an approximate location such as your country or city from the IP address. We use them only to make the game "
          "better. They contain no name, e-mail or advertising identifier, are not linked to you and are not used for advertising. "
          "Google processes them under the <a href=\"https://firebase.google.com/support/privacy\">Firebase privacy terms</a>."),
+        ("Update check", "About once a day the game reads a small public file on hyapps.app to learn whether there is a newer version. "
+         "Nothing about you or your game is sent with it."),
         ("No ad networks, no tracking", "The game contains no third-party advertising. A small tile shows our own other games and opens their App Store page. The game does not use the advertising identifier and does not follow you "
          "across other apps or websites."),
         ("Purchases", "Purchases are handled entirely by Apple through the App Store. We never see your payment details; the game "
@@ -70,6 +72,8 @@ PRIVACY = {
          "da şehir gibi yaklaşık bir konum çıkarır. Yalnız oyunu iyileştirmek için kullanırız. Ad, e-posta ya da reklam kimliği "
          "içermez, sana bağlanmaz, reklam için kullanılmaz. Google bunları <a "
          "href=\"https://firebase.google.com/support/privacy\">Firebase gizlilik koşulları</a> kapsamında işler."),
+        ("Güncelleme denetimi", "Oyun yaklaşık günde bir kez, yeni sürüm olup olmadığını öğrenmek için hyapps.app'teki küçük, herkese açık bir dosyayı "
+         "okur. Bununla sana ya da oyununa dair hiçbir şey gönderilmez."),
         ("Reklam ağı yok, izleme yok", "Oyunda üçüncü taraf reklamı yoktur. Küçük bir kare kendi diğer oyunlarımızı gösterir ve App Store sayfalarını açar. Oyun reklam kimliğini kullanmaz ve seni başka uygulama ya da sitelerde "
          "takip etmez."),
         ("Satın almalar", "Satın almaları tamamen Apple, App Store üzerinden yürütür. Ödeme bilgilerini hiçbir zaman görmeyiz; oyun "
