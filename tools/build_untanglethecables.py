@@ -20,7 +20,7 @@ LIVE_SINCE = ""
 APP_ID = "6852549989"
 
 PRIVACY = {
-    "en": dict(h="Privacy Policy", date=f"{NAME} · Effective December 27, 2026", sections=[
+    "en": dict(h="Privacy Policy", date=f"{NAME} · Effective December 28, 2026", sections=[
         (None, "Untangle the Cables is a first-person cable game for iPhone and iPad. It needs no account, shows no ads and does not track you. "
                "This page explains in plain words what the game stores, what leaves your device, and why."),
         ("No account", "You do not need an account to play. We never ask for your name, e-mail address, contacts or location."),
@@ -32,7 +32,7 @@ PRIVACY = {
          "connected and your achievements to Game Center, which Apple runs. Other players can see your Game Center nickname there. "
          "You can manage this in the iOS Settings app."),
         ("Anonymous usage statistics (Firebase)", "Copies installed from the App Store send anonymous events to Google Analytics for Firebase, "
-         "for example how many cables are connected, an upgrade bought with game money, or a finished repair. They carry a random "
+         "for example how many cables are connected, an upgrade bought with game money, a finished repair, a changed setting, or how smoothly the game runs (frames per second) and whether the device gets warm. They carry a random "
          "app-instance identifier and basic device information (model, iOS version), and Google derives an approximate location such as "
          "your country or city from the IP address. We use them only to make the game better. They contain no name, e-mail or advertising "
          "identifier, are not linked to you and are not used for advertising. Google processes them under the "
@@ -52,7 +52,7 @@ PRIVACY = {
          "your device by deleting the app."),
         ("Changes and contact", "If a future version changes any of this, this page will say so, with a new date. Questions: " + MAIL + "."),
     ]),
-    "tr": dict(h="Gizlilik Politikası", date=f"{NAME} · Yürürlük: 27 Aralık 2026", sections=[
+    "tr": dict(h="Gizlilik Politikası", date=f"{NAME} · Yürürlük: 28 Aralık 2026", sections=[
         (None, "Untangle the Cables, iPhone ve iPad için birinci şahıs bir kablo oyunudur. Hesap gerektirmez, reklam göstermez ve seni izlemez. "
                "Bu sayfa oyunun neyi sakladığını, cihazından neyin çıktığını ve nedenini sade bir dille anlatır."),
         ("Hesap yok", "Oynamak için hesap gerekmez. Adını, e-posta adresini, kişilerini ya da konumunu hiçbir zaman istemeyiz."),
@@ -64,7 +64,7 @@ PRIVACY = {
          "Apple'ın işlettiği Game Center'a gönderir. Diğer oyuncular orada Game Center takma adını görebilir. Bunu iOS Ayarlar "
          "uygulamasından yönetebilirsin."),
         ("Anonim kullanım istatistikleri (Firebase)", "App Store'dan kurulan kopyalar Google Analytics for Firebase'e anonim olaylar gönderir; örneğin "
-         "kaç kablonun bağlandığı, oyun parasıyla alınan bir yükseltme ya da biten bir onarım. Bunlar rastgele bir uygulama örneği kimliği ve temel "
+         "kaç kablonun bağlandığı, oyun parasıyla alınan bir yükseltme ya da biten bir onarım, değişen bir ayar ya da oyunun ne kadar akıcı çalıştığı (saniyedeki kare sayısı) ve cihazın ısınıp ısınmadığı. Bunlar rastgele bir uygulama örneği kimliği ve temel "
          "cihaz bilgisi (model, iOS sürümü) taşır; Google, IP adresinden ülke ya da şehir gibi yaklaşık bir konum çıkarır. Yalnız oyunu iyileştirmek "
          "için kullanırız. Ad, e-posta ya da reklam kimliği içermez, sana bağlanmaz, reklam için kullanılmaz. Google bunları "
          "<a href=\"https://firebase.google.com/support/privacy\">Firebase gizlilik koşulları</a> kapsamında işler."),
