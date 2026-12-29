@@ -1,7 +1,7 @@
 {
 "/": {
-"hash": "5cb3ccd5ed4e9e1f",
-"modified": "2026-12-27",
+"hash": "157f43d3855cfea2",
+"modified": "2026-12-29",
 "published": "2026-10-11"
 },
 "/antvale/": {
@@ -1419,6 +1419,21 @@
 "modified": "2026-11-25",
 "published": "2026-11-10"
 },
+"/crushcan/": {
+"hash": "39f3157cce04aa54",
+"modified": "2026-12-29",
+"published": "2026-12-29"
+},
+"/crushcan/privacy.html": {
+"hash": "a263503b3e845870",
+"modified": "2026-12-29",
+"published": "2026-12-29"
+},
+"/crushcan/tr/": {
+"hash": "793725ef14d5de59",
+"modified": "2026-12-29",
+"published": "2026-12-29"
+},
 "/glowfly/": {
 "hash": "cad957c13c4caef6",
 "modified": "2026-12-07",
@@ -1735,8 +1750,8 @@
 "published": "2026-11-30"
 },
 "/press/": {
-"hash": "b9d34e288793e190",
-"modified": "2026-12-27",
+"hash": "f3b0bb0ba8fbd861",
+"modified": "2026-12-29",
 "published": "2026-11-21"
 },
 "/pyramidcraft/": {
@@ -2095,13 +2110,13 @@
 "published": "2026-12-24"
 },
 "/tr/": {
-"hash": "e6799bc06dd33730",
-"modified": "2026-12-27",
+"hash": "c4938c17e6de75c9",
+"modified": "2026-12-29",
 "published": "2026-10-20"
 },
 "/tr/press/": {
-"hash": "20b0096496985d4e",
-"modified": "2026-12-27",
+"hash": "81658b95db35034d",
+"modified": "2026-12-29",
 "published": "2026-11-21"
 },
 "/untanglethecables/": {
@@ -2130,8 +2145,8 @@
 "published": "2026-12-27"
 },
 "/untanglethecables/privacy.html": {
-"hash": "2dcebbaa00449827",
-"modified": "2026-12-27",
+"hash": "441bf3e9a9a5d96b",
+"modified": "2026-12-29",
 "published": "2026-12-27"
 },
 "/untanglethecables/tr/": {

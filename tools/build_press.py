@@ -26,6 +26,10 @@ def live(app):
 
 # (builder, App Store id, name, page en, page tr, icon, screenshots folder, facts en, facts tr)
 APPS = [
+    ("crushcan", "6853351139", "Crush Can: Junkyard King", "/crushcan/", "/crushcan/tr/", "/crushcan/img/icon.png",
+     ["/crushcan/img/pile.jpg", "/crushcan/img/furnace.jpg"],
+     "First-person junkyard game for iPhone and iPad: a million cans lie in four piles. Stomp them flat, sell the load and buy 44 upgrades in turn, from boots and presses to conveyors, a furnace, a crane and trucks, until the counter reads zero. A real ending, Game Center. Plays offline, no ads. The first pile is the trial, one purchase opens the rest. English and Turkish. Coming soon.",
+     "iPhone ve iPad için birinci şahıs çöplük oyunu: dört yığında bir milyon teneke var. Ayağınla ez, yükünü sat, bottan ve preslerden bantlara, ocağa, vince ve kamyonlara 44 yükseltmeyi sırayla al, sayaç sıfıra insin. Gerçek bir son, Game Center. İnternetsiz oynanır, reklamsız. İlk yığın deneme, tek satın alma kalanını açar. Türkçe ve İngilizce. Yakında."),
     ("outspin", "6851887543", "Outspin", "/outspin/", "/outspin/tr/", "/outspin/img/icon.png",
      ["/outspin/img/market.jpg", "/outspin/img/ice.jpg"],
      "Spinning top battle game for iPhone and iPad: build a top from 226 parts, pull back and launch it on the count, then dash, parry and use one of 16 special powers. Eight arenas, 50 rivals, two players on one device, friend rooms for up to four, Game Center. No ads. The first chapter is free to play, one-time packs open the rest. 25 languages. Coming soon.",

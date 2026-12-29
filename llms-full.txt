@@ -222,6 +222,59 @@ Q: How do I contact you?
 A: Write to hyapps@outlook.com. The developer reads every message.
 
 
+## Crush Can: Junkyard King
+
+- Page: https://hyapps.app/crushcan/
+- Privacy policy: https://hyapps.app/crushcan/privacy.html
+- Title: Crush Can: Junkyard King, a Can Crushing Game for iPhone and iPad
+- Platform: iOS 18 or later
+
+A million cans lie in the junkyard. Stomp them flat, sell them, buy presses, belts and a furnace until the yard is empty. Offline, no ads, with a real ending.
+
+Features:
+- Crush by hand: Stomp, swing a sledgehammer, pull the lever, press the pedal. Every tool feels different.
+- Sell what you flatten: Carry the flat cans over and see what the load was worth.
+- 44 upgrades: Boots, vacuum, presses, scales, baler and furnace, one after another.
+- Machines that work together: Belts feed the press, the furnace casts ingots, a forklift loads the trucks.
+- Four piles, one counter: The number at the top goes from 1,000,000 to zero. Then the yard is yours.
+- Offline, no ads: No account and no subscription. Your save moves through your own iCloud.
+
+Questions and answers:
+
+Q: Where can I get it?
+A: It is not out yet. Crush Can is coming to the App Store for iPhone and iPad (iOS 18 or later).
+
+Q: Does it have ads?
+A: No.
+
+Q: Is there a trial?
+A: Yes. The first pile and 15 tools can be played without a time limit. A one-time purchase opens the rest. There is no subscription.
+
+Q: What is in Deluxe?
+A: Everything in the full game plus a yard dog, a golden sledgehammer, a neon vacuum, flame boots and three crane colours. They are only for looks. If you already own the full game, you can upgrade.
+
+Q: How do I restore my purchase?
+A: Open Settings in the game, choose Full Game and restore, then Restore purchases.
+
+Q: Does it work offline?
+A: Yes. Only iCloud, Game Center and purchases need a connection.
+
+Q: How long is it?
+A: About three hours until the last can is gone.
+
+Q: Will my progress move to a new device?
+A: Yes, through your own iCloud, when you sign in with the same Apple Account.
+
+Q: How do I start over?
+A: Open Settings in the game and choose Start over.
+
+Q: Which languages does it speak?
+A: English and Turkish.
+
+Q: What data does it collect?
+A: Only anonymous usage statistics and crash reports; no account and no tracking. Everything is in the privacy policy.
+
+
 ## Untangle the Cables
 
 - Page: https://hyapps.app/untanglethecables/
@@ -236,7 +289,7 @@ Features:
 - Find the socket yourself: The tag names a board and a number. The way there is up to you: 100 boards in 5 wings, all open from the start.
 - The city wakes up: Each finished line lights a few more windows behind the glass.
 - Knots, repairs and fuses: Work a knot loose, join the loose wires of a faulty board and change a blown fuse.
-- 34 upgrades: Better shoes, a cart you push and load, an apprentice who hangs cables on hooks, and a ceiling carriage that lays them for you.
+- 32 upgrades: Better shoes, a cart you push and load, an apprentice who hangs cables on hooks, and a ceiling carriage that lays them for you.
 - A real ending, then a new night: When all 1,500 cables are in, the city says good morning. The next night has new wiring and your time to beat.
 - Game Center: Two leaderboards and ten achievements.
 - Go on anywhere: The save moves between your iPhone and iPad through your own iCloud.
