@@ -39,7 +39,7 @@ PRIVACY = {
          "better. They contain no name, e-mail or advertising identifier, are not linked to you and are not used for advertising. "
          "Google processes them under the <a href=\"https://firebase.google.com/support/privacy\">Firebase privacy terms</a>."),
         ("Update check", "About once a day the game reads a small public file on hyapps.app to learn whether there is a newer version. "
-         "Nothing about you or your game is sent with it."),
+         "Nothing about you or your game is sent with it. It also asks Apple's App Store which of our other games are out in your country; only the country code of your device is sent for this."),
         ("Ads (Google AdMob)", "From version 1.1 on, players who have not bought the game now and then see a full-screen ad from Google AdMob. To show ads, measure them and "
          "prevent fraud, Google processes your IP address (and from it an approximate location), device identifiers, how you interact with ads, and diagnostic data. "
          "The advertising identifier is used only if you allow tracking when iOS asks; the game works the same if you refuse. In the European Economic Area, the UK and Switzerland, Google's consent message "
@@ -76,7 +76,7 @@ PRIVACY = {
          "içermez, sana bağlanmaz, reklam için kullanılmaz. Google bunları <a "
          "href=\"https://firebase.google.com/support/privacy\">Firebase gizlilik koşulları</a> kapsamında işler."),
         ("Güncelleme denetimi", "Oyun yaklaşık günde bir kez, yeni sürüm olup olmadığını öğrenmek için hyapps.app'teki küçük, herkese açık bir dosyayı "
-         "okur. Bununla sana ya da oyununa dair hiçbir şey gönderilmez."),
+         "okur. Bununla sana ya da oyununa dair hiçbir şey gönderilmez. Oyun ayrıca diğer oyunlarımızdan hangilerinin ülkende yayında olduğunu Apple'ın App Store'una sorar; bunun için yalnız cihazının ülke kodu gönderilir."),
         ("Reklamlar (Google AdMob)", "1.1 sürümünden itibaren oyunu satın almamış oyuncular ara sıra Google AdMob'dan tam ekran bir reklam görür. Google; reklamı göstermek, ölçmek ve "
          "sahteciliği önlemek için IP adresini (ve ondan yaklaşık konumu), cihaz kimliklerini, reklamlarla etkileşimini ve tanılama verilerini işler. "
          "Reklam kimliği yalnız iOS sorduğunda izlemeye izin verirsen kullanılır; reddedersen oyun aynı şekilde çalışır. Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'de önce Google'ın onay mesajı "
